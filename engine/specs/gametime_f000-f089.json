@@ -1,0 +1,5049 @@
+{
+  "schema_version": "1.0",
+  "source": {
+    "filename": "60838340(1).mp4",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "fps": 30,
+    "frame_count": 898,
+    "duration_s": 29.933333
+  },
+  "composition": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "frame_start": 0,
+    "frame_end": 89,
+    "duration_s": 3,
+    "coordinates": "top-left origin; percentages of composition dimensions; size_pct is visible glyph bounding-box width / frame width, not Text+ font size; height_pct is bbox height / frame height",
+    "fusion_center_conversion": "X=x_pct/100; Y=1-y_pct/100",
+    "frame_ranges": "inclusive; time_end_exclusive_s is exclusive",
+    "interpolation": "use sampled keyframes as linear between adjacent samples; visibility and wipe steps hold; source curves not recoverable",
+    "measurement": "decoded every source frame 0–89; measured color segmentation at 1920x1080 and refined glyph/edge geometry at 960x540; rounding is not an accuracy guarantee. Alpha estimated from composited color. Clipped/occluded shapes extrapolated. Wipe polygon simplified by manual correction; texture/brush geometry approximate."
+  },
+  "palette": {
+    "background_black": "#010201",
+    "background_green": "#91EC62",
+    "text_green": "#93EF62",
+    "text_off_white": "#E6ECD9",
+    "text_dark": "#000612"
+  },
+  "global_effects": [
+    {
+      "type": "film_grain_dust_scratches",
+      "target": "background and scene",
+      "intensity_px": null,
+      "visible_range": [
+        0,
+        89
+      ],
+      "description": "Fine moving grain, specks and occasional thin horizontal/vertical scratches, subtle green tint on black background. Texture changes in discrete temporal blocks. No strong digital RGB split observed."
+    },
+    {
+      "type": "diagonal_scratch_overlay",
+      "target": "GAME / GAME TIME",
+      "intensity_px": null,
+      "description": "Pair of thin drawn diagonal streaks, distinct from displaced letters. See event effects.",
+      "visible_range": [
+        2,
+        55
+      ]
+    }
+  ],
+  "wipe_steps": [
+    {
+      "frame_start": 50,
+      "frame_end": 52,
+      "revealed_pct": 0.052,
+      "left_edge": [
+        {
+          "x_pct": 49.974,
+          "y_pct": 0
+        },
+        {
+          "x_pct": 49.974,
+          "y_pct": 100
+        }
+      ],
+      "right_edge": [
+        {
+          "x_pct": 50.026,
+          "y_pct": 0
+        },
+        {
+          "x_pct": 50.026,
+          "y_pct": 100
+        }
+      ],
+      "note": "very dim central vertical hairline; approximate 1 px in target, not bright green yet"
+    },
+    {
+      "frame_start": 53,
+      "frame_end": 55,
+      "revealed_pct": 8.92,
+      "left_edge": [
+        {
+          "x_pct": 44.375,
+          "y_pct": 0.0
+        },
+        {
+          "x_pct": 42.188,
+          "y_pct": 12.593
+        },
+        {
+          "x_pct": 46.979,
+          "y_pct": 35.185
+        },
+        {
+          "x_pct": 43.229,
+          "y_pct": 55.741
+        },
+        {
+          "x_pct": 46.458,
+          "y_pct": 85.37
+        },
+        {
+          "x_pct": 44.479,
+          "y_pct": 100.0
+        }
+      ],
+      "right_edge": [
+        {
+          "x_pct": 55.521,
+          "y_pct": 0.0
+        },
+        {
+          "x_pct": 51.771,
+          "y_pct": 24.444
+        },
+        {
+          "x_pct": 55.0,
+          "y_pct": 46.296
+        },
+        {
+          "x_pct": 52.708,
+          "y_pct": 70.0
+        },
+        {
+          "x_pct": 54.062,
+          "y_pct": 92.963
+        },
+        {
+          "x_pct": 55.417,
+          "y_pct": 100.0
+        }
+      ]
+    },
+    {
+      "frame_start": 56,
+      "frame_end": 58,
+      "revealed_pct": 31.98,
+      "left_edge": [
+        {
+          "x_pct": 37.188,
+          "y_pct": 0.0
+        },
+        {
+          "x_pct": 38.75,
+          "y_pct": 12.037
+        },
+        {
+          "x_pct": 32.708,
+          "y_pct": 34.074
+        },
+        {
+          "x_pct": 37.604,
+          "y_pct": 57.037
+        },
+        {
+          "x_pct": 33.229,
+          "y_pct": 83.704
+        },
+        {
+          "x_pct": 38.333,
+          "y_pct": 100.0
+        }
+      ],
+      "right_edge": [
+        {
+          "x_pct": 65.417,
+          "y_pct": 0.0
+        },
+        {
+          "x_pct": 67.396,
+          "y_pct": 7.593
+        },
+        {
+          "x_pct": 65.208,
+          "y_pct": 21.852
+        },
+        {
+          "x_pct": 68.646,
+          "y_pct": 43.519
+        },
+        {
+          "x_pct": 65.833,
+          "y_pct": 72.037
+        },
+        {
+          "x_pct": 72.917,
+          "y_pct": 89.815
+        },
+        {
+          "x_pct": 69.688,
+          "y_pct": 100.0
+        }
+      ]
+    },
+    {
+      "frame_start": 59,
+      "frame_end": 61,
+      "revealed_pct": 61.01,
+      "left_edge": [
+        {
+          "x_pct": 23.229,
+          "y_pct": 0.0
+        },
+        {
+          "x_pct": 17.292,
+          "y_pct": 10.0
+        },
+        {
+          "x_pct": 25.833,
+          "y_pct": 32.593
+        },
+        {
+          "x_pct": 19.062,
+          "y_pct": 57.222
+        },
+        {
+          "x_pct": 23.854,
+          "y_pct": 86.111
+        },
+        {
+          "x_pct": 17.292,
+          "y_pct": 100.0
+        }
+      ],
+      "right_edge": [
+        {
+          "x_pct": 85.0,
+          "y_pct": 0.0
+        },
+        {
+          "x_pct": 79.688,
+          "y_pct": 8.704
+        },
+        {
+          "x_pct": 83.021,
+          "y_pct": 21.296
+        },
+        {
+          "x_pct": 80.833,
+          "y_pct": 45.37
+        },
+        {
+          "x_pct": 84.271,
+          "y_pct": 67.037
+        },
+        {
+          "x_pct": 82.292,
+          "y_pct": 89.815
+        },
+        {
+          "x_pct": 84.688,
+          "y_pct": 100.0
+        }
+      ]
+    },
+    {
+      "frame_start": 62,
+      "frame_end": 64,
+      "revealed_pct": 92.53,
+      "left_edge": [
+        {
+          "x_pct": 0.625,
+          "y_pct": 0.0
+        },
+        {
+          "x_pct": 8.125,
+          "y_pct": 9.444
+        },
+        {
+          "x_pct": 0.625,
+          "y_pct": 28.889
+        },
+        {
+          "x_pct": 8.438,
+          "y_pct": 57.037
+        },
+        {
+          "x_pct": -1.667,
+          "y_pct": 86.667
+        },
+        {
+          "x_pct": 6.25,
+          "y_pct": 100.0
+        }
+      ],
+      "right_edge": [
+        {
+          "x_pct": 93.958,
+          "y_pct": 0.0
+        },
+        {
+          "x_pct": 99.271,
+          "y_pct": 10.37
+        },
+        {
+          "x_pct": 91.667,
+          "y_pct": 23.889
+        },
+        {
+          "x_pct": 101.042,
+          "y_pct": 39.074
+        },
+        {
+          "x_pct": 92.812,
+          "y_pct": 60.926
+        },
+        {
+          "x_pct": 98.646,
+          "y_pct": 78.704
+        },
+        {
+          "x_pct": 95.833,
+          "y_pct": 100.0
+        }
+      ]
+    },
+    {
+      "frame_start": 65,
+      "frame_end": 89,
+      "revealed_pct": 100,
+      "left_edge": [
+        {
+          "x_pct": 0,
+          "y_pct": 0
+        },
+        {
+          "x_pct": 0,
+          "y_pct": 100
+        }
+      ],
+      "right_edge": [
+        {
+          "x_pct": 100,
+          "y_pct": 0
+        },
+        {
+          "x_pct": 100,
+          "y_pct": 100
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "frame_start": 0,
+      "frame_end": 14,
+      "time_start_s": 0.0,
+      "time_end_exclusive_s": 0.5,
+      "name": "GAME outline: rapid zoom out",
+      "background": "#010201",
+      "elements": [
+        {
+          "text": "GAME",
+          "position": {
+            "x_pct": 50,
+            "y_pct": 49.95
+          },
+          "size_pct": 119.999,
+          "height_pct": 44.444,
+          "opacity": 1,
+          "color": "#E6ECD9",
+          "style": {
+            "outline_color": "#E6ECD9",
+            "outline_width_px_approx": 2,
+            "filled_characters": "",
+            "fill_color": "#E6ECD9",
+            "fill_opacity_by_character": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "outline_opacity": "1 relative to the visible stroke; source layer alpha unknown"
+          },
+          "keyframes": [
+            {
+              "frame": 0,
+              "position": {
+                "x_pct": 50,
+                "y_pct": 49.95
+              },
+              "size_pct": 119.999,
+              "height_pct": 44.444,
+              "opacity": 1
+            },
+            {
+              "frame": 1,
+              "position": {
+                "x_pct": 50,
+                "y_pct": 49.95
+              },
+              "size_pct": 110.001,
+              "height_pct": 40.741,
+              "opacity": 1
+            },
+            {
+              "frame": 2,
+              "position": {
+                "x_pct": 50.026,
+                "y_pct": 49.907
+              },
+              "size_pct": 94.427,
+              "height_pct": 35.0,
+              "opacity": 1
+            },
+            {
+              "frame": 3,
+              "position": {
+                "x_pct": 50.026,
+                "y_pct": 49.907
+              },
+              "size_pct": 79.531,
+              "height_pct": 29.444,
+              "opacity": 1
+            },
+            {
+              "frame": 4,
+              "position": {
+                "x_pct": 50.026,
+                "y_pct": 49.907
+              },
+              "size_pct": 67.344,
+              "height_pct": 25.0,
+              "opacity": 1
+            },
+            {
+              "frame": 5,
+              "position": {
+                "x_pct": 50.026,
+                "y_pct": 49.954
+              },
+              "size_pct": 57.865,
+              "height_pct": 21.389,
+              "opacity": 1
+            },
+            {
+              "frame": 6,
+              "position": {
+                "x_pct": 50.026,
+                "y_pct": 49.954
+              },
+              "size_pct": 50.365,
+              "height_pct": 18.611,
+              "opacity": 1
+            },
+            {
+              "frame": 7,
+              "position": {
+                "x_pct": 50.026,
+                "y_pct": 50.0
+              },
+              "size_pct": 44.427,
+              "height_pct": 16.481,
+              "opacity": 1
+            },
+            {
+              "frame": 8,
+              "position": {
+                "x_pct": 50.026,
+                "y_pct": 49.954
+              },
+              "size_pct": 39.74,
+              "height_pct": 14.722,
+              "opacity": 1
+            },
+            {
+              "frame": 9,
+              "position": {
+                "x_pct": 50.026,
+                "y_pct": 49.954
+              },
+              "size_pct": 36.094,
+              "height_pct": 13.426,
+              "opacity": 1
+            },
+            {
+              "frame": 10,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 49.954
+              },
+              "size_pct": 33.229,
+              "height_pct": 12.315,
+              "opacity": 1
+            },
+            {
+              "frame": 11,
+              "position": {
+                "x_pct": 50.026,
+                "y_pct": 49.954
+              },
+              "size_pct": 31.094,
+              "height_pct": 11.574,
+              "opacity": 1
+            },
+            {
+              "frame": 12,
+              "position": {
+                "x_pct": 50.026,
+                "y_pct": 49.954
+              },
+              "size_pct": 29.531,
+              "height_pct": 11.019,
+              "opacity": 1
+            },
+            {
+              "frame": 13,
+              "position": {
+                "x_pct": 50.026,
+                "y_pct": 49.954
+              },
+              "size_pct": 28.49,
+              "height_pct": 10.648,
+              "opacity": 1
+            },
+            {
+              "frame": 14,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 50.0
+              },
+              "size_pct": 27.917,
+              "height_pct": 10.37,
+              "opacity": 1
+            }
+          ],
+          "bounds_status": "estimated unoccluded word geometry",
+          "occluded_by": null
+        }
+      ],
+      "accents": [
+        {
+          "id": "x_green_lower_left",
+          "text": "×",
+          "position": {
+            "x_pct": 29.69,
+            "y_pct": 66.43
+          },
+          "size_pct": 0.625,
+          "color": "#93EF62",
+          "rotation_deg_clockwise_approx": -2,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              5,
+              13
+            ]
+          ],
+          "invisible_frames": [
+            0,
+            2,
+            4,
+            14
+          ],
+          "size_keyframes": [
+            {
+              "frame": 1,
+              "size_pct": 0.625,
+              "height_pct": 1.111
+            },
+            {
+              "frame": 3,
+              "size_pct": 1.875,
+              "height_pct": 3.611
+            },
+            {
+              "frame": 5,
+              "size_pct": 3.333,
+              "height_pct": 6.111
+            },
+            {
+              "frame": 6,
+              "size_pct": 3.75,
+              "height_pct": 7.13
+            },
+            {
+              "frame": 7,
+              "size_pct": 4.167,
+              "height_pct": 7.87
+            },
+            {
+              "frame": 8,
+              "size_pct": 3.75,
+              "height_pct": 7.13
+            },
+            {
+              "frame": 9,
+              "size_pct": 3.385,
+              "height_pct": 6.389
+            },
+            {
+              "frame": 10,
+              "size_pct": 3.385,
+              "height_pct": 6.389
+            },
+            {
+              "frame": 11,
+              "size_pct": 3.385,
+              "height_pct": 6.389
+            },
+            {
+              "frame": 12,
+              "size_pct": 3.281,
+              "height_pct": 6.019
+            },
+            {
+              "frame": 13,
+              "size_pct": 3.281,
+              "height_pct": 6.019
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        },
+        {
+          "id": "x_white_upper_right",
+          "text": "×",
+          "position": {
+            "x_pct": 72.19,
+            "y_pct": 34.8
+          },
+          "size_pct": 0.833,
+          "color": "#E6ECD9",
+          "rotation_deg_clockwise_approx": 18,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              11,
+              11
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "invisible_frames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            12,
+            14
+          ],
+          "size_keyframes": [
+            {
+              "frame": 11,
+              "size_pct": 0.833,
+              "height_pct": 1.296
+            },
+            {
+              "frame": 13,
+              "size_pct": 2.396,
+              "height_pct": 4.074
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        }
+      ],
+      "effects": [
+        {
+          "type": "scale_down",
+          "target": "GAME",
+          "intensity_px": null,
+          "anchor": {
+            "x_pct": 50,
+            "y_pct": 50
+          },
+          "clipped_frames": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "diagonal_scratch_overlay",
+          "target": "GAME / gap GAME-TIME",
+          "intensity_px": null,
+          "description": "Thin off-white paired slashes, not a digital displacement; slight rise to right. At f45 screenshot: approximately from (44.2%,51.7%) to (63.0%,49.6%) for lower long stroke; upper from (44%,50.7%) to (58%,48.5%).",
+          "stroke_width_px_approx": [
+            1,
+            3
+          ],
+          "visible_range": [
+            2,
+            55
+          ],
+          "blend": "normal",
+          "occluded_by": "wipe"
+        }
+      ],
+      "transition": null
+    },
+    {
+      "frame_start": 15,
+      "frame_end": 17,
+      "time_start_s": 0.5,
+      "time_end_exclusive_s": 0.6,
+      "name": "GAME outline hold",
+      "background": "#010201",
+      "elements": [
+        {
+          "text": "GAME",
+          "position": {
+            "x_pct": 50.0,
+            "y_pct": 49.954
+          },
+          "size_pct": 27.708,
+          "height_pct": 10.278,
+          "opacity": 1,
+          "color": "#E6ECD9",
+          "style": {
+            "outline_color": "#E6ECD9",
+            "outline_width_px_approx": 2,
+            "filled_characters": "",
+            "fill_color": "#E6ECD9",
+            "fill_opacity_by_character": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "outline_opacity": "1 relative to the visible stroke; source layer alpha unknown"
+          },
+          "keyframes": [
+            {
+              "frame": 15,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 49.954
+              },
+              "size_pct": 27.708,
+              "height_pct": 10.278,
+              "opacity": 1
+            },
+            {
+              "frame": 17,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 49.954
+              },
+              "size_pct": 27.708,
+              "height_pct": 10.278,
+              "opacity": 1
+            }
+          ],
+          "bounds_status": "measured visible word bbox",
+          "occluded_by": null
+        }
+      ],
+      "accents": [
+        {
+          "id": "x_green_lower_left",
+          "text": "×",
+          "position": {
+            "x_pct": 29.69,
+            "y_pct": 66.43
+          },
+          "size_pct": 3.333,
+          "color": "#93EF62",
+          "rotation_deg_clockwise_approx": -2,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              15,
+              15
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "invisible_frames": [
+            16
+          ],
+          "size_keyframes": [
+            {
+              "frame": 15,
+              "size_pct": 3.333,
+              "height_pct": 6.111
+            },
+            {
+              "frame": 17,
+              "size_pct": 3.333,
+              "height_pct": 6.111
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        },
+        {
+          "id": "x_white_upper_right",
+          "text": "×",
+          "position": {
+            "x_pct": 72.19,
+            "y_pct": 34.8
+          },
+          "size_pct": 3.958,
+          "color": "#E6ECD9",
+          "rotation_deg_clockwise_approx": 18,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              15,
+              17
+            ]
+          ],
+          "invisible_frames": [],
+          "size_keyframes": [
+            {
+              "frame": 15,
+              "size_pct": 3.958,
+              "height_pct": 6.852
+            },
+            {
+              "frame": 16,
+              "size_pct": 4.635,
+              "height_pct": 7.963
+            },
+            {
+              "frame": 17,
+              "size_pct": 5.156,
+              "height_pct": 8.796
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        }
+      ],
+      "effects": [
+        {
+          "type": "diagonal_scratch_overlay",
+          "target": "GAME / gap GAME-TIME",
+          "intensity_px": null,
+          "description": "Thin off-white paired slashes, not a digital displacement; slight rise to right. At f45 screenshot: approximately from (44.2%,51.7%) to (63.0%,49.6%) for lower long stroke; upper from (44%,50.7%) to (58%,48.5%).",
+          "stroke_width_px_approx": [
+            1,
+            3
+          ],
+          "visible_range": [
+            2,
+            55
+          ],
+          "blend": "normal",
+          "occluded_by": "wipe"
+        }
+      ],
+      "transition": null
+    },
+    {
+      "frame_start": 18,
+      "frame_end": 22,
+      "time_start_s": 0.6,
+      "time_end_exclusive_s": 0.766667,
+      "name": "G fills",
+      "background": "#010201",
+      "elements": [
+        {
+          "text": "GAME",
+          "position": {
+            "x_pct": 50.0,
+            "y_pct": 49.954
+          },
+          "size_pct": 27.708,
+          "height_pct": 10.278,
+          "opacity": 1,
+          "color": "#E6ECD9",
+          "style": {
+            "outline_color": "#E6ECD9",
+            "outline_width_px_approx": 2,
+            "filled_characters": "G",
+            "fill_color": "#E6ECD9",
+            "fill_opacity_by_character": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "outline_opacity": "1 relative to the visible stroke; source layer alpha unknown"
+          },
+          "keyframes": [
+            {
+              "frame": 18,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 49.954
+              },
+              "size_pct": 27.708,
+              "height_pct": 10.278,
+              "opacity": 1
+            },
+            {
+              "frame": 22,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 49.954
+              },
+              "size_pct": 27.708,
+              "height_pct": 10.278,
+              "opacity": 1
+            }
+          ],
+          "bounds_status": "measured visible word bbox",
+          "occluded_by": null
+        }
+      ],
+      "accents": [
+        {
+          "id": "x_green_lower_left",
+          "text": "×",
+          "position": {
+            "x_pct": 29.69,
+            "y_pct": 66.43
+          },
+          "size_pct": 3.229,
+          "color": "#93EF62",
+          "rotation_deg_clockwise_approx": -2,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              18,
+              22
+            ]
+          ],
+          "invisible_frames": [],
+          "size_keyframes": [
+            {
+              "frame": 18,
+              "size_pct": 3.229,
+              "height_pct": 6.019
+            },
+            {
+              "frame": 19,
+              "size_pct": 4.271,
+              "height_pct": 7.778
+            },
+            {
+              "frame": 20,
+              "size_pct": 3.229,
+              "height_pct": 6.019
+            },
+            {
+              "frame": 21,
+              "size_pct": 3.229,
+              "height_pct": 6.204
+            },
+            {
+              "frame": 22,
+              "size_pct": 3.229,
+              "height_pct": 6.204
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        },
+        {
+          "id": "x_white_upper_right",
+          "text": "×",
+          "position": {
+            "x_pct": 72.19,
+            "y_pct": 34.8
+          },
+          "size_pct": 4.635,
+          "color": "#E6ECD9",
+          "rotation_deg_clockwise_approx": 18,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              18,
+              22
+            ]
+          ],
+          "invisible_frames": [],
+          "size_keyframes": [
+            {
+              "frame": 18,
+              "size_pct": 4.635,
+              "height_pct": 7.963
+            },
+            {
+              "frame": 19,
+              "size_pct": 4.167,
+              "height_pct": 7.222
+            },
+            {
+              "frame": 20,
+              "size_pct": 4.167,
+              "height_pct": 7.222
+            },
+            {
+              "frame": 21,
+              "size_pct": 4.167,
+              "height_pct": 7.222
+            },
+            {
+              "frame": 22,
+              "size_pct": 3.958,
+              "height_pct": 6.852
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        }
+      ],
+      "effects": [
+        {
+          "type": "hard_fill_switch",
+          "target": "G",
+          "intensity_px": 0
+        },
+        {
+          "type": "diagonal_scratch_overlay",
+          "target": "GAME / gap GAME-TIME",
+          "intensity_px": null,
+          "description": "Thin off-white paired slashes, not a digital displacement; slight rise to right. At f45 screenshot: approximately from (44.2%,51.7%) to (63.0%,49.6%) for lower long stroke; upper from (44%,50.7%) to (58%,48.5%).",
+          "stroke_width_px_approx": [
+            1,
+            3
+          ],
+          "visible_range": [
+            2,
+            55
+          ],
+          "blend": "normal",
+          "occluded_by": "wipe"
+        }
+      ],
+      "transition": null
+    },
+    {
+      "frame_start": 23,
+      "frame_end": 27,
+      "time_start_s": 0.766667,
+      "time_end_exclusive_s": 0.933333,
+      "name": "A fills",
+      "background": "#010201",
+      "elements": [
+        {
+          "text": "GAME",
+          "position": {
+            "x_pct": 50.0,
+            "y_pct": 49.954
+          },
+          "size_pct": 27.708,
+          "height_pct": 10.278,
+          "opacity": 1,
+          "color": "#E6ECD9",
+          "style": {
+            "outline_color": "#E6ECD9",
+            "outline_width_px_approx": 2,
+            "filled_characters": "GA",
+            "fill_color": "#E6ECD9",
+            "fill_opacity_by_character": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "outline_opacity": "1 relative to the visible stroke; source layer alpha unknown"
+          },
+          "keyframes": [
+            {
+              "frame": 23,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 49.954
+              },
+              "size_pct": 27.708,
+              "height_pct": 10.278,
+              "opacity": 1
+            },
+            {
+              "frame": 27,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 49.954
+              },
+              "size_pct": 27.708,
+              "height_pct": 10.278,
+              "opacity": 1
+            }
+          ],
+          "bounds_status": "measured visible word bbox",
+          "occluded_by": null
+        }
+      ],
+      "accents": [
+        {
+          "id": "x_green_lower_left",
+          "text": "×",
+          "position": {
+            "x_pct": 29.69,
+            "y_pct": 66.43
+          },
+          "size_pct": 3.229,
+          "color": "#93EF62",
+          "rotation_deg_clockwise_approx": -2,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              23,
+              23
+            ],
+            [
+              25,
+              27
+            ]
+          ],
+          "invisible_frames": [
+            24
+          ],
+          "size_keyframes": [
+            {
+              "frame": 23,
+              "size_pct": 3.229,
+              "height_pct": 6.204
+            },
+            {
+              "frame": 25,
+              "size_pct": 3.333,
+              "height_pct": 6.204
+            },
+            {
+              "frame": 26,
+              "size_pct": 3.333,
+              "height_pct": 6.204
+            },
+            {
+              "frame": 27,
+              "size_pct": 3.333,
+              "height_pct": 6.019
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        },
+        {
+          "id": "x_white_upper_right",
+          "text": "×",
+          "position": {
+            "x_pct": 72.19,
+            "y_pct": 34.8
+          },
+          "size_pct": 3.958,
+          "color": "#E6ECD9",
+          "rotation_deg_clockwise_approx": 18,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              23,
+              23
+            ],
+            [
+              25,
+              25
+            ],
+            [
+              27,
+              27
+            ]
+          ],
+          "invisible_frames": [
+            24,
+            26
+          ],
+          "size_keyframes": [
+            {
+              "frame": 23,
+              "size_pct": 3.958,
+              "height_pct": 6.852
+            },
+            {
+              "frame": 25,
+              "size_pct": 4.01,
+              "height_pct": 6.852
+            },
+            {
+              "frame": 27,
+              "size_pct": 4.01,
+              "height_pct": 6.852
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        },
+        {
+          "id": "x_green_upper_left",
+          "text": "×",
+          "position": {
+            "x_pct": 21.15,
+            "y_pct": 19.95
+          },
+          "size_pct": 0.625,
+          "color": "#93EF62",
+          "rotation_deg_clockwise_approx": 0,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              27,
+              27
+            ]
+          ],
+          "invisible_frames": [
+            23,
+            24,
+            25,
+            26
+          ],
+          "size_keyframes": [
+            {
+              "frame": 27,
+              "size_pct": 0.625,
+              "height_pct": 1.204
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        }
+      ],
+      "effects": [
+        {
+          "type": "hard_fill_switch",
+          "target": "A",
+          "intensity_px": 0
+        },
+        {
+          "type": "diagonal_scratch_overlay",
+          "target": "GAME / gap GAME-TIME",
+          "intensity_px": null,
+          "description": "Thin off-white paired slashes, not a digital displacement; slight rise to right. At f45 screenshot: approximately from (44.2%,51.7%) to (63.0%,49.6%) for lower long stroke; upper from (44%,50.7%) to (58%,48.5%).",
+          "stroke_width_px_approx": [
+            1,
+            3
+          ],
+          "visible_range": [
+            2,
+            55
+          ],
+          "blend": "normal",
+          "occluded_by": "wipe"
+        }
+      ],
+      "transition": null
+    },
+    {
+      "frame_start": 28,
+      "frame_end": 28,
+      "time_start_s": 0.933333,
+      "time_end_exclusive_s": 0.966667,
+      "name": "M fills",
+      "background": "#010201",
+      "elements": [
+        {
+          "text": "GAME",
+          "position": {
+            "x_pct": 50.0,
+            "y_pct": 49.954
+          },
+          "size_pct": 27.708,
+          "height_pct": 10.278,
+          "opacity": 1,
+          "color": "#E6ECD9",
+          "style": {
+            "outline_color": "#E6ECD9",
+            "outline_width_px_approx": 2,
+            "filled_characters": "GAM",
+            "fill_color": "#E6ECD9",
+            "fill_opacity_by_character": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "outline_opacity": "1 relative to the visible stroke; source layer alpha unknown"
+          },
+          "keyframes": [
+            {
+              "frame": 28,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 49.954
+              },
+              "size_pct": 27.708,
+              "height_pct": 10.278,
+              "opacity": 1
+            }
+          ],
+          "bounds_status": "measured visible word bbox",
+          "occluded_by": null
+        }
+      ],
+      "accents": [
+        {
+          "id": "x_green_lower_left",
+          "text": "×",
+          "position": {
+            "x_pct": 29.69,
+            "y_pct": 66.43
+          },
+          "size_pct": 2.188,
+          "color": "#93EF62",
+          "rotation_deg_clockwise_approx": -2,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              28,
+              28
+            ]
+          ],
+          "invisible_frames": [],
+          "size_keyframes": [
+            {
+              "frame": 28,
+              "size_pct": 2.188,
+              "height_pct": 3.981
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        },
+        {
+          "id": "x_white_upper_right",
+          "text": "×",
+          "position": {
+            "x_pct": 72.19,
+            "y_pct": 34.8
+          },
+          "size_pct": 3.958,
+          "color": "#E6ECD9",
+          "rotation_deg_clockwise_approx": 18,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              28,
+              28
+            ]
+          ],
+          "invisible_frames": [],
+          "size_keyframes": [
+            {
+              "frame": 28,
+              "size_pct": 3.958,
+              "height_pct": 7.037
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        }
+      ],
+      "effects": [
+        {
+          "type": "hard_fill_switch",
+          "target": "M",
+          "intensity_px": 0
+        },
+        {
+          "type": "diagonal_scratch_overlay",
+          "target": "GAME / gap GAME-TIME",
+          "intensity_px": null,
+          "description": "Thin off-white paired slashes, not a digital displacement; slight rise to right. At f45 screenshot: approximately from (44.2%,51.7%) to (63.0%,49.6%) for lower long stroke; upper from (44%,50.7%) to (58%,48.5%).",
+          "stroke_width_px_approx": [
+            1,
+            3
+          ],
+          "visible_range": [
+            2,
+            55
+          ],
+          "blend": "normal",
+          "occluded_by": "wipe"
+        }
+      ],
+      "transition": null
+    },
+    {
+      "frame_start": 29,
+      "frame_end": 32,
+      "time_start_s": 0.966667,
+      "time_end_exclusive_s": 1.1,
+      "name": "T and I rise from below",
+      "background": "#010201",
+      "elements": [
+        {
+          "text": "GAME",
+          "position": {
+            "x_pct": 50.0,
+            "y_pct": 49.954
+          },
+          "size_pct": 27.708,
+          "height_pct": 10.278,
+          "opacity": 1,
+          "color": "#E6ECD9",
+          "style": {
+            "outline_color": "#E6ECD9",
+            "outline_width_px_approx": 2,
+            "filled_characters": "GAM",
+            "fill_color": "#E6ECD9",
+            "fill_opacity_by_character": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "outline_opacity": "1 relative to the visible stroke; source layer alpha unknown"
+          },
+          "keyframes": [
+            {
+              "frame": 29,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 49.954
+              },
+              "size_pct": 27.708,
+              "height_pct": 10.278,
+              "opacity": 1
+            },
+            {
+              "frame": 30,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 49.907
+              },
+              "size_pct": 27.708,
+              "height_pct": 10.37,
+              "opacity": 1
+            },
+            {
+              "frame": 31,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 49.676
+              },
+              "size_pct": 27.708,
+              "height_pct": 10.278,
+              "opacity": 1
+            },
+            {
+              "frame": 32,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 49.352
+              },
+              "size_pct": 27.708,
+              "height_pct": 10.37,
+              "opacity": 1
+            }
+          ],
+          "bounds_status": "measured visible word bbox",
+          "occluded_by": null
+        },
+        {
+          "id": "time_glyph_1",
+          "text": "T",
+          "position": {
+            "x_pct": 39.896,
+            "y_pct": 71.019
+          },
+          "size_pct": 7.708,
+          "height_pct": 12.037,
+          "opacity": 0.41,
+          "color": "#93EF62",
+          "keyframes": [
+            {
+              "frame": 29,
+              "position": {
+                "x_pct": 39.896,
+                "y_pct": 71.019
+              },
+              "size_pct": 7.708,
+              "height_pct": 12.037,
+              "opacity": 0.41
+            },
+            {
+              "frame": 30,
+              "position": {
+                "x_pct": 39.844,
+                "y_pct": 66.019
+              },
+              "size_pct": 7.812,
+              "height_pct": 12.037,
+              "opacity": 0.8
+            },
+            {
+              "frame": 31,
+              "position": {
+                "x_pct": 39.844,
+                "y_pct": 63.333
+              },
+              "size_pct": 7.812,
+              "height_pct": 12.222,
+              "opacity": 1
+            },
+            {
+              "frame": 32,
+              "position": {
+                "x_pct": 39.844,
+                "y_pct": 62.963
+              },
+              "size_pct": 7.812,
+              "height_pct": 12.222,
+              "opacity": 1
+            }
+          ],
+          "visible_range": [
+            29,
+            32
+          ],
+          "opacity_method": "estimated from median glyph luminance relative to opaque text and background"
+        },
+        {
+          "id": "time_glyph_2",
+          "text": "I",
+          "position": {
+            "x_pct": 45.312,
+            "y_pct": 73.148
+          },
+          "size_pct": 1.875,
+          "height_pct": 11.852,
+          "opacity": 0.21,
+          "color": "#93EF62",
+          "keyframes": [
+            {
+              "frame": 31,
+              "position": {
+                "x_pct": 45.312,
+                "y_pct": 73.148
+              },
+              "size_pct": 1.875,
+              "height_pct": 11.852,
+              "opacity": 0.21
+            },
+            {
+              "frame": 32,
+              "position": {
+                "x_pct": 45.312,
+                "y_pct": 67.87
+              },
+              "size_pct": 2.292,
+              "height_pct": 12.037,
+              "opacity": 0.6
+            }
+          ],
+          "visible_range": [
+            31,
+            32
+          ],
+          "opacity_method": "estimated from median glyph luminance relative to opaque text and background"
+        }
+      ],
+      "accents": [
+        {
+          "id": "x_green_lower_left",
+          "text": "×",
+          "position": {
+            "x_pct": 29.69,
+            "y_pct": 66.43
+          },
+          "size_pct": 1.042,
+          "color": "#93EF62",
+          "rotation_deg_clockwise_approx": -2,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              29,
+              29
+            ]
+          ],
+          "invisible_frames": [
+            30,
+            31,
+            32
+          ],
+          "size_keyframes": [
+            {
+              "frame": 29,
+              "size_pct": 1.042,
+              "height_pct": 2.037
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        },
+        {
+          "id": "x_white_upper_right",
+          "text": "×",
+          "position": {
+            "x_pct": 72.19,
+            "y_pct": 34.8
+          },
+          "size_pct": 5.104,
+          "color": "#E6ECD9",
+          "rotation_deg_clockwise_approx": 18,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              29,
+              32
+            ]
+          ],
+          "invisible_frames": [],
+          "size_keyframes": [
+            {
+              "frame": 29,
+              "size_pct": 5.104,
+              "height_pct": 9.167
+            },
+            {
+              "frame": 30,
+              "size_pct": 3.958,
+              "height_pct": 7.037
+            },
+            {
+              "frame": 31,
+              "size_pct": 3.958,
+              "height_pct": 7.13
+            },
+            {
+              "frame": 32,
+              "size_pct": 3.958,
+              "height_pct": 7.13
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        },
+        {
+          "id": "x_green_upper_left",
+          "text": "×",
+          "position": {
+            "x_pct": 21.15,
+            "y_pct": 19.95
+          },
+          "size_pct": 1.927,
+          "color": "#93EF62",
+          "rotation_deg_clockwise_approx": 0,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              29,
+              29
+            ],
+            [
+              31,
+              32
+            ]
+          ],
+          "invisible_frames": [
+            30
+          ],
+          "size_keyframes": [
+            {
+              "frame": 29,
+              "size_pct": 1.927,
+              "height_pct": 3.611
+            },
+            {
+              "frame": 31,
+              "size_pct": 3.333,
+              "height_pct": 6.019
+            },
+            {
+              "frame": 32,
+              "size_pct": 3.75,
+              "height_pct": 7.037
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        }
+      ],
+      "effects": [
+        {
+          "type": "staggered_slide_up_and_fade",
+          "target": "T, I",
+          "intensity_px": 115,
+          "direction": "up",
+          "note": "maximum initial vertical offset relative to settled baseline; varies with glyph"
+        },
+        {
+          "type": "diagonal_scratch_overlay",
+          "target": "GAME / gap GAME-TIME",
+          "intensity_px": null,
+          "description": "Thin off-white paired slashes, not a digital displacement; slight rise to right. At f45 screenshot: approximately from (44.2%,51.7%) to (63.0%,49.6%) for lower long stroke; upper from (44%,50.7%) to (58%,48.5%).",
+          "stroke_width_px_approx": [
+            1,
+            3
+          ],
+          "visible_range": [
+            2,
+            55
+          ],
+          "blend": "normal",
+          "occluded_by": "wipe"
+        }
+      ],
+      "transition": null
+    },
+    {
+      "frame_start": 33,
+      "frame_end": 37,
+      "time_start_s": 1.1,
+      "time_end_exclusive_s": 1.266667,
+      "name": "E fills in GAME; M and E enter TIME",
+      "background": "#010201",
+      "elements": [
+        {
+          "text": "GAME",
+          "position": {
+            "x_pct": 50.0,
+            "y_pct": 48.981
+          },
+          "size_pct": 27.708,
+          "height_pct": 10.185,
+          "opacity": 1,
+          "color": "#E6ECD9",
+          "style": {
+            "outline_color": "#E6ECD9",
+            "outline_width_px_approx": 2,
+            "filled_characters": "GAME",
+            "fill_color": "#E6ECD9",
+            "fill_opacity_by_character": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "outline_opacity": "1 relative to the visible stroke; source layer alpha unknown"
+          },
+          "keyframes": [
+            {
+              "frame": 33,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 48.981
+              },
+              "size_pct": 27.708,
+              "height_pct": 10.185,
+              "opacity": 1
+            },
+            {
+              "frame": 34,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 48.519
+              },
+              "size_pct": 27.708,
+              "height_pct": 10.37,
+              "opacity": 1
+            },
+            {
+              "frame": 35,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 47.87
+              },
+              "size_pct": 27.708,
+              "height_pct": 10.185,
+              "opacity": 1
+            },
+            {
+              "frame": 36,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 47.407
+              },
+              "size_pct": 27.708,
+              "height_pct": 10.37,
+              "opacity": 1
+            },
+            {
+              "frame": 37,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 46.667
+              },
+              "size_pct": 27.708,
+              "height_pct": 10.37,
+              "opacity": 1
+            }
+          ],
+          "bounds_status": "measured visible word bbox",
+          "occluded_by": null
+        },
+        {
+          "id": "time_glyph_1",
+          "text": "T",
+          "position": {
+            "x_pct": 39.844,
+            "y_pct": 62.5
+          },
+          "size_pct": 7.812,
+          "height_pct": 12.037,
+          "opacity": 1,
+          "color": "#93EF62",
+          "keyframes": [
+            {
+              "frame": 33,
+              "position": {
+                "x_pct": 39.844,
+                "y_pct": 62.5
+              },
+              "size_pct": 7.812,
+              "height_pct": 12.037,
+              "opacity": 1
+            },
+            {
+              "frame": 34,
+              "position": {
+                "x_pct": 39.844,
+                "y_pct": 62.037
+              },
+              "size_pct": 7.812,
+              "height_pct": 12.222,
+              "opacity": 1
+            },
+            {
+              "frame": 35,
+              "position": {
+                "x_pct": 39.844,
+                "y_pct": 61.481
+              },
+              "size_pct": 7.812,
+              "height_pct": 12.222,
+              "opacity": 1
+            },
+            {
+              "frame": 36,
+              "position": {
+                "x_pct": 39.844,
+                "y_pct": 60.833
+              },
+              "size_pct": 7.812,
+              "height_pct": 12.037,
+              "opacity": 1
+            },
+            {
+              "frame": 37,
+              "position": {
+                "x_pct": 39.844,
+                "y_pct": 60.185
+              },
+              "size_pct": 7.812,
+              "height_pct": 12.222,
+              "opacity": 1
+            }
+          ],
+          "visible_range": [
+            33,
+            37
+          ],
+          "opacity_method": "estimated from median glyph luminance relative to opaque text and background"
+        },
+        {
+          "id": "time_glyph_2",
+          "text": "I",
+          "position": {
+            "x_pct": 45.312,
+            "y_pct": 62.5
+          },
+          "size_pct": 2.292,
+          "height_pct": 12.037,
+          "opacity": 1,
+          "color": "#93EF62",
+          "keyframes": [
+            {
+              "frame": 33,
+              "position": {
+                "x_pct": 45.312,
+                "y_pct": 62.5
+              },
+              "size_pct": 2.292,
+              "height_pct": 12.037,
+              "opacity": 1
+            },
+            {
+              "frame": 34,
+              "position": {
+                "x_pct": 45.312,
+                "y_pct": 62.037
+              },
+              "size_pct": 2.292,
+              "height_pct": 12.222,
+              "opacity": 1
+            },
+            {
+              "frame": 35,
+              "position": {
+                "x_pct": 45.312,
+                "y_pct": 61.481
+              },
+              "size_pct": 2.292,
+              "height_pct": 12.222,
+              "opacity": 1
+            },
+            {
+              "frame": 36,
+              "position": {
+                "x_pct": 45.312,
+                "y_pct": 60.833
+              },
+              "size_pct": 2.292,
+              "height_pct": 12.037,
+              "opacity": 1
+            },
+            {
+              "frame": 37,
+              "position": {
+                "x_pct": 45.312,
+                "y_pct": 60.185
+              },
+              "size_pct": 2.292,
+              "height_pct": 12.222,
+              "opacity": 1
+            }
+          ],
+          "visible_range": [
+            33,
+            37
+          ],
+          "opacity_method": "estimated from median glyph luminance relative to opaque text and background"
+        },
+        {
+          "id": "time_glyph_3",
+          "text": "M",
+          "position": {
+            "x_pct": 51.979,
+            "y_pct": 69.352
+          },
+          "size_pct": 9.375,
+          "height_pct": 12.037,
+          "opacity": 0.4,
+          "color": "#93EF62",
+          "keyframes": [
+            {
+              "frame": 34,
+              "position": {
+                "x_pct": 51.979,
+                "y_pct": 69.352
+              },
+              "size_pct": 9.375,
+              "height_pct": 12.037,
+              "opacity": 0.4
+            },
+            {
+              "frame": 35,
+              "position": {
+                "x_pct": 51.979,
+                "y_pct": 63.889
+              },
+              "size_pct": 9.375,
+              "height_pct": 12.222,
+              "opacity": 0.8
+            },
+            {
+              "frame": 36,
+              "position": {
+                "x_pct": 51.979,
+                "y_pct": 60.833
+              },
+              "size_pct": 9.375,
+              "height_pct": 12.037,
+              "opacity": 1
+            },
+            {
+              "frame": 37,
+              "position": {
+                "x_pct": 51.979,
+                "y_pct": 60.185
+              },
+              "size_pct": 9.375,
+              "height_pct": 12.222,
+              "opacity": 1
+            }
+          ],
+          "visible_range": [
+            34,
+            37
+          ],
+          "opacity_method": "estimated from median glyph luminance relative to opaque text and background"
+        },
+        {
+          "id": "time_glyph_4",
+          "text": "E",
+          "position": {
+            "x_pct": 60.677,
+            "y_pct": 70.741
+          },
+          "size_pct": 6.354,
+          "height_pct": 11.852,
+          "opacity": 0.2,
+          "color": "#93EF62",
+          "keyframes": [
+            {
+              "frame": 36,
+              "position": {
+                "x_pct": 60.677,
+                "y_pct": 70.741
+              },
+              "size_pct": 6.354,
+              "height_pct": 11.852,
+              "opacity": 0.2
+            },
+            {
+              "frame": 37,
+              "position": {
+                "x_pct": 60.729,
+                "y_pct": 65.093
+              },
+              "size_pct": 6.458,
+              "height_pct": 12.037,
+              "opacity": 0.6
+            }
+          ],
+          "visible_range": [
+            36,
+            37
+          ],
+          "opacity_method": "estimated from median glyph luminance relative to opaque text and background"
+        }
+      ],
+      "accents": [
+        {
+          "id": "x_white_upper_right",
+          "text": "×",
+          "position": {
+            "x_pct": 72.19,
+            "y_pct": 34.8
+          },
+          "size_pct": 3.958,
+          "color": "#E6ECD9",
+          "rotation_deg_clockwise_approx": 18,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              33,
+              33
+            ],
+            [
+              35,
+              37
+            ]
+          ],
+          "invisible_frames": [
+            34
+          ],
+          "size_keyframes": [
+            {
+              "frame": 33,
+              "size_pct": 3.958,
+              "height_pct": 7.13
+            },
+            {
+              "frame": 35,
+              "size_pct": 4.062,
+              "height_pct": 6.852
+            },
+            {
+              "frame": 36,
+              "size_pct": 4.062,
+              "height_pct": 6.852
+            },
+            {
+              "frame": 37,
+              "size_pct": 3.958,
+              "height_pct": 6.759
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        },
+        {
+          "id": "x_green_upper_left",
+          "text": "×",
+          "position": {
+            "x_pct": 21.15,
+            "y_pct": 19.95
+          },
+          "size_pct": 4.167,
+          "color": "#93EF62",
+          "rotation_deg_clockwise_approx": 0,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              33,
+              37
+            ]
+          ],
+          "invisible_frames": [],
+          "size_keyframes": [
+            {
+              "frame": 33,
+              "size_pct": 4.167,
+              "height_pct": 7.87
+            },
+            {
+              "frame": 34,
+              "size_pct": 3.75,
+              "height_pct": 7.037
+            },
+            {
+              "frame": 35,
+              "size_pct": 3.385,
+              "height_pct": 6.389
+            },
+            {
+              "frame": 36,
+              "size_pct": 3.385,
+              "height_pct": 6.389
+            },
+            {
+              "frame": 37,
+              "size_pct": 3.385,
+              "height_pct": 6.389
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        }
+      ],
+      "effects": [
+        {
+          "type": "hard_fill_switch",
+          "target": "E of GAME",
+          "intensity_px": 0
+        },
+        {
+          "type": "staggered_slide_up_and_fade",
+          "target": "M, E of TIME",
+          "intensity_px": 115,
+          "direction": "up"
+        },
+        {
+          "type": "slight_vertical_stretch",
+          "target": "GAME",
+          "intensity_px": null
+        },
+        {
+          "type": "diagonal_scratch_overlay",
+          "target": "GAME / gap GAME-TIME",
+          "intensity_px": null,
+          "description": "Thin off-white paired slashes, not a digital displacement; slight rise to right. At f45 screenshot: approximately from (44.2%,51.7%) to (63.0%,49.6%) for lower long stroke; upper from (44%,50.7%) to (58%,48.5%).",
+          "stroke_width_px_approx": [
+            1,
+            3
+          ],
+          "visible_range": [
+            2,
+            55
+          ],
+          "blend": "normal",
+          "occluded_by": "wipe"
+        }
+      ],
+      "transition": null
+    },
+    {
+      "frame_start": 38,
+      "frame_end": 49,
+      "time_start_s": 1.266667,
+      "time_end_exclusive_s": 1.666667,
+      "name": "GAME TIME complete; contracts and moves slightly upward",
+      "background": "#010201",
+      "elements": [
+        {
+          "text": "GAME",
+          "position": {
+            "x_pct": 50.052,
+            "y_pct": 46.111
+          },
+          "size_pct": 27.604,
+          "height_pct": 10.37,
+          "opacity": 1,
+          "color": "#E6ECD9",
+          "style": {
+            "outline_color": "#E6ECD9",
+            "outline_width_px_approx": 2,
+            "filled_characters": "GAME",
+            "fill_color": "#E6ECD9",
+            "fill_opacity_by_character": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "outline_opacity": "1 relative to the visible stroke; source layer alpha unknown"
+          },
+          "keyframes": [
+            {
+              "frame": 38,
+              "position": {
+                "x_pct": 50.052,
+                "y_pct": 46.111
+              },
+              "size_pct": 27.604,
+              "height_pct": 10.37,
+              "opacity": 1
+            },
+            {
+              "frame": 39,
+              "position": {
+                "x_pct": 50.052,
+                "y_pct": 45.556
+              },
+              "size_pct": 27.396,
+              "height_pct": 10.37,
+              "opacity": 1
+            },
+            {
+              "frame": 40,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 45.093
+              },
+              "size_pct": 27.083,
+              "height_pct": 10.185,
+              "opacity": 1
+            },
+            {
+              "frame": 41,
+              "position": {
+                "x_pct": 50.052,
+                "y_pct": 44.815
+              },
+              "size_pct": 26.771,
+              "height_pct": 10.0,
+              "opacity": 1
+            },
+            {
+              "frame": 42,
+              "position": {
+                "x_pct": 50.052,
+                "y_pct": 44.537
+              },
+              "size_pct": 26.354,
+              "height_pct": 9.815,
+              "opacity": 1
+            },
+            {
+              "frame": 43,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 44.444
+              },
+              "size_pct": 25.833,
+              "height_pct": 9.63,
+              "opacity": 1
+            },
+            {
+              "frame": 44,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 44.444
+              },
+              "size_pct": 25.417,
+              "height_pct": 9.63,
+              "opacity": 1
+            },
+            {
+              "frame": 45,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 44.63
+              },
+              "size_pct": 24.792,
+              "height_pct": 9.259,
+              "opacity": 1
+            },
+            {
+              "frame": 46,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 44.722
+              },
+              "size_pct": 24.167,
+              "height_pct": 9.074,
+              "opacity": 1
+            },
+            {
+              "frame": 47,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 44.815
+              },
+              "size_pct": 23.542,
+              "height_pct": 8.889,
+              "opacity": 1
+            },
+            {
+              "frame": 48,
+              "position": {
+                "x_pct": 50.052,
+                "y_pct": 45.0
+              },
+              "size_pct": 23.021,
+              "height_pct": 8.519,
+              "opacity": 1
+            },
+            {
+              "frame": 49,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 45.093
+              },
+              "size_pct": 22.5,
+              "height_pct": 8.333,
+              "opacity": 1
+            }
+          ],
+          "bounds_status": "measured visible word bbox",
+          "occluded_by": null
+        },
+        {
+          "text": "TIME",
+          "position": {
+            "x_pct": 49.948,
+            "y_pct": 59.537
+          },
+          "size_pct": 27.812,
+          "height_pct": 12.037,
+          "opacity": 1,
+          "color": "#93EF62",
+          "keyframes": [
+            {
+              "frame": 38,
+              "position": {
+                "x_pct": 49.948,
+                "y_pct": 59.537
+              },
+              "size_pct": 27.812,
+              "height_pct": 12.037,
+              "opacity": 1
+            },
+            {
+              "frame": 39,
+              "position": {
+                "x_pct": 49.896,
+                "y_pct": 58.981
+              },
+              "size_pct": 27.708,
+              "height_pct": 12.037,
+              "opacity": 1
+            },
+            {
+              "frame": 40,
+              "position": {
+                "x_pct": 49.896,
+                "y_pct": 58.333
+              },
+              "size_pct": 27.292,
+              "height_pct": 11.852,
+              "opacity": 1
+            },
+            {
+              "frame": 41,
+              "position": {
+                "x_pct": 49.948,
+                "y_pct": 57.87
+              },
+              "size_pct": 26.979,
+              "height_pct": 11.667,
+              "opacity": 1
+            },
+            {
+              "frame": 42,
+              "position": {
+                "x_pct": 49.948,
+                "y_pct": 57.407
+              },
+              "size_pct": 26.562,
+              "height_pct": 11.481,
+              "opacity": 1
+            },
+            {
+              "frame": 43,
+              "position": {
+                "x_pct": 49.896,
+                "y_pct": 57.13
+              },
+              "size_pct": 26.042,
+              "height_pct": 11.296,
+              "opacity": 1
+            },
+            {
+              "frame": 44,
+              "position": {
+                "x_pct": 49.948,
+                "y_pct": 56.852
+              },
+              "size_pct": 25.521,
+              "height_pct": 11.111,
+              "opacity": 1
+            },
+            {
+              "frame": 45,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 56.667
+              },
+              "size_pct": 25.0,
+              "height_pct": 10.741,
+              "opacity": 1
+            },
+            {
+              "frame": 46,
+              "position": {
+                "x_pct": 49.896,
+                "y_pct": 56.574
+              },
+              "size_pct": 24.375,
+              "height_pct": 10.556,
+              "opacity": 1
+            },
+            {
+              "frame": 47,
+              "position": {
+                "x_pct": 49.948,
+                "y_pct": 56.389
+              },
+              "size_pct": 23.854,
+              "height_pct": 10.185,
+              "opacity": 1
+            },
+            {
+              "frame": 48,
+              "position": {
+                "x_pct": 49.948,
+                "y_pct": 56.296
+              },
+              "size_pct": 23.229,
+              "height_pct": 10.0,
+              "opacity": 1
+            },
+            {
+              "frame": 49,
+              "position": {
+                "x_pct": 49.948,
+                "y_pct": 56.019
+              },
+              "size_pct": 22.604,
+              "height_pct": 9.815,
+              "opacity": 1
+            }
+          ],
+          "bounds_status": "measured visible bbox",
+          "occluded_by": null
+        }
+      ],
+      "accents": [
+        {
+          "id": "x_white_upper_right",
+          "text": "×",
+          "position": {
+            "x_pct": 72.19,
+            "y_pct": 34.8
+          },
+          "size_pct": 2.656,
+          "color": "#E6ECD9",
+          "rotation_deg_clockwise_approx": 18,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              38,
+              39
+            ]
+          ],
+          "invisible_frames": [
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49
+          ],
+          "size_keyframes": [
+            {
+              "frame": 38,
+              "size_pct": 2.656,
+              "height_pct": 4.537
+            },
+            {
+              "frame": 39,
+              "size_pct": 1.354,
+              "height_pct": 2.222
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        },
+        {
+          "id": "x_green_upper_left",
+          "text": "×",
+          "position": {
+            "x_pct": 21.15,
+            "y_pct": 19.95
+          },
+          "size_pct": 3.281,
+          "color": "#93EF62",
+          "rotation_deg_clockwise_approx": 0,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              38,
+              39
+            ],
+            [
+              41,
+              41
+            ],
+            [
+              43,
+              49
+            ]
+          ],
+          "invisible_frames": [
+            40,
+            42
+          ],
+          "size_keyframes": [
+            {
+              "frame": 38,
+              "size_pct": 3.281,
+              "height_pct": 6.019
+            },
+            {
+              "frame": 39,
+              "size_pct": 3.281,
+              "height_pct": 6.019
+            },
+            {
+              "frame": 41,
+              "size_pct": 3.333,
+              "height_pct": 6.019
+            },
+            {
+              "frame": 43,
+              "size_pct": 3.333,
+              "height_pct": 6.019
+            },
+            {
+              "frame": 44,
+              "size_pct": 3.229,
+              "height_pct": 6.019
+            },
+            {
+              "frame": 45,
+              "size_pct": 4.27,
+              "height_pct": 7.78
+            },
+            {
+              "frame": 46,
+              "size_pct": 3.23,
+              "height_pct": 6.02
+            },
+            {
+              "frame": 47,
+              "size_pct": 3.23,
+              "height_pct": 6.02
+            },
+            {
+              "frame": 48,
+              "size_pct": 3.281,
+              "height_pct": 6.111
+            },
+            {
+              "frame": 49,
+              "size_pct": 3.281,
+              "height_pct": 6.111
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        },
+        {
+          "id": "x_white_lower_right",
+          "text": "×",
+          "position": {
+            "x_pct": 73.33,
+            "y_pct": 80.9
+          },
+          "size_pct": 2.396,
+          "color": "#E6ECD9",
+          "rotation_deg_clockwise_approx": 18,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              40,
+              40
+            ],
+            [
+              42,
+              49
+            ]
+          ],
+          "invisible_frames": [
+            38,
+            39,
+            41
+          ],
+          "size_keyframes": [
+            {
+              "frame": 40,
+              "size_pct": 2.396,
+              "height_pct": 4.074
+            },
+            {
+              "frame": 42,
+              "size_pct": 3.958,
+              "height_pct": 6.852
+            },
+            {
+              "frame": 43,
+              "size_pct": 4.635,
+              "height_pct": 7.963
+            },
+            {
+              "frame": 44,
+              "size_pct": 5.156,
+              "height_pct": 8.796
+            },
+            {
+              "frame": 45,
+              "size_pct": 4.635,
+              "height_pct": 7.963
+            },
+            {
+              "frame": 46,
+              "size_pct": 4.167,
+              "height_pct": 7.222
+            },
+            {
+              "frame": 47,
+              "size_pct": 4.167,
+              "height_pct": 7.222
+            },
+            {
+              "frame": 48,
+              "size_pct": 4.167,
+              "height_pct": 7.222
+            },
+            {
+              "frame": 49,
+              "size_pct": 3.958,
+              "height_pct": 6.852
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        }
+      ],
+      "effects": [
+        {
+          "type": "scale_down",
+          "target": "GAME TIME",
+          "intensity_px": null,
+          "anchor": {
+            "x_pct": 50,
+            "y_pct": 50
+          }
+        },
+        {
+          "type": "diagonal_scratch_overlay",
+          "target": "GAME / gap GAME-TIME",
+          "intensity_px": null,
+          "description": "Thin off-white paired slashes, not a digital displacement; slight rise to right. At f45 screenshot: approximately from (44.2%,51.7%) to (63.0%,49.6%) for lower long stroke; upper from (44%,50.7%) to (58%,48.5%).",
+          "stroke_width_px_approx": [
+            1,
+            3
+          ],
+          "visible_range": [
+            2,
+            55
+          ],
+          "blend": "normal",
+          "occluded_by": "wipe"
+        }
+      ],
+      "transition": null
+    },
+    {
+      "frame_start": 50,
+      "frame_end": 52,
+      "time_start_s": 1.666667,
+      "time_end_exclusive_s": 1.766667,
+      "name": "Thin vertical center line",
+      "background": "#010201",
+      "elements": [
+        {
+          "text": "GAME",
+          "position": {
+            "x_pct": 50.0,
+            "y_pct": 45.278
+          },
+          "size_pct": 21.875,
+          "height_pct": 8.333,
+          "opacity": 1,
+          "color": "#E6ECD9",
+          "style": {
+            "outline_color": "#E6ECD9",
+            "outline_width_px_approx": 2,
+            "filled_characters": "GAME",
+            "fill_color": "#E6ECD9",
+            "fill_opacity_by_character": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "outline_opacity": "1 relative to the visible stroke; source layer alpha unknown"
+          },
+          "keyframes": [
+            {
+              "frame": 50,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 45.278
+              },
+              "size_pct": 21.875,
+              "height_pct": 8.333,
+              "opacity": 1
+            },
+            {
+              "frame": 51,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 45.37
+              },
+              "size_pct": 21.458,
+              "height_pct": 8.148,
+              "opacity": 1
+            },
+            {
+              "frame": 52,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 45.463
+              },
+              "size_pct": 21.042,
+              "height_pct": 7.963,
+              "opacity": 1
+            }
+          ],
+          "bounds_status": "measured visible word bbox",
+          "occluded_by": null
+        },
+        {
+          "text": "TIME",
+          "position": {
+            "x_pct": 50.0,
+            "y_pct": 55.926
+          },
+          "size_pct": 22.083,
+          "height_pct": 9.63,
+          "opacity": 1,
+          "color": "#93EF62",
+          "keyframes": [
+            {
+              "frame": 50,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 55.926
+              },
+              "size_pct": 22.083,
+              "height_pct": 9.63,
+              "opacity": 1
+            },
+            {
+              "frame": 51,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 55.833
+              },
+              "size_pct": 21.667,
+              "height_pct": 9.444,
+              "opacity": 1
+            },
+            {
+              "frame": 52,
+              "position": {
+                "x_pct": 49.948,
+                "y_pct": 55.648
+              },
+              "size_pct": 21.146,
+              "height_pct": 9.074,
+              "opacity": 1
+            }
+          ],
+          "bounds_status": "measured visible bbox",
+          "occluded_by": null
+        }
+      ],
+      "accents": [
+        {
+          "id": "x_green_upper_left",
+          "text": "×",
+          "position": {
+            "x_pct": 21.15,
+            "y_pct": 19.95
+          },
+          "size_pct": 3.333,
+          "color": "#93EF62",
+          "rotation_deg_clockwise_approx": 0,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              51,
+              52
+            ]
+          ],
+          "invisible_frames": [
+            50
+          ],
+          "size_keyframes": [
+            {
+              "frame": 51,
+              "size_pct": 3.333,
+              "height_pct": 6.204
+            },
+            {
+              "frame": 52,
+              "size_pct": 3.333,
+              "height_pct": 6.204
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        },
+        {
+          "id": "x_white_lower_right",
+          "text": "×",
+          "position": {
+            "x_pct": 73.33,
+            "y_pct": 80.9
+          },
+          "size_pct": 3.958,
+          "color": "#E6ECD9",
+          "rotation_deg_clockwise_approx": 18,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              50,
+              50
+            ],
+            [
+              52,
+              52
+            ]
+          ],
+          "invisible_frames": [
+            51
+          ],
+          "size_keyframes": [
+            {
+              "frame": 50,
+              "size_pct": 3.958,
+              "height_pct": 6.852
+            },
+            {
+              "frame": 52,
+              "size_pct": 4.01,
+              "height_pct": 6.852
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        }
+      ],
+      "effects": [
+        {
+          "type": "diagonal_scratch_overlay",
+          "target": "GAME / gap GAME-TIME",
+          "intensity_px": null,
+          "description": "Thin off-white paired slashes, not a digital displacement; slight rise to right. At f45 screenshot: approximately from (44.2%,51.7%) to (63.0%,49.6%) for lower long stroke; upper from (44%,50.7%) to (58%,48.5%).",
+          "stroke_width_px_approx": [
+            1,
+            3
+          ],
+          "visible_range": [
+            2,
+            55
+          ],
+          "blend": "normal",
+          "occluded_by": "wipe"
+        }
+      ],
+      "transition": {
+        "type": "center_out_jagged_wipe",
+        "shape": "angular irregular polygon; two independently zigzagging edges, full height",
+        "origin": {
+          "x_pct": 50,
+          "y_pct": 50
+        },
+        "direction": "outward both horizontally",
+        "interpolation": "hold/step",
+        "foreground_color": "#91EC62",
+        "step": {
+          "frame_start": 50,
+          "frame_end": 52,
+          "revealed_pct": 0.052,
+          "left_edge": [
+            {
+              "x_pct": 49.974,
+              "y_pct": 0
+            },
+            {
+              "x_pct": 49.974,
+              "y_pct": 100
+            }
+          ],
+          "right_edge": [
+            {
+              "x_pct": 50.026,
+              "y_pct": 0
+            },
+            {
+              "x_pct": 50.026,
+              "y_pct": 100
+            }
+          ],
+          "note": "very dim central vertical hairline; approximate 1 px in target, not bright green yet"
+        },
+        "polygon_construction": "left_edge top-to-bottom + reversed(right_edge); clip outside canvas; no feather except antialiasing"
+      }
+    },
+    {
+      "frame_start": 53,
+      "frame_end": 55,
+      "time_start_s": 1.766667,
+      "time_end_exclusive_s": 1.866667,
+      "name": "First narrow zigzag strip, GAME TIME partly masked",
+      "background": "black + green wipe",
+      "elements": [
+        {
+          "text": "GAME",
+          "position": {
+            "x_pct": 50.0,
+            "y_pct": 45.4
+          },
+          "size_pct": 21.0,
+          "height_pct": 8.7,
+          "opacity": 1,
+          "color": "#E6ECD9",
+          "style": {
+            "outline_color": "#E6ECD9",
+            "outline_width_px_approx": 2,
+            "filled_characters": "GAME",
+            "fill_color": "#E6ECD9",
+            "fill_opacity_by_character": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "outline_opacity": "1 relative to the visible stroke; source layer alpha unknown"
+          },
+          "keyframes": [
+            {
+              "frame": 53,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 45.4
+              },
+              "size_pct": 21.0,
+              "height_pct": 8.7,
+              "opacity": 1
+            },
+            {
+              "frame": 54,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 45.4
+              },
+              "size_pct": 20.88,
+              "height_pct": 8.7,
+              "opacity": 1
+            },
+            {
+              "frame": 55,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 45.4
+              },
+              "size_pct": 20.76,
+              "height_pct": 8.7,
+              "opacity": 1
+            }
+          ],
+          "bounds_status": "estimated unoccluded word geometry",
+          "occluded_by": "wipe"
+        },
+        {
+          "text": "TIME",
+          "position": {
+            "x_pct": 50,
+            "y_pct": 55.65
+          },
+          "size_pct": 20.9,
+          "height_pct": 9.0,
+          "opacity": 1,
+          "color": "#93EF62",
+          "keyframes": [
+            {
+              "frame": 53,
+              "position": {
+                "x_pct": 50,
+                "y_pct": 55.65
+              },
+              "size_pct": 20.9,
+              "height_pct": 9.0,
+              "opacity": 1
+            },
+            {
+              "frame": 54,
+              "position": {
+                "x_pct": 50,
+                "y_pct": 55.65
+              },
+              "size_pct": 20.78,
+              "height_pct": 9.0,
+              "opacity": 1
+            },
+            {
+              "frame": 55,
+              "position": {
+                "x_pct": 50,
+                "y_pct": 55.65
+              },
+              "size_pct": 20.66,
+              "height_pct": 9.0,
+              "opacity": 1
+            }
+          ],
+          "bounds_status": "estimated unoccluded word geometry",
+          "occluded_by": "wipe"
+        }
+      ],
+      "accents": [
+        {
+          "id": "x_green_upper_left",
+          "text": "×",
+          "position": {
+            "x_pct": 21.15,
+            "y_pct": 19.95
+          },
+          "size_pct": 3.333,
+          "color": "#93EF62",
+          "rotation_deg_clockwise_approx": 0,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              53,
+              55
+            ]
+          ],
+          "invisible_frames": [],
+          "size_keyframes": [
+            {
+              "frame": 53,
+              "size_pct": 3.333,
+              "height_pct": 6.111
+            },
+            {
+              "frame": 54,
+              "size_pct": 2.24,
+              "height_pct": 3.981
+            },
+            {
+              "frame": 55,
+              "size_pct": 1.094,
+              "height_pct": 1.944
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        },
+        {
+          "id": "x_white_lower_right",
+          "text": "×",
+          "position": {
+            "x_pct": 73.33,
+            "y_pct": 80.9
+          },
+          "size_pct": 4.01,
+          "color": "#E6ECD9",
+          "rotation_deg_clockwise_approx": 18,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              54,
+              55
+            ]
+          ],
+          "invisible_frames": [
+            53
+          ],
+          "size_keyframes": [
+            {
+              "frame": 54,
+              "size_pct": 4.01,
+              "height_pct": 6.852
+            },
+            {
+              "frame": 55,
+              "size_pct": 3.958,
+              "height_pct": 7.037
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        }
+      ],
+      "effects": [
+        {
+          "type": "diagonal_scratch_overlay",
+          "target": "GAME / gap GAME-TIME",
+          "intensity_px": null,
+          "description": "Thin off-white paired slashes, not a digital displacement; slight rise to right. At f45 screenshot: approximately from (44.2%,51.7%) to (63.0%,49.6%) for lower long stroke; upper from (44%,50.7%) to (58%,48.5%).",
+          "stroke_width_px_approx": [
+            1,
+            3
+          ],
+          "visible_range": [
+            2,
+            55
+          ],
+          "blend": "normal",
+          "occluded_by": "wipe"
+        }
+      ],
+      "transition": {
+        "type": "center_out_jagged_wipe",
+        "shape": "angular irregular polygon; two independently zigzagging edges, full height",
+        "origin": {
+          "x_pct": 50,
+          "y_pct": 50
+        },
+        "direction": "outward both horizontally",
+        "interpolation": "hold/step",
+        "foreground_color": "#91EC62",
+        "step": {
+          "frame_start": 53,
+          "frame_end": 55,
+          "revealed_pct": 8.92,
+          "left_edge": [
+            {
+              "x_pct": 44.375,
+              "y_pct": 0.0
+            },
+            {
+              "x_pct": 42.188,
+              "y_pct": 12.593
+            },
+            {
+              "x_pct": 46.979,
+              "y_pct": 35.185
+            },
+            {
+              "x_pct": 43.229,
+              "y_pct": 55.741
+            },
+            {
+              "x_pct": 46.458,
+              "y_pct": 85.37
+            },
+            {
+              "x_pct": 44.479,
+              "y_pct": 100.0
+            }
+          ],
+          "right_edge": [
+            {
+              "x_pct": 55.521,
+              "y_pct": 0.0
+            },
+            {
+              "x_pct": 51.771,
+              "y_pct": 24.444
+            },
+            {
+              "x_pct": 55.0,
+              "y_pct": 46.296
+            },
+            {
+              "x_pct": 52.708,
+              "y_pct": 70.0
+            },
+            {
+              "x_pct": 54.062,
+              "y_pct": 92.963
+            },
+            {
+              "x_pct": 55.417,
+              "y_pct": 100.0
+            }
+          ]
+        },
+        "polygon_construction": "left_edge top-to-bottom + reversed(right_edge); clip outside canvas; no feather except antialiasing"
+      }
+    },
+    {
+      "frame_start": 56,
+      "frame_end": 58,
+      "time_start_s": 1.866667,
+      "time_end_exclusive_s": 1.966667,
+      "name": "Second wider strip; GAME TIME fully covered; N first appears at 58",
+      "background": "black + green wipe",
+      "elements": [
+        {
+          "id": "no_excuses_glyph_1",
+          "text": "N",
+          "position": {
+            "x_pct": 65.938,
+            "y_pct": 48.241
+          },
+          "size_pct": 3.958,
+          "height_pct": 9.815,
+          "opacity": 0.83,
+          "color": "#000612",
+          "keyframes": [
+            {
+              "frame": 58,
+              "position": {
+                "x_pct": 65.938,
+                "y_pct": 48.241
+              },
+              "size_pct": 3.958,
+              "height_pct": 9.815,
+              "opacity": 0.83
+            }
+          ],
+          "visible_range": [
+            58,
+            58
+          ],
+          "opacity_method": "estimated from median glyph luminance relative to opaque text and background"
+        }
+      ],
+      "accents": [
+        {
+          "id": "x_white_lower_right",
+          "text": "×",
+          "position": {
+            "x_pct": 73.33,
+            "y_pct": 80.9
+          },
+          "size_pct": 5.104,
+          "color": "#E6ECD9",
+          "rotation_deg_clockwise_approx": 18,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              56,
+              58
+            ]
+          ],
+          "invisible_frames": [],
+          "size_keyframes": [
+            {
+              "frame": 56,
+              "size_pct": 5.104,
+              "height_pct": 9.167
+            },
+            {
+              "frame": 57,
+              "size_pct": 3.958,
+              "height_pct": 7.037
+            },
+            {
+              "frame": 58,
+              "size_pct": 3.958,
+              "height_pct": 7.13
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        }
+      ],
+      "effects": [
+        {
+          "type": "staggered_slide_down_and_fade",
+          "target": "N",
+          "intensity_px": 19,
+          "direction": "down",
+          "note": "N first visible partially occluded at right edge"
+        }
+      ],
+      "transition": {
+        "type": "center_out_jagged_wipe",
+        "shape": "angular irregular polygon; two independently zigzagging edges, full height",
+        "origin": {
+          "x_pct": 50,
+          "y_pct": 50
+        },
+        "direction": "outward both horizontally",
+        "interpolation": "hold/step",
+        "foreground_color": "#91EC62",
+        "step": {
+          "frame_start": 56,
+          "frame_end": 58,
+          "revealed_pct": 31.98,
+          "left_edge": [
+            {
+              "x_pct": 37.188,
+              "y_pct": 0.0
+            },
+            {
+              "x_pct": 38.75,
+              "y_pct": 12.037
+            },
+            {
+              "x_pct": 32.708,
+              "y_pct": 34.074
+            },
+            {
+              "x_pct": 37.604,
+              "y_pct": 57.037
+            },
+            {
+              "x_pct": 33.229,
+              "y_pct": 83.704
+            },
+            {
+              "x_pct": 38.333,
+              "y_pct": 100.0
+            }
+          ],
+          "right_edge": [
+            {
+              "x_pct": 65.417,
+              "y_pct": 0.0
+            },
+            {
+              "x_pct": 67.396,
+              "y_pct": 7.593
+            },
+            {
+              "x_pct": 65.208,
+              "y_pct": 21.852
+            },
+            {
+              "x_pct": 68.646,
+              "y_pct": 43.519
+            },
+            {
+              "x_pct": 65.833,
+              "y_pct": 72.037
+            },
+            {
+              "x_pct": 72.917,
+              "y_pct": 89.815
+            },
+            {
+              "x_pct": 69.688,
+              "y_pct": 100.0
+            }
+          ]
+        },
+        "polygon_construction": "left_edge top-to-bottom + reversed(right_edge); clip outside canvas; no feather except antialiasing"
+      }
+    },
+    {
+      "frame_start": 59,
+      "frame_end": 61,
+      "time_start_s": 1.966667,
+      "time_end_exclusive_s": 2.066667,
+      "name": "Third wipe step; NO and first E enter",
+      "background": "black + green wipe",
+      "elements": [
+        {
+          "id": "no_excuses_glyph_1",
+          "text": "N",
+          "position": {
+            "x_pct": 57.448,
+            "y_pct": 50.0
+          },
+          "size_pct": 5.938,
+          "height_pct": 10.0,
+          "opacity": 1,
+          "color": "#000612",
+          "keyframes": [
+            {
+              "frame": 59,
+              "position": {
+                "x_pct": 57.448,
+                "y_pct": 50.0
+              },
+              "size_pct": 5.938,
+              "height_pct": 10.0,
+              "opacity": 1
+            },
+            {
+              "frame": 60,
+              "position": {
+                "x_pct": 48.958,
+                "y_pct": 50.0
+              },
+              "size_pct": 6.042,
+              "height_pct": 10.0,
+              "opacity": 1
+            },
+            {
+              "frame": 61,
+              "position": {
+                "x_pct": 42.292,
+                "y_pct": 50.0
+              },
+              "size_pct": 6.042,
+              "height_pct": 10.0,
+              "opacity": 1
+            }
+          ],
+          "visible_range": [
+            59,
+            61
+          ],
+          "opacity_method": "estimated from median glyph luminance relative to opaque text and background"
+        },
+        {
+          "id": "no_excuses_glyph_2",
+          "text": "O",
+          "position": {
+            "x_pct": 64.271,
+            "y_pct": 46.481
+          },
+          "size_pct": 6.667,
+          "height_pct": 10.37,
+          "opacity": 0.66,
+          "color": "#000612",
+          "keyframes": [
+            {
+              "frame": 59,
+              "position": {
+                "x_pct": 64.271,
+                "y_pct": 46.481
+              },
+              "size_pct": 6.667,
+              "height_pct": 10.37,
+              "opacity": 0.66
+            },
+            {
+              "frame": 60,
+              "position": {
+                "x_pct": 55.885,
+                "y_pct": 50.0
+              },
+              "size_pct": 6.771,
+              "height_pct": 10.37,
+              "opacity": 1
+            },
+            {
+              "frame": 61,
+              "position": {
+                "x_pct": 49.167,
+                "y_pct": 50.0
+              },
+              "size_pct": 6.667,
+              "height_pct": 10.37,
+              "opacity": 1
+            }
+          ],
+          "visible_range": [
+            59,
+            61
+          ],
+          "opacity_method": "estimated from median glyph luminance relative to opaque text and background"
+        },
+        {
+          "id": "no_excuses_glyph_3",
+          "text": "E",
+          "position": {
+            "x_pct": 57.76,
+            "y_pct": 43.056
+          },
+          "size_pct": 5.312,
+          "height_pct": 9.815,
+          "opacity": 0.33,
+          "color": "#000612",
+          "keyframes": [
+            {
+              "frame": 61,
+              "position": {
+                "x_pct": 57.76,
+                "y_pct": 43.056
+              },
+              "size_pct": 5.312,
+              "height_pct": 9.815,
+              "opacity": 0.33
+            }
+          ],
+          "visible_range": [
+            61,
+            61
+          ],
+          "opacity_method": "estimated from median glyph luminance relative to opaque text and background"
+        }
+      ],
+      "accents": [],
+      "effects": [
+        {
+          "type": "staggered_slide_down_and_fade",
+          "target": "O, E",
+          "intensity_px": 75,
+          "direction": "down"
+        },
+        {
+          "type": "horizontal_recenter_as_text_builds",
+          "target": "NO E",
+          "intensity_px": null,
+          "note": "each existing glyph moves left as more characters enter"
+        }
+      ],
+      "transition": {
+        "type": "center_out_jagged_wipe",
+        "shape": "angular irregular polygon; two independently zigzagging edges, full height",
+        "origin": {
+          "x_pct": 50,
+          "y_pct": 50
+        },
+        "direction": "outward both horizontally",
+        "interpolation": "hold/step",
+        "foreground_color": "#91EC62",
+        "step": {
+          "frame_start": 59,
+          "frame_end": 61,
+          "revealed_pct": 61.01,
+          "left_edge": [
+            {
+              "x_pct": 23.229,
+              "y_pct": 0.0
+            },
+            {
+              "x_pct": 17.292,
+              "y_pct": 10.0
+            },
+            {
+              "x_pct": 25.833,
+              "y_pct": 32.593
+            },
+            {
+              "x_pct": 19.062,
+              "y_pct": 57.222
+            },
+            {
+              "x_pct": 23.854,
+              "y_pct": 86.111
+            },
+            {
+              "x_pct": 17.292,
+              "y_pct": 100.0
+            }
+          ],
+          "right_edge": [
+            {
+              "x_pct": 85.0,
+              "y_pct": 0.0
+            },
+            {
+              "x_pct": 79.688,
+              "y_pct": 8.704
+            },
+            {
+              "x_pct": 83.021,
+              "y_pct": 21.296
+            },
+            {
+              "x_pct": 80.833,
+              "y_pct": 45.37
+            },
+            {
+              "x_pct": 84.271,
+              "y_pct": 67.037
+            },
+            {
+              "x_pct": 82.292,
+              "y_pct": 89.815
+            },
+            {
+              "x_pct": 84.688,
+              "y_pct": 100.0
+            }
+          ]
+        },
+        "polygon_construction": "left_edge top-to-bottom + reversed(right_edge); clip outside canvas; no feather except antialiasing"
+      }
+    },
+    {
+      "frame_start": 62,
+      "frame_end": 64,
+      "time_start_s": 2.066667,
+      "time_end_exclusive_s": 2.166667,
+      "name": "Fourth wipe step; X and C enter",
+      "background": "black + green wipe",
+      "elements": [
+        {
+          "id": "no_excuses_glyph_1",
+          "text": "N",
+          "position": {
+            "x_pct": 37.083,
+            "y_pct": 50.0
+          },
+          "size_pct": 6.042,
+          "height_pct": 10.0,
+          "opacity": 1,
+          "color": "#000612",
+          "keyframes": [
+            {
+              "frame": 62,
+              "position": {
+                "x_pct": 37.083,
+                "y_pct": 50.0
+              },
+              "size_pct": 6.042,
+              "height_pct": 10.0,
+              "opacity": 1
+            },
+            {
+              "frame": 63,
+              "position": {
+                "x_pct": 33.125,
+                "y_pct": 50.0
+              },
+              "size_pct": 6.042,
+              "height_pct": 10.0,
+              "opacity": 1
+            },
+            {
+              "frame": 64,
+              "position": {
+                "x_pct": 30.104,
+                "y_pct": 50.0
+              },
+              "size_pct": 6.042,
+              "height_pct": 10.0,
+              "opacity": 1
+            }
+          ],
+          "visible_range": [
+            62,
+            64
+          ],
+          "opacity_method": "estimated from median glyph luminance relative to opaque text and background"
+        },
+        {
+          "id": "no_excuses_glyph_2",
+          "text": "O",
+          "position": {
+            "x_pct": 44.01,
+            "y_pct": 50.0
+          },
+          "size_pct": 6.771,
+          "height_pct": 10.37,
+          "opacity": 1,
+          "color": "#000612",
+          "keyframes": [
+            {
+              "frame": 62,
+              "position": {
+                "x_pct": 44.01,
+                "y_pct": 50.0
+              },
+              "size_pct": 6.771,
+              "height_pct": 10.37,
+              "opacity": 1
+            },
+            {
+              "frame": 63,
+              "position": {
+                "x_pct": 40.052,
+                "y_pct": 50.0
+              },
+              "size_pct": 6.771,
+              "height_pct": 10.37,
+              "opacity": 1
+            },
+            {
+              "frame": 64,
+              "position": {
+                "x_pct": 36.979,
+                "y_pct": 50.0
+              },
+              "size_pct": 6.667,
+              "height_pct": 10.37,
+              "opacity": 1
+            }
+          ],
+          "visible_range": [
+            62,
+            64
+          ],
+          "opacity_method": "estimated from median glyph luminance relative to opaque text and background"
+        },
+        {
+          "id": "no_excuses_glyph_3",
+          "text": "E",
+          "position": {
+            "x_pct": 52.552,
+            "y_pct": 50.0
+          },
+          "size_pct": 5.312,
+          "height_pct": 10.0,
+          "opacity": 1,
+          "color": "#000612",
+          "keyframes": [
+            {
+              "frame": 62,
+              "position": {
+                "x_pct": 52.552,
+                "y_pct": 50.0
+              },
+              "size_pct": 5.312,
+              "height_pct": 10.0,
+              "opacity": 1
+            },
+            {
+              "frame": 63,
+              "position": {
+                "x_pct": 48.594,
+                "y_pct": 50.0
+              },
+              "size_pct": 5.312,
+              "height_pct": 10.0,
+              "opacity": 1
+            },
+            {
+              "frame": 64,
+              "position": {
+                "x_pct": 45.573,
+                "y_pct": 50.0
+              },
+              "size_pct": 5.312,
+              "height_pct": 10.0,
+              "opacity": 1
+            }
+          ],
+          "visible_range": [
+            62,
+            64
+          ],
+          "opacity_method": "estimated from median glyph luminance relative to opaque text and background"
+        },
+        {
+          "id": "no_excuses_glyph_4",
+          "text": "X",
+          "position": {
+            "x_pct": 59.01,
+            "y_pct": 41.389
+          },
+          "size_pct": 6.979,
+          "height_pct": 10.185,
+          "opacity": 0.17,
+          "color": "#000612",
+          "keyframes": [
+            {
+              "frame": 62,
+              "position": {
+                "x_pct": 59.01,
+                "y_pct": 41.389
+              },
+              "size_pct": 6.979,
+              "height_pct": 10.185,
+              "opacity": 0.17
+            },
+            {
+              "frame": 63,
+              "position": {
+                "x_pct": 55.052,
+                "y_pct": 50.0
+              },
+              "size_pct": 7.187,
+              "height_pct": 10.0,
+              "opacity": 1
+            },
+            {
+              "frame": 64,
+              "position": {
+                "x_pct": 51.927,
+                "y_pct": 50.0
+              },
+              "size_pct": 7.187,
+              "height_pct": 10.0,
+              "opacity": 1
+            }
+          ],
+          "visible_range": [
+            62,
+            64
+          ],
+          "opacity_method": "estimated from median glyph luminance relative to opaque text and background"
+        },
+        {
+          "id": "no_excuses_glyph_5",
+          "text": "C",
+          "position": {
+            "x_pct": 58.333,
+            "y_pct": 48.241
+          },
+          "size_pct": 6.25,
+          "height_pct": 10.185,
+          "opacity": 0.83,
+          "color": "#000612",
+          "keyframes": [
+            {
+              "frame": 64,
+              "position": {
+                "x_pct": 58.333,
+                "y_pct": 48.241
+              },
+              "size_pct": 6.25,
+              "height_pct": 10.185,
+              "opacity": 0.83
+            }
+          ],
+          "visible_range": [
+            64,
+            64
+          ],
+          "opacity_method": "estimated from median glyph luminance relative to opaque text and background"
+        }
+      ],
+      "accents": [],
+      "effects": [
+        {
+          "type": "staggered_slide_down_and_fade",
+          "target": "X, C",
+          "intensity_px": 94,
+          "direction": "down"
+        },
+        {
+          "type": "horizontal_recenter_as_text_builds",
+          "target": "NO EXC",
+          "intensity_px": null
+        }
+      ],
+      "transition": {
+        "type": "center_out_jagged_wipe",
+        "shape": "angular irregular polygon; two independently zigzagging edges, full height",
+        "origin": {
+          "x_pct": 50,
+          "y_pct": 50
+        },
+        "direction": "outward both horizontally",
+        "interpolation": "hold/step",
+        "foreground_color": "#91EC62",
+        "step": {
+          "frame_start": 62,
+          "frame_end": 64,
+          "revealed_pct": 92.53,
+          "left_edge": [
+            {
+              "x_pct": 0.625,
+              "y_pct": 0.0
+            },
+            {
+              "x_pct": 8.125,
+              "y_pct": 9.444
+            },
+            {
+              "x_pct": 0.625,
+              "y_pct": 28.889
+            },
+            {
+              "x_pct": 8.438,
+              "y_pct": 57.037
+            },
+            {
+              "x_pct": -1.667,
+              "y_pct": 86.667
+            },
+            {
+              "x_pct": 6.25,
+              "y_pct": 100.0
+            }
+          ],
+          "right_edge": [
+            {
+              "x_pct": 93.958,
+              "y_pct": 0.0
+            },
+            {
+              "x_pct": 99.271,
+              "y_pct": 10.37
+            },
+            {
+              "x_pct": 91.667,
+              "y_pct": 23.889
+            },
+            {
+              "x_pct": 101.042,
+              "y_pct": 39.074
+            },
+            {
+              "x_pct": 92.812,
+              "y_pct": 60.926
+            },
+            {
+              "x_pct": 98.646,
+              "y_pct": 78.704
+            },
+            {
+              "x_pct": 95.833,
+              "y_pct": 100.0
+            }
+          ]
+        },
+        "polygon_construction": "left_edge top-to-bottom + reversed(right_edge); clip outside canvas; no feather except antialiasing"
+      }
+    },
+    {
+      "frame_start": 65,
+      "frame_end": 68,
+      "time_start_s": 2.166667,
+      "time_end_exclusive_s": 2.3,
+      "name": "Wipe completed; U, S, E and S enter",
+      "background": "#91EC62",
+      "elements": [
+        {
+          "id": "no_excuses_glyph_1",
+          "text": "N",
+          "position": {
+            "x_pct": 27.76,
+            "y_pct": 50.0
+          },
+          "size_pct": 5.938,
+          "height_pct": 10.0,
+          "opacity": 1,
+          "color": "#000612",
+          "keyframes": [
+            {
+              "frame": 65,
+              "position": {
+                "x_pct": 27.76,
+                "y_pct": 50.0
+              },
+              "size_pct": 5.938,
+              "height_pct": 10.0,
+              "opacity": 1
+            },
+            {
+              "frame": 66,
+              "position": {
+                "x_pct": 26.042,
+                "y_pct": 50.0
+              },
+              "size_pct": 6.042,
+              "height_pct": 10.0,
+              "opacity": 1
+            },
+            {
+              "frame": 67,
+              "position": {
+                "x_pct": 24.792,
+                "y_pct": 50.0
+              },
+              "size_pct": 6.042,
+              "height_pct": 10.0,
+              "opacity": 1
+            },
+            {
+              "frame": 68,
+              "position": {
+                "x_pct": 23.958,
+                "y_pct": 50.0
+              },
+              "size_pct": 6.042,
+              "height_pct": 10.0,
+              "opacity": 1
+            }
+          ],
+          "visible_range": [
+            65,
+            68
+          ],
+          "opacity_method": "estimated from median glyph luminance relative to opaque text and background"
+        },
+        {
+          "id": "no_excuses_glyph_2",
+          "text": "O",
+          "position": {
+            "x_pct": 34.635,
+            "y_pct": 50.0
+          },
+          "size_pct": 6.771,
+          "height_pct": 10.37,
+          "opacity": 1,
+          "color": "#000612",
+          "keyframes": [
+            {
+              "frame": 65,
+              "position": {
+                "x_pct": 34.635,
+                "y_pct": 50.0
+              },
+              "size_pct": 6.771,
+              "height_pct": 10.37,
+              "opacity": 1
+            },
+            {
+              "frame": 66,
+              "position": {
+                "x_pct": 32.917,
+                "y_pct": 50.0
+              },
+              "size_pct": 6.667,
+              "height_pct": 10.37,
+              "opacity": 1
+            },
+            {
+              "frame": 67,
+              "position": {
+                "x_pct": 31.719,
+                "y_pct": 50.0
+              },
+              "size_pct": 6.771,
+              "height_pct": 10.37,
+              "opacity": 1
+            },
+            {
+              "frame": 68,
+              "position": {
+                "x_pct": 30.885,
+                "y_pct": 50.0
+              },
+              "size_pct": 6.771,
+              "height_pct": 10.37,
+              "opacity": 1
+            }
+          ],
+          "visible_range": [
+            65,
+            68
+          ],
+          "opacity_method": "estimated from median glyph luminance relative to opaque text and background"
+        },
+        {
+          "id": "no_excuses_glyph_3",
+          "text": "E",
+          "position": {
+            "x_pct": 43.177,
+            "y_pct": 50.0
+          },
+          "size_pct": 5.312,
+          "height_pct": 10.0,
+          "opacity": 1,
+          "color": "#000612",
+          "keyframes": [
+            {
+              "frame": 65,
+              "position": {
+                "x_pct": 43.177,
+                "y_pct": 50.0
+              },
+              "size_pct": 5.312,
+              "height_pct": 10.0,
+              "opacity": 1
+            },
+            {
+              "frame": 66,
+              "position": {
+                "x_pct": 41.51,
+                "y_pct": 50.0
+              },
+              "size_pct": 5.312,
+              "height_pct": 10.0,
+              "opacity": 1
+            },
+            {
+              "frame": 67,
+              "position": {
+                "x_pct": 40.26,
+                "y_pct": 50.0
+              },
+              "size_pct": 5.312,
+              "height_pct": 10.0,
+              "opacity": 1
+            },
+            {
+              "frame": 68,
+              "position": {
+                "x_pct": 39.427,
+                "y_pct": 50.0
+              },
+              "size_pct": 5.312,
+              "height_pct": 10.0,
+              "opacity": 1
+            }
+          ],
+          "visible_range": [
+            65,
+            68
+          ],
+          "opacity_method": "estimated from median glyph luminance relative to opaque text and background"
+        },
+        {
+          "id": "no_excuses_glyph_4",
+          "text": "X",
+          "position": {
+            "x_pct": 49.635,
+            "y_pct": 50.0
+          },
+          "size_pct": 7.187,
+          "height_pct": 10.0,
+          "opacity": 1,
+          "color": "#000612",
+          "keyframes": [
+            {
+              "frame": 65,
+              "position": {
+                "x_pct": 49.635,
+                "y_pct": 50.0
+              },
+              "size_pct": 7.187,
+              "height_pct": 10.0,
+              "opacity": 1
+            },
+            {
+              "frame": 66,
+              "position": {
+                "x_pct": 47.917,
+                "y_pct": 50.0
+              },
+              "size_pct": 7.292,
+              "height_pct": 10.0,
+              "opacity": 1
+            },
+            {
+              "frame": 67,
+              "position": {
+                "x_pct": 46.719,
+                "y_pct": 50.0
+              },
+              "size_pct": 7.187,
+              "height_pct": 10.0,
+              "opacity": 1
+            },
+            {
+              "frame": 68,
+              "position": {
+                "x_pct": 45.885,
+                "y_pct": 50.0
+              },
+              "size_pct": 7.187,
+              "height_pct": 10.0,
+              "opacity": 1
+            }
+          ],
+          "visible_range": [
+            65,
+            68
+          ],
+          "opacity_method": "estimated from median glyph luminance relative to opaque text and background"
+        },
+        {
+          "id": "no_excuses_glyph_5",
+          "text": "C",
+          "position": {
+            "x_pct": 56.042,
+            "y_pct": 50.0
+          },
+          "size_pct": 6.25,
+          "height_pct": 10.37,
+          "opacity": 1,
+          "color": "#000612",
+          "keyframes": [
+            {
+              "frame": 65,
+              "position": {
+                "x_pct": 56.042,
+                "y_pct": 50.0
+              },
+              "size_pct": 6.25,
+              "height_pct": 10.37,
+              "opacity": 1
+            },
+            {
+              "frame": 66,
+              "position": {
+                "x_pct": 54.271,
+                "y_pct": 50.0
+              },
+              "size_pct": 6.25,
+              "height_pct": 10.37,
+              "opacity": 1
+            },
+            {
+              "frame": 67,
+              "position": {
+                "x_pct": 53.021,
+                "y_pct": 50.0
+              },
+              "size_pct": 6.25,
+              "height_pct": 10.37,
+              "opacity": 1
+            },
+            {
+              "frame": 68,
+              "position": {
+                "x_pct": 52.292,
+                "y_pct": 50.0
+              },
+              "size_pct": 6.25,
+              "height_pct": 10.37,
+              "opacity": 1
+            }
+          ],
+          "visible_range": [
+            65,
+            68
+          ],
+          "opacity_method": "estimated from median glyph luminance relative to opaque text and background"
+        },
+        {
+          "id": "no_excuses_glyph_6",
+          "text": "U",
+          "position": {
+            "x_pct": 62.552,
+            "y_pct": 46.574
+          },
+          "size_pct": 5.938,
+          "height_pct": 10.185,
+          "opacity": 0.66,
+          "color": "#000612",
+          "keyframes": [
+            {
+              "frame": 65,
+              "position": {
+                "x_pct": 62.552,
+                "y_pct": 46.574
+              },
+              "size_pct": 5.938,
+              "height_pct": 10.185,
+              "opacity": 0.66
+            },
+            {
+              "frame": 66,
+              "position": {
+                "x_pct": 60.885,
+                "y_pct": 50.093
+              },
+              "size_pct": 5.938,
+              "height_pct": 10.185,
+              "opacity": 1
+            },
+            {
+              "frame": 67,
+              "position": {
+                "x_pct": 59.635,
+                "y_pct": 50.093
+              },
+              "size_pct": 5.938,
+              "height_pct": 10.185,
+              "opacity": 1
+            },
+            {
+              "frame": 68,
+              "position": {
+                "x_pct": 58.802,
+                "y_pct": 50.093
+              },
+              "size_pct": 5.938,
+              "height_pct": 10.185,
+              "opacity": 1
+            }
+          ],
+          "visible_range": [
+            65,
+            68
+          ],
+          "opacity_method": "estimated from median glyph luminance relative to opaque text and background"
+        },
+        {
+          "id": "no_excuses_glyph_7",
+          "text": "S",
+          "position": {
+            "x_pct": 67.24,
+            "y_pct": 44.722
+          },
+          "size_pct": 5.938,
+          "height_pct": 10.185,
+          "opacity": 0.49,
+          "color": "#000612",
+          "keyframes": [
+            {
+              "frame": 66,
+              "position": {
+                "x_pct": 67.24,
+                "y_pct": 44.722
+              },
+              "size_pct": 5.938,
+              "height_pct": 10.185,
+              "opacity": 0.49
+            },
+            {
+              "frame": 67,
+              "position": {
+                "x_pct": 65.99,
+                "y_pct": 50.0
+              },
+              "size_pct": 5.938,
+              "height_pct": 10.37,
+              "opacity": 1
+            },
+            {
+              "frame": 68,
+              "position": {
+                "x_pct": 65.208,
+                "y_pct": 50.0
+              },
+              "size_pct": 5.833,
+              "height_pct": 10.37,
+              "opacity": 1
+            }
+          ],
+          "visible_range": [
+            66,
+            68
+          ],
+          "opacity_method": "estimated from median glyph luminance relative to opaque text and background"
+        },
+        {
+          "id": "no_excuses_glyph_8",
+          "text": "E",
+          "position": {
+            "x_pct": 72.083,
+            "y_pct": 43.056
+          },
+          "size_pct": 5.208,
+          "height_pct": 9.815,
+          "opacity": 0.33,
+          "color": "#000612",
+          "keyframes": [
+            {
+              "frame": 67,
+              "position": {
+                "x_pct": 72.083,
+                "y_pct": 43.056
+              },
+              "size_pct": 5.208,
+              "height_pct": 9.815,
+              "opacity": 0.33
+            },
+            {
+              "frame": 68,
+              "position": {
+                "x_pct": 71.25,
+                "y_pct": 50.0
+              },
+              "size_pct": 5.208,
+              "height_pct": 10.0,
+              "opacity": 1
+            }
+          ],
+          "visible_range": [
+            67,
+            68
+          ],
+          "opacity_method": "estimated from median glyph luminance relative to opaque text and background"
+        },
+        {
+          "id": "no_excuses_glyph_9",
+          "text": "S",
+          "position": {
+            "x_pct": 77.24,
+            "y_pct": 41.296
+          },
+          "size_pct": 5.729,
+          "height_pct": 10.0,
+          "opacity": 0.17,
+          "color": "#000612",
+          "keyframes": [
+            {
+              "frame": 68,
+              "position": {
+                "x_pct": 77.24,
+                "y_pct": 41.296
+              },
+              "size_pct": 5.729,
+              "height_pct": 10.0,
+              "opacity": 0.17
+            }
+          ],
+          "visible_range": [
+            68,
+            68
+          ],
+          "opacity_method": "estimated from median glyph luminance relative to opaque text and background"
+        }
+      ],
+      "accents": [
+        {
+          "id": "x_white_lower_right",
+          "text": "×",
+          "position": {
+            "x_pct": 73.33,
+            "y_pct": 80.9
+          },
+          "size_pct": 2.292,
+          "color": "#E6ECD9",
+          "rotation_deg_clockwise_approx": 18,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              68,
+              68
+            ]
+          ],
+          "invisible_frames": [
+            65,
+            66,
+            67
+          ],
+          "size_keyframes": [
+            {
+              "frame": 68,
+              "size_pct": 2.292,
+              "height_pct": 3.889
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        }
+      ],
+      "effects": [
+        {
+          "type": "staggered_slide_down_and_fade",
+          "target": "U, S, E, S",
+          "intensity_px": 94,
+          "direction": "down"
+        },
+        {
+          "type": "horizontal_recenter_as_text_builds",
+          "target": "NO EXCUSES",
+          "intensity_px": null
+        }
+      ],
+      "transition": {
+        "type": "center_out_jagged_wipe",
+        "shape": "angular irregular polygon; two independently zigzagging edges, full height",
+        "origin": {
+          "x_pct": 50,
+          "y_pct": 50
+        },
+        "direction": "outward both horizontally",
+        "interpolation": "hold/step",
+        "foreground_color": "#91EC62",
+        "step": {
+          "frame_start": 65,
+          "frame_end": 89,
+          "revealed_pct": 100,
+          "left_edge": [
+            {
+              "x_pct": 0,
+              "y_pct": 0
+            },
+            {
+              "x_pct": 0,
+              "y_pct": 100
+            }
+          ],
+          "right_edge": [
+            {
+              "x_pct": 100,
+              "y_pct": 0
+            },
+            {
+              "x_pct": 100,
+              "y_pct": 100
+            }
+          ]
+        },
+        "polygon_construction": "left_edge top-to-bottom + reversed(right_edge); clip outside canvas; no feather except antialiasing"
+      }
+    },
+    {
+      "frame_start": 69,
+      "frame_end": 80,
+      "time_start_s": 2.3,
+      "time_end_exclusive_s": 2.7,
+      "name": "NO EXCUSES fully visible, slow shrink",
+      "background": "#91EC62",
+      "elements": [
+        {
+          "text": "NO EXCUSES",
+          "position": {
+            "x_pct": 50.13,
+            "y_pct": 50.0
+          },
+          "size_pct": 58.594,
+          "height_pct": 10.0,
+          "opacity": 1,
+          "color": "#000612",
+          "keyframes": [
+            {
+              "frame": 69,
+              "position": {
+                "x_pct": 50.13,
+                "y_pct": 50.0
+              },
+              "size_pct": 58.594,
+              "height_pct": 10.0,
+              "opacity": 1
+            },
+            {
+              "frame": 70,
+              "position": {
+                "x_pct": 49.974,
+                "y_pct": 49.954
+              },
+              "size_pct": 57.24,
+              "height_pct": 9.722,
+              "opacity": 1
+            },
+            {
+              "frame": 71,
+              "position": {
+                "x_pct": 49.974,
+                "y_pct": 50.0
+              },
+              "size_pct": 55.26,
+              "height_pct": 9.444,
+              "opacity": 1
+            },
+            {
+              "frame": 72,
+              "position": {
+                "x_pct": 49.974,
+                "y_pct": 49.954
+              },
+              "size_pct": 52.865,
+              "height_pct": 8.981,
+              "opacity": 1
+            },
+            {
+              "frame": 73,
+              "position": {
+                "x_pct": 49.974,
+                "y_pct": 50.0
+              },
+              "size_pct": 50.156,
+              "height_pct": 8.519,
+              "opacity": 1
+            },
+            {
+              "frame": 74,
+              "position": {
+                "x_pct": 49.974,
+                "y_pct": 49.954
+              },
+              "size_pct": 47.344,
+              "height_pct": 8.056,
+              "opacity": 1
+            },
+            {
+              "frame": 75,
+              "position": {
+                "x_pct": 49.974,
+                "y_pct": 50.0
+              },
+              "size_pct": 44.635,
+              "height_pct": 7.593,
+              "opacity": 1
+            },
+            {
+              "frame": 76,
+              "position": {
+                "x_pct": 49.974,
+                "y_pct": 50.0
+              },
+              "size_pct": 42.135,
+              "height_pct": 7.222,
+              "opacity": 1
+            },
+            {
+              "frame": 77,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 50.0
+              },
+              "size_pct": 40.208,
+              "height_pct": 6.852,
+              "opacity": 1
+            },
+            {
+              "frame": 78,
+              "position": {
+                "x_pct": 49.974,
+                "y_pct": 50.0
+              },
+              "size_pct": 38.906,
+              "height_pct": 6.667,
+              "opacity": 1
+            },
+            {
+              "frame": 79,
+              "position": {
+                "x_pct": 49.974,
+                "y_pct": 49.954
+              },
+              "size_pct": 38.385,
+              "height_pct": 6.574,
+              "opacity": 1
+            },
+            {
+              "frame": 80,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 50.0
+              },
+              "size_pct": 38.125,
+              "height_pct": 6.481,
+              "opacity": 1
+            }
+          ]
+        }
+      ],
+      "accents": [
+        {
+          "id": "x_white_lower_right",
+          "text": "×",
+          "position": {
+            "x_pct": 73.33,
+            "y_pct": 80.9
+          },
+          "size_pct": 3.958,
+          "color": "#E6ECD9",
+          "rotation_deg_clockwise_approx": 18,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              70,
+              78
+            ],
+            [
+              80,
+              80
+            ]
+          ],
+          "invisible_frames": [
+            69,
+            79
+          ],
+          "size_keyframes": [
+            {
+              "frame": 70,
+              "size_pct": 3.958,
+              "height_pct": 6.667
+            },
+            {
+              "frame": 71,
+              "size_pct": 4.479,
+              "height_pct": 7.778
+            },
+            {
+              "frame": 72,
+              "size_pct": 5.0,
+              "height_pct": 8.704
+            },
+            {
+              "frame": 73,
+              "size_pct": 4.479,
+              "height_pct": 7.778
+            },
+            {
+              "frame": 74,
+              "size_pct": 4.062,
+              "height_pct": 7.037
+            },
+            {
+              "frame": 75,
+              "size_pct": 4.062,
+              "height_pct": 7.037
+            },
+            {
+              "frame": 76,
+              "size_pct": 4.062,
+              "height_pct": 7.037
+            },
+            {
+              "frame": 77,
+              "size_pct": 3.854,
+              "height_pct": 6.667
+            },
+            {
+              "frame": 78,
+              "size_pct": 3.854,
+              "height_pct": 6.667
+            },
+            {
+              "frame": 80,
+              "size_pct": 3.958,
+              "height_pct": 6.667
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        }
+      ],
+      "effects": [
+        {
+          "type": "scale_down",
+          "target": "NO EXCUSES",
+          "intensity_px": null,
+          "anchor": {
+            "x_pct": 50,
+            "y_pct": 50
+          }
+        }
+      ],
+      "transition": null
+    },
+    {
+      "frame_start": 81,
+      "frame_end": 85,
+      "time_start_s": 2.7,
+      "time_end_exclusive_s": 2.866667,
+      "name": "NO EXCUSES rapidly shrinks to exit",
+      "background": "#91EC62",
+      "elements": [
+        {
+          "text": "NO EXCUSES",
+          "position": {
+            "x_pct": 49.974,
+            "y_pct": 50.0
+          },
+          "size_pct": 37.135,
+          "height_pct": 6.296,
+          "opacity": 1,
+          "color": "#000612",
+          "keyframes": [
+            {
+              "frame": 81,
+              "position": {
+                "x_pct": 49.974,
+                "y_pct": 50.0
+              },
+              "size_pct": 37.135,
+              "height_pct": 6.296,
+              "opacity": 1
+            },
+            {
+              "frame": 82,
+              "position": {
+                "x_pct": 50.0,
+                "y_pct": 49.954
+              },
+              "size_pct": 35.208,
+              "height_pct": 6.019,
+              "opacity": 1
+            },
+            {
+              "frame": 83,
+              "position": {
+                "x_pct": 49.974,
+                "y_pct": 50.0
+              },
+              "size_pct": 31.927,
+              "height_pct": 5.37,
+              "opacity": 1
+            },
+            {
+              "frame": 84,
+              "position": {
+                "x_pct": 50,
+                "y_pct": 50
+              },
+              "size_pct": 26.1,
+              "height_pct": 4.63,
+              "opacity": 1
+            },
+            {
+              "frame": 85,
+              "position": {
+                "x_pct": 50,
+                "y_pct": 50
+              },
+              "size_pct": 14.48,
+              "height_pct": 2.593,
+              "opacity": 1
+            }
+          ]
+        }
+      ],
+      "accents": [
+        {
+          "id": "x_white_lower_right",
+          "text": "×",
+          "position": {
+            "x_pct": 73.33,
+            "y_pct": 80.9
+          },
+          "size_pct": 3.958,
+          "color": "#E6ECD9",
+          "rotation_deg_clockwise_approx": 18,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              82,
+              85
+            ]
+          ],
+          "invisible_frames": [
+            81
+          ],
+          "size_keyframes": [
+            {
+              "frame": 82,
+              "size_pct": 3.958,
+              "height_pct": 6.667
+            },
+            {
+              "frame": 83,
+              "size_pct": 3.854,
+              "height_pct": 6.944
+            },
+            {
+              "frame": 84,
+              "size_pct": 5.0,
+              "height_pct": 8.981
+            },
+            {
+              "frame": 85,
+              "size_pct": 3.854,
+              "height_pct": 6.944
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        },
+        {
+          "id": "x_black_upper_left",
+          "text": "×",
+          "position": {
+            "x_pct": 31.48,
+            "y_pct": 32.96
+          },
+          "size_pct": 2.344,
+          "color": "#000612",
+          "rotation_deg_clockwise_approx": 18,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              84,
+              84
+            ]
+          ],
+          "invisible_frames": [
+            81,
+            82,
+            83,
+            85
+          ],
+          "size_keyframes": [
+            {
+              "frame": 84,
+              "size_pct": 2.344,
+              "height_pct": 3.981
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        }
+      ],
+      "effects": [
+        {
+          "type": "scale_down",
+          "target": "NO EXCUSES",
+          "intensity_px": null,
+          "anchor": {
+            "x_pct": 50,
+            "y_pct": 50
+          },
+          "note": "no observed opacity fade; last visible f85"
+        }
+      ],
+      "transition": null
+    },
+    {
+      "frame_start": 86,
+      "frame_end": 88,
+      "time_start_s": 2.866667,
+      "time_end_exclusive_s": 2.966667,
+      "name": "Text gone; only X accents and film texture",
+      "background": "#91EC62",
+      "elements": [],
+      "accents": [
+        {
+          "id": "x_white_lower_right",
+          "text": "×",
+          "position": {
+            "x_pct": 73.33,
+            "y_pct": 80.9
+          },
+          "size_pct": 3.854,
+          "color": "#E6ECD9",
+          "rotation_deg_clockwise_approx": 18,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              86,
+              88
+            ]
+          ],
+          "invisible_frames": [],
+          "size_keyframes": [
+            {
+              "frame": 86,
+              "size_pct": 3.854,
+              "height_pct": 7.037
+            },
+            {
+              "frame": 87,
+              "size_pct": 3.854,
+              "height_pct": 7.037
+            },
+            {
+              "frame": 88,
+              "size_pct": 3.854,
+              "height_pct": 7.037
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        },
+        {
+          "id": "x_black_upper_left",
+          "text": "×",
+          "position": {
+            "x_pct": 31.48,
+            "y_pct": 32.96
+          },
+          "size_pct": 3.958,
+          "color": "#000612",
+          "rotation_deg_clockwise_approx": 18,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              86,
+              88
+            ]
+          ],
+          "invisible_frames": [],
+          "size_keyframes": [
+            {
+              "frame": 86,
+              "size_pct": 3.958,
+              "height_pct": 6.759
+            },
+            {
+              "frame": 87,
+              "size_pct": 4.583,
+              "height_pct": 7.87
+            },
+            {
+              "frame": 88,
+              "size_pct": 5.052,
+              "height_pct": 8.704
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        }
+      ],
+      "effects": [],
+      "transition": null
+    },
+    {
+      "frame_start": 89,
+      "frame_end": 89,
+      "time_start_s": 2.966667,
+      "time_end_exclusive_s": 3.0,
+      "name": "Start of ALL HEART: clipped ALL enters at left",
+      "background": "#91EC62",
+      "elements": [
+        {
+          "text": "A (fragment)",
+          "position": {
+            "x_pct": 1.5,
+            "y_pct": 55.7
+          },
+          "size_pct": 3.0,
+          "height_pct": 13.1,
+          "opacity": 1,
+          "color": "#E6ECD9",
+          "bounds_status": "visible clipped fragment; center of full glyph unknown"
+        },
+        {
+          "text": "L",
+          "position": {
+            "x_pct": 9.69,
+            "y_pct": 50.0
+          },
+          "size_pct": 11.56,
+          "height_pct": 24.63,
+          "opacity": 1,
+          "color": "#E6ECD9"
+        },
+        {
+          "text": "L",
+          "position": {
+            "x_pct": 22.55,
+            "y_pct": 50.0
+          },
+          "size_pct": 11.56,
+          "height_pct": 24.63,
+          "opacity": 0.23,
+          "color": "#E6ECD9",
+          "bounds_status": "approximate faint glyph"
+        }
+      ],
+      "accents": [
+        {
+          "id": "x_black_upper_left",
+          "text": "×",
+          "position": {
+            "x_pct": 31.48,
+            "y_pct": 32.96
+          },
+          "size_pct": 4.583,
+          "color": "#000612",
+          "rotation_deg_clockwise_approx": 18,
+          "opacity": 1,
+          "visible_ranges": [
+            [
+              89,
+              89
+            ]
+          ],
+          "invisible_frames": [],
+          "size_keyframes": [
+            {
+              "frame": 89,
+              "size_pct": 4.583,
+              "height_pct": 7.87
+            }
+          ],
+          "interpolation": "hold for visibility; measured bbox size for each visible frame"
+        }
+      ],
+      "effects": [
+        {
+          "type": "next_title_entry",
+          "target": "ALL HEART",
+          "intensity_px": null,
+          "note": "only ALL fragment visible; full phrase identified from following frames, outside scope"
+        }
+      ],
+      "transition": null
+    }
+  ],
+  "fusion_notes": [
+    "Use separate Text+ instances for each animated character or a Follower modifier; distinguish character fill from opacity of outline.",
+    "Build the wipe with a full-frame green background plus polygon mask; hold each shape for three frames. Use mask only on the green foreground, not on entire Merge output.",
+    "Place incoming NO EXCUSES lettering above green but constrain it to wipe visibility until f65.",
+    "Render X accents as separate shape layers; scale keyframes and stepped Blend 0/1 according to visible_ranges.",
+    "Typeface not recoverable from pixels; use a heavy extended sans-serif with matched visible bbox; avoid treating size_pct as Text+ Size.",
+    "Frame 89 is already the next title; if ending on NO EXCUSES, frame 69–85 contains it fully."
+  ]
+}

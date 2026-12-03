@@ -1,0 +1,53 @@
+{
+  "wav": "/mnt/c/Users/creynoso/AudiovisualLab/tests/ref_audio_16k_mono.wav",
+  "steps": {
+    "load": {
+      "sample_rate": 16000,
+      "duration_s": 29.962,
+      "elapsed_ms": 554.0
+    },
+    "bpm": {
+      "tempo_bpm": 156.25,
+      "beat_count": 60,
+      "elapsed_ms": 1750.2
+    },
+    "onsets": {
+      "onset_count": 149,
+      "first_10_onsets_s": [
+        0.096,
+        0.224,
+        0.256,
+        0.864,
+        1.056,
+        1.248,
+        1.44,
+        1.6,
+        1.632,
+        1.792
+      ],
+      "elapsed_ms": 34.8
+    },
+    "spectral": {
+      "centroid_hz_mean": 2590.64,
+      "rolloff_hz_mean": 5240.68,
+      "rms_mean": 0.26518,
+      "elapsed_ms": 67.1
+    },
+    "faster_whisper": {
+      "model": "tiny",
+      "device_used": "cuda:float16",
+      "gpu_fallback_reason": null,
+      "detected_language": "es",
+      "language_probability": 1,
+      "segment_count": 0,
+      "segments": [],
+      "model_load_elapsed_ms": 1157.2,
+      "transcribe_elapsed_ms": 3080.7
+    }
+  },
+  "versions": {
+    "ctranslate2": "4.9.1",
+    "faster_whisper": "1.2.1",
+    "librosa": "1.0.1"
+  }
+}

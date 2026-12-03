@@ -1,0 +1,534 @@
+Composition {
+	CurrentTime = 0,
+	RenderRange = { 0, 149 },
+	GlobalRange = { 0, 149 },
+	CurrentID = 40,
+	HiQ = true,
+	PlaybackUpdateMode = 0,
+	StereoMode = false,
+	Version = "DaVinci Resolve Studio 20.2.2.0010",
+	SavedOutputs = 0,
+	HeldTools = 0,
+	DisabledTools = 0,
+	LockedTools = 0,
+	AudioOffset = 0,
+	Resumable = true,
+	OutputClips = {
+	},
+	CustomData = {
+		TEMPLATE_ID = "Text+"
+	},
+	Tools = {
+		WipeMask = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:\\Users\\creynoso\\AudiovisualLab\\templates\\fusion\\components\\wipe_sequence\\wipe.0000.png",
+					FormatID = "PNGFormat",
+					Length = 90,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 89,
+					ExtendFirst = 0,
+					ExtendLast = 0,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 89
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		BG_Black = Background {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, }
+			},
+		},
+		GameText_Outline = TextPlus {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				Wrap = Input { Value = 1, },
+				LayoutRotation = Input { Value = 1, },
+				TransformRotation = Input { Value = 1, },
+				ElementShape1 = Input { Value = 1, },
+				Thickness1 = Input { Value = 0.008, },
+				Softness1 = Input { Value = 1, },
+				StyledText = Input { Value = "GAME", },
+				Font = Input { Value = "Montserrat", },
+				Style = Input { Value = "ExtraBold", },
+				Size = Input { Value = 0.1336, },
+				VerticalJustificationNew = Input { Value = 3, },
+				HorizontalJustificationNew = Input { Value = 3, }
+			},
+		},
+		GameText_Solid = TextPlus {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				Wrap = Input { Value = 1, },
+				LayoutRotation = Input { Value = 1, },
+				TransformRotation = Input { Value = 1, },
+				Softness1 = Input { Value = 1, },
+				StyledText = Input { Value = "GAME", },
+				Font = Input { Value = "Montserrat", },
+				Style = Input { Value = "ExtraBold", },
+				Size = Input { Value = 0.1336, },
+				VerticalJustificationNew = Input { Value = 3, },
+				HorizontalJustificationNew = Input { Value = 3, }
+			},
+		},
+		Mrg_GameCross = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Mrg_GameCrossMezclar",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "GameText_Outline",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "GameText_Solid",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Mrg_GameCrossMezclar = BezierSpline {
+			SplineColor = { Red = 231, Green = 44, Blue = 10 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[12] = { 0, RH = { 18, 0.333333333333333 } },
+				[30] = { 1, LH = { 24, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Xf_Game = Transform {
+			Inputs = {
+				MotionBlur = Input { Value = 1, },
+				ShutterAngle = Input { Value = 270, },
+				Center = Input {
+					SourceOp = "Path1",
+					Source = "Position",
+				},
+				Size = Input {
+					SourceOp = "Xf_GameTamaño",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Mrg_GameCross",
+					Source = "Output",
+				}
+			},
+		},
+		Path1 = Path {
+			DrawMode = "InsertAndModify",
+			CtrlWZoom = false,
+			Inputs = {
+				Displacement = Input {
+					SourceOp = "Path1Desplazamiento",
+					Source = "Value",
+				},
+				PolyLine = Input {
+					Value = Polyline {
+						Points = {
+							{ Linear = true, LockY = true, X = 0, Y = 0, RX = 0, RY = 0.0273166666666667 },
+							{ Linear = true, LockY = true, X = 0, Y = 0.08195, LX = -0, LY = -0.0273166666666667 }
+						}
+					},
+				}
+			},
+		},
+		["Xf_GameTamaño"] = BezierSpline {
+			SplineColor = { Red = 243, Green = 154, Blue = 185 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 3.79, RH = { 0.666666666666667, 3.49333333333333 }, Flags = { Linear = true } },
+				[2] = { 2.9, LH = { 1.33333333333333, 3.19666666666667 }, RH = { 2.66666666666667, 2.66666666666667 }, Flags = { Linear = true } },
+				[4] = { 2.2, LH = { 3.33333333333333, 2.43333333333333 }, RH = { 4.66666666666667, 2.03333333333333 }, Flags = { Linear = true } },
+				[6] = { 1.7, LH = { 5.33333333333333, 1.86666666666667 }, RH = { 6.66666666666667, 1.58333333333333 }, Flags = { Linear = true } },
+				[8] = { 1.35, LH = { 7.33333333333333, 1.46666666666667 }, RH = { 8.66666666666667, 1.27333333333333 }, Flags = { Linear = true } },
+				[10] = { 1.12, LH = { 9.33333333333333, 1.19666666666667 }, RH = { 10.6666666666667, 1.08 }, Flags = { Linear = true } },
+				[12] = { 1, LH = { 11.3333333333333, 1.04 }, Flags = { Linear = true } }
+			}
+		},
+		Path1Desplazamiento = BezierSpline {
+			SplineColor = { Red = 32, Green = 156, Blue = 253 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 4, 0.333333333333333 }, Flags = { LockedY = true } },
+				[12] = { 1, LH = { 8, 0.666666666666667 }, Flags = { Linear = true, LockedY = true } }
+			}
+		},
+		Mrg_Game = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "BG_Black",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Xf_Game",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		TimeText = TextPlus {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				Wrap = Input { Value = 1, },
+				LayoutRotation = Input { Value = 1, },
+				TransformRotation = Input { Value = 1, },
+				Red1 = Input { Value = 0.5725, },
+				Green1 = Input { Value = 0.9216, },
+				Blue1 = Input { Value = 0.3882, },
+				Softness1 = Input { Value = 1, },
+				StyledText = Input { Value = "TIME", },
+				Font = Input { Value = "Montserrat", },
+				Style = Input { Value = "ExtraBold", },
+				Size = Input { Value = 0.163, },
+				VerticalJustificationNew = Input { Value = 3, },
+				HorizontalJustificationNew = Input { Value = 3, }
+			},
+		},
+		Xf_Time = Transform {
+			Inputs = {
+				Center = Input { Value = { 0.5, 0.42825 }, },
+				Input = Input {
+					SourceOp = "TimeText",
+					Source = "Output",
+				}
+			},
+		},
+		Mrg_Time = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Mrg_TimeMezclar",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Mrg_Game",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Xf_Time",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Mrg_TimeMezclar = BezierSpline {
+			SplineColor = { Red = 231, Green = 44, Blue = 10 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[18] = { 0, RH = { 26, 0.333333333333333 } },
+				[42] = { 1, LH = { 34, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		AccentX1 = TextPlus {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				Wrap = Input { Value = 1, },
+				LayoutRotation = Input { Value = 1, },
+				TransformRotation = Input { Value = 1, },
+				Softness1 = Input { Value = 1, },
+				StyledText = Input { Value = "X", },
+				Font = Input { Value = "Montserrat", },
+				Style = Input { Value = "ExtraBold", },
+				Size = Input { Value = 0.0515, },
+				VerticalJustificationNew = Input { Value = 3, },
+				HorizontalJustificationNew = Input { Value = 3, }
+			},
+		},
+		Xf_AccentX1 = Transform {
+			Inputs = {
+				Center = Input { Value = { 0.665, 0.408 }, },
+				Input = Input {
+					SourceOp = "AccentX1",
+					Source = "Output",
+				}
+			},
+		},
+		Mrg_Accent1 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Mrg_Accent1Mezclar",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Mrg_Time",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Xf_AccentX1",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Mrg_Accent1Mezclar = BezierSpline {
+			SplineColor = { Red = 231, Green = 44, Blue = 10 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[30] = { 0, RH = { 35, 0.333333333333333 } },
+				[45] = { 1, LH = { 40, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		BG_Green = Background {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				TopLeftRed = Input { Value = 0.5725, },
+				TopLeftGreen = Input { Value = 0.9216, },
+				TopLeftBlue = Input { Value = 0.3882, },
+				TopRightRed = Input { Value = 0.5725, },
+				TopRightGreen = Input { Value = 0.9216, },
+				TopRightBlue = Input { Value = 0.3882, },
+				BottomLeftRed = Input { Value = 0.5725, },
+				BottomLeftGreen = Input { Value = 0.9216, },
+				BottomLeftBlue = Input { Value = 0.3882, },
+				BottomRightRed = Input { Value = 0.5725, },
+				BottomRightGreen = Input { Value = 0.9216, },
+				BottomRightBlue = Input { Value = 0.3882, }
+			},
+		},
+		Noise = FastNoise {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				Detail = Input { Value = 1, },
+				XScale = Input { Value = 8, },
+				YScale = Input { Value = 8, }
+			},
+		},
+		Mrg_Grain = Merge {
+			Inputs = {
+				Blend = Input { Value = 0.08, },
+				Background = Input {
+					SourceOp = "BG_Green",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Noise",
+					Source = "Output",
+				},
+				ApplyMode = Input { Value = FuID { "Overlay" }, },
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		NoExcusesText = TextPlus {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				Wrap = Input { Value = 1, },
+				LayoutRotation = Input { Value = 1, },
+				TransformRotation = Input { Value = 1, },
+				Red1 = Input { Value = 0.05, },
+				Green1 = Input { Value = 0.05, },
+				Blue1 = Input { Value = 0.05, },
+				Softness1 = Input { Value = 1, },
+				StyledText = Input { Value = "NO EXCUSES", },
+				Font = Input { Value = "Montserrat", },
+				Style = Input { Value = "ExtraBold", },
+				Size = Input { Value = 0.1296, },
+				VerticalJustificationNew = Input { Value = 3, },
+				HorizontalJustificationNew = Input { Value = 3, }
+			},
+		},
+		Xf_NoExcuses = Transform {
+			Inputs = {
+				Size = Input {
+					SourceOp = "Xf_NoExcusesTamaño",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "NoExcusesText",
+					Source = "Output",
+				}
+			},
+		},
+		["Xf_NoExcusesTamaño"] = BezierSpline {
+			SplineColor = { Red = 243, Green = 154, Blue = 185 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[82] = { 1, RH = { 84.3333333333333, 0.95 } },
+				[89] = { 0.85, LH = { 86.6666666666667, 0.9 }, Flags = { Linear = true } }
+			}
+		},
+		Mrg_CardText = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Mrg_CardTextMezclar",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Mrg_Grain",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Xf_NoExcuses",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Mrg_CardTextMezclar = BezierSpline {
+			SplineColor = { Red = 231, Green = 44, Blue = 10 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[82] = { 1, RH = { 84.3333333333333, 1 } },
+				[89] = { 1, LH = { 86.6666666666667, 1 }, Flags = { Linear = true } }
+			}
+		},
+		AccentX2 = TextPlus {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				Wrap = Input { Value = 1, },
+				LayoutRotation = Input { Value = 1, },
+				TransformRotation = Input { Value = 1, },
+				Softness1 = Input { Value = 1, },
+				StyledText = Input { Value = "X", },
+				Font = Input { Value = "Montserrat", },
+				Style = Input { Value = "ExtraBold", },
+				Size = Input { Value = 0.0706, },
+				VerticalJustificationNew = Input { Value = 3, },
+				HorizontalJustificationNew = Input { Value = 3, }
+			},
+		},
+		Xf_AccentX2 = Transform {
+			Inputs = {
+				Center = Input { Value = { 0.9, 0.88 }, },
+				Size = Input {
+					SourceOp = "Xf_AccentX2Tamaño",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "AccentX2",
+					Source = "Output",
+				}
+			},
+		},
+		["Xf_AccentX2Tamaño"] = BezierSpline {
+			SplineColor = { Red = 243, Green = 154, Blue = 185 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[83] = { 1, RH = { 85, 1.26666666666667 } },
+				[89] = { 1.8, LH = { 87, 1.53333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Mrg_CardAccent = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Mrg_CardText",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Xf_AccentX2",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Mrg_Final = Merge {
+			Inputs = {
+				MaskChannel = Input { Value = 0, },
+				Background = Input {
+					SourceOp = "Mrg_Accent1",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Mrg_CardAccent",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, },
+				EffectMask = Input {
+					SourceOp = "WipeMask",
+					Source = "Output",
+				}
+			},
+		},
+		MediaOut1 = Saver {
+			Inputs = {
+				Index = Input { Value = "0", },
+				Input = Input {
+					SourceOp = "Mrg_Final",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 440, 49.5 } },
+		}
+	},
+	Frames = {
+	},
+	Prefs = {
+		Comp = {
+			Interactive = {
+				Proxy = {
+					Scale = 1,
+				},
+			},
+			Views = {
+				View1 = {
+				},
+			},
+			Paths = {
+				Map = {
+					["ResolveCaches:"] = "C:\\Users\\creynoso\\Videos\\CacheClip\\6fa75c56-834c-4d77-95c4-de8fbc74e9ab\\38186af2-709f-45da-85fb-c7937a5a3d96\\f9a84236-1626-456c-9cdf-931fbd6bc177\\Fusion",
+				},
+			},
+			FrameFormat = {
+				GuideRatio = 1.77777777777778,
+				DepthFull = 3,
+				DepthPreview = 3,
+				DepthInteractive = 3,
+			},
+			Unsorted = {
+				GlobalEnd = 149
+			},
+		}
+	},
+}

@@ -1,0 +1,249 @@
+Composition {
+	CurrentTime = 0,
+	RenderRange = { 0, 149 },
+	GlobalRange = { 0, 149 },
+	CurrentID = 15,
+	HiQ = true,
+	PlaybackUpdateMode = 0,
+	StereoMode = false,
+	Version = "DaVinci Resolve Studio 20.2.2.0010",
+	SavedOutputs = 0,
+	HeldTools = 0,
+	DisabledTools = 0,
+	LockedTools = 0,
+	AudioOffset = 0,
+	Resumable = true,
+	OutputClips = {
+	},
+	CustomData = {
+		TEMPLATE_ID = "MultiText"
+	},
+	Tools = {
+		Background1 = Background {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, }
+			},
+		},
+		TextOutline_GAME = TextPlus {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				Wrap = Input { Value = 1, },
+				Center = Input { Value = { 0.5, 0.63 }, },
+				LayoutRotation = Input { Value = 1, },
+				TransformRotation = Input { Value = 1, },
+				ElementShape1 = Input { Value = 1, },
+				Thickness1 = Input { Value = 0.01, },
+				StyledText = Input { Value = "GAME", },
+				Font = Input { Value = "Open Sans", },
+				Style = Input { Value = "Bold", },
+				Size = Input { Value = 0.16, },
+				VerticalJustificationNew = Input { Value = 3, },
+				HorizontalJustificationNew = Input { Value = 3, }
+			},
+		},
+		Xf_GAME = Transform {
+			Inputs = {
+				Size = Input {
+					SourceOp = "Xf_GAMETamaño",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "TextOutline_GAME",
+					Source = "Output",
+				}
+			},
+		},
+		["Xf_GAMETamaño"] = BezierSpline {
+			SplineColor = { Red = 243, Green = 154, Blue = 185 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0.001, RH = { 1, 0.360666666666667 }, Flags = { Linear = true } },
+				[3] = { 1.08, LH = { 2, 0.720333333333333 }, RH = { 4.66666666666667, 1.05333333333333 }, Flags = { Linear = true } },
+				[8] = { 1, LH = { 6.33333333333333, 1.02666666666667 }, RH = { 9, 1.01666666666667 }, Flags = { Linear = true } },
+				[11] = { 1.05, LH = { 10, 1.03333333333333 }, RH = { 11.6666666666667, 1.03333333333333 }, Flags = { Linear = true } },
+				[13] = { 1, LH = { 12.3333333333333, 1.01666666666667 }, RH = { 19.3333333333333, 1.01666666666667 }, Flags = { Linear = true } },
+				[32] = { 1.05, LH = { 25.6666666666667, 1.03333333333333 }, RH = { 32.6666666666667, 1.03333333333333 }, Flags = { Linear = true } },
+				[34] = { 1, LH = { 33.3333333333333, 1.01666666666667 }, RH = { 41, 1.01666666666667 }, Flags = { Linear = true } },
+				[55] = { 1.05, LH = { 48, 1.03333333333333 }, RH = { 55.6666666666667, 1.03333333333333 }, Flags = { Linear = true } },
+				[57] = { 1, LH = { 56.3333333333333, 1.01666666666667 }, RH = { 64, 1.01666666666667 }, Flags = { Linear = true } },
+				[78] = { 1.05, LH = { 71, 1.03333333333333 }, RH = { 78.6666666666667, 1.03333333333333 }, Flags = { Linear = true } },
+				[80] = { 1, LH = { 79.3333333333333, 1.01666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Merge_Game = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Background1",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Xf_GAME",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		TextSolid_TIME = TextPlus {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				Wrap = Input { Value = 1, },
+				Center = Input { Value = { 0.5, 0.48 }, },
+				LayoutRotation = Input { Value = 1, },
+				TransformRotation = Input { Value = 1, },
+				Softness1 = Input { Value = 1, },
+				StyledText = Input { Value = "TIME", },
+				Font = Input { Value = "Open Sans", },
+				Style = Input { Value = "Bold", },
+				Size = Input { Value = 0.16, },
+				VerticalJustificationNew = Input { Value = 3, },
+				HorizontalJustificationNew = Input { Value = 3, }
+			},
+		},
+		Xf_TIME = Transform {
+			Inputs = {
+				Size = Input {
+					SourceOp = "Xf_TIMETamaño",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "TextSolid_TIME",
+					Source = "Output",
+				}
+			},
+		},
+		["Xf_TIMETamaño"] = BezierSpline {
+			SplineColor = { Red = 243, Green = 154, Blue = 185 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0.001, RH = { 1, 0.360666666666667 }, Flags = { Linear = true } },
+				[3] = { 1.08, LH = { 2, 0.720333333333333 }, RH = { 4.66666666666667, 1.05333333333333 }, Flags = { Linear = true } },
+				[8] = { 1, LH = { 6.33333333333333, 1.02666666666667 }, RH = { 9, 1.01666666666667 }, Flags = { Linear = true } },
+				[11] = { 1.05, LH = { 10, 1.03333333333333 }, RH = { 11.6666666666667, 1.03333333333333 }, Flags = { Linear = true } },
+				[13] = { 1, LH = { 12.3333333333333, 1.01666666666667 }, RH = { 19.3333333333333, 1.01666666666667 }, Flags = { Linear = true } },
+				[32] = { 1.05, LH = { 25.6666666666667, 1.03333333333333 }, RH = { 32.6666666666667, 1.03333333333333 }, Flags = { Linear = true } },
+				[34] = { 1, LH = { 33.3333333333333, 1.01666666666667 }, RH = { 41, 1.01666666666667 }, Flags = { Linear = true } },
+				[55] = { 1.05, LH = { 48, 1.03333333333333 }, RH = { 55.6666666666667, 1.03333333333333 }, Flags = { Linear = true } },
+				[57] = { 1, LH = { 56.3333333333333, 1.01666666666667 }, RH = { 64, 1.01666666666667 }, Flags = { Linear = true } },
+				[78] = { 1.05, LH = { 71, 1.03333333333333 }, RH = { 78.6666666666667, 1.03333333333333 }, Flags = { Linear = true } },
+				[80] = { 1, LH = { 79.3333333333333, 1.01666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Merge_Time = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Merge_Game",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Xf_TIME",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		AccentBarMask = RectangleMask {
+			Inputs = {
+				Filter = Input { Value = FuID { "Fast Gaussian" }, },
+				MaskWidth = Input { Value = 1920, },
+				MaskHeight = Input { Value = 1080, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				ClippingMode = Input { Value = FuID { "None" }, },
+				Center = Input { Value = { 0.08, 0.5 }, },
+				Width = Input { Value = 0.015, },
+				Height = Input { Value = 0.8, }
+			},
+		},
+		AccentBar_Green = Background {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				TopLeftRed = Input { Value = 0.45, },
+				TopLeftGreen = Input { Value = 1, },
+				TopLeftBlue = Input { Value = 0.3, },
+				TopRightRed = Input { Value = 0.45, },
+				TopRightGreen = Input { Value = 1, },
+				TopRightBlue = Input { Value = 0.3, },
+				BottomLeftRed = Input { Value = 0.45, },
+				BottomLeftGreen = Input { Value = 1, },
+				BottomLeftBlue = Input { Value = 0.3, },
+				BottomRightRed = Input { Value = 0.45, },
+				BottomRightGreen = Input { Value = 1, },
+				BottomRightBlue = Input { Value = 0.3, },
+				EffectMask = Input {
+					SourceOp = "AccentBarMask",
+					Source = "Mask",
+				}
+			},
+		},
+		Merge_Accent = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Merge_Time",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "AccentBar_Green",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		MediaOut1 = Saver {
+			Inputs = {
+				Index = Input { Value = "0", },
+				Input = Input {
+					SourceOp = "Merge_Accent",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 440, 49.5 } },
+		}
+	},
+	Frames = {
+	},
+	Prefs = {
+		Comp = {
+			Interactive = {
+				Proxy = {
+					Scale = 1,
+				},
+			},
+			Views = {
+				View1 = {
+				},
+			},
+			Paths = {
+				Map = {
+					["ResolveCaches:"] = "C:\\Users\\creynoso\\Videos\\CacheClip\\6fa75c56-834c-4d77-95c4-de8fbc74e9ab\\5a4dee7a-a1ff-415e-a7e1-ddc85876159d\\e53fdd81-4b37-404d-ad21-8cbe42989912\\Fusion",
+				},
+			},
+			FrameFormat = {
+				GuideRatio = 1.77777777777778,
+				DepthFull = 3,
+				DepthPreview = 3,
+				DepthInteractive = 3,
+			},
+			Unsorted = {
+				GlobalEnd = 149
+			},
+		}
+	},
+}

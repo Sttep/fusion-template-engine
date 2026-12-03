@@ -1,0 +1,7 @@
+click==8.5.1
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+platformdirs==4.14.9
+scenedetect-headless==0.7.3
+tqdm==4.70.1

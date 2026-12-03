@@ -1,0 +1,141 @@
+{
+  "video": "/mnt/c/Users/creynoso/AudiovisualLab/references/60838340.mp4",
+  "steps": {
+    "decode_open": {
+      "opened": true,
+      "fps": 30.0,
+      "frame_count": 898,
+      "width": 3840,
+      "height": 2160,
+      "duration_s": 29.93,
+      "elapsed_ms": 134.3
+    },
+    "frame_extraction": {
+      "requested": 8,
+      "extracted": 8,
+      "paths": [
+        "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/sample_00_f00000.jpg",
+        "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/sample_01_f00128.jpg",
+        "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/sample_02_f00256.jpg",
+        "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/sample_03_f00384.jpg",
+        "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/sample_04_f00512.jpg",
+        "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/sample_05_f00640.jpg",
+        "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/sample_06_f00768.jpg",
+        "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/sample_07_f00897.jpg"
+      ],
+      "elapsed_ms": 1856.7
+    },
+    "scene_detection": {
+      "scene_count": 19,
+      "scenes": [
+        {
+          "start_s": 0.0,
+          "end_s": 3.7
+        },
+        {
+          "start_s": 3.7,
+          "end_s": 4.43
+        },
+        {
+          "start_s": 4.43,
+          "end_s": 5.1
+        },
+        {
+          "start_s": 5.1,
+          "end_s": 7.0
+        },
+        {
+          "start_s": 7.0,
+          "end_s": 9.03
+        },
+        {
+          "start_s": 9.03,
+          "end_s": 12.8
+        },
+        {
+          "start_s": 12.8,
+          "end_s": 14.17
+        },
+        {
+          "start_s": 14.17,
+          "end_s": 16.2
+        },
+        {
+          "start_s": 16.2,
+          "end_s": 16.87
+        },
+        {
+          "start_s": 16.87,
+          "end_s": 18.0
+        },
+        {
+          "start_s": 18.0,
+          "end_s": 18.87
+        },
+        {
+          "start_s": 18.87,
+          "end_s": 20.47
+        },
+        {
+          "start_s": 20.47,
+          "end_s": 21.8
+        },
+        {
+          "start_s": 21.8,
+          "end_s": 22.43
+        },
+        {
+          "start_s": 22.43,
+          "end_s": 23.37
+        },
+        {
+          "start_s": 23.37,
+          "end_s": 24.43
+        },
+        {
+          "start_s": 24.43,
+          "end_s": 25.07
+        },
+        {
+          "start_s": 25.07,
+          "end_s": 25.67
+        },
+        {
+          "start_s": 25.67,
+          "end_s": 29.93
+        }
+      ],
+      "elapsed_ms": 8414.9
+    },
+    "optical_flow_dense": {
+      "mean_magnitude_px": 9.149,
+      "max_magnitude_px": 1312.7217,
+      "elapsed_ms": 2097.2
+    },
+    "point_tracking": {
+      "seed_points": 200,
+      "tracked_successfully": 185,
+      "elapsed_ms": 111.4
+    },
+    "contour_detection": {
+      "contour_count": 199,
+      "elapsed_ms": 13.9
+    },
+    "image_comparison": {
+      "mse_sample0_vs_sample1": 9166.113,
+      "hist_correlation_sample0_vs_sample1": 0.9954,
+      "elapsed_ms": 57.0
+    },
+    "contact_sheet": {
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/contact_sheet.jpg",
+      "thumbnail_count": 8,
+      "elapsed_ms": 409.5
+    }
+  },
+  "versions": {
+    "cv2": "5.1.0",
+    "numpy": "2.5.5",
+    "pillow": "13.0.0",
+    "scenedetect": "0.7.3"
+  }
+}

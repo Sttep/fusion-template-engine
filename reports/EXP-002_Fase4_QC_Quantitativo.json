@@ -1,0 +1,102 @@
+{
+  "video": "/mnt/c/Users/creynoso/AudiovisualLab/renders/EXP_002_PROTOTYPE_01.mp4",
+  "fps": 30.0,
+  "frame_count": 90,
+  "samples": [
+    {
+      "frame": 0,
+      "time_s": 0.0,
+      "text_bbox_x0": 139,
+      "text_bbox_x1": 167,
+      "text_bbox_width_px": 28,
+      "green_accent_pixel_count": 24192
+    },
+    {
+      "frame": 3,
+      "time_s": 0.1,
+      "text_bbox_x0": 139,
+      "text_bbox_x1": 1233,
+      "text_bbox_width_px": 1094,
+      "green_accent_pixel_count": 24192
+    },
+    {
+      "frame": 6,
+      "time_s": 0.2,
+      "text_bbox_x0": 139,
+      "text_bbox_x1": 1221,
+      "text_bbox_width_px": 1082,
+      "green_accent_pixel_count": 24192
+    },
+    {
+      "frame": 8,
+      "time_s": 0.267,
+      "text_bbox_x0": 139,
+      "text_bbox_x1": 1213,
+      "text_bbox_width_px": 1074,
+      "green_accent_pixel_count": 24192
+    },
+    {
+      "frame": 11,
+      "time_s": 0.367,
+      "text_bbox_x0": 139,
+      "text_bbox_x1": 1226,
+      "text_bbox_width_px": 1087,
+      "green_accent_pixel_count": 24192
+    },
+    {
+      "frame": 13,
+      "time_s": 0.433,
+      "text_bbox_x0": 139,
+      "text_bbox_x1": 1213,
+      "text_bbox_width_px": 1074,
+      "green_accent_pixel_count": 24192
+    },
+    {
+      "frame": 32,
+      "time_s": 1.067,
+      "text_bbox_x0": 139,
+      "text_bbox_x1": 1226,
+      "text_bbox_width_px": 1087,
+      "green_accent_pixel_count": 24192
+    },
+    {
+      "frame": 45,
+      "time_s": 1.5,
+      "text_bbox_x0": 139,
+      "text_bbox_x1": 1220,
+      "text_bbox_width_px": 1081,
+      "green_accent_pixel_count": 24192
+    },
+    {
+      "frame": 55,
+      "time_s": 1.833,
+      "text_bbox_x0": 139,
+      "text_bbox_x1": 1226,
+      "text_bbox_width_px": 1087,
+      "green_accent_pixel_count": 24192
+    },
+    {
+      "frame": 78,
+      "time_s": 2.6,
+      "text_bbox_x0": 139,
+      "text_bbox_x1": 1226,
+      "text_bbox_width_px": 1087,
+      "green_accent_pixel_count": 24192
+    },
+    {
+      "frame": 89,
+      "time_s": 2.967,
+      "text_bbox_x0": 139,
+      "text_bbox_x1": 1213,
+      "text_bbox_width_px": 1074,
+      "green_accent_pixel_count": 24192
+    }
+  ],
+  "keyframe_reflected_checks": {
+    "attack_overshoot_gt_settle": true,
+    "pulse_11_gt_settle_13": true,
+    "pulse_32_gt_mid": true,
+    "green_accent_visible_all_frames": true
+  },
+  "contact_sheet": "/mnt/c/Users/creynoso/AudiovisualLab/renders/EXP_002_PROTOTYPE_01_qc_contact_sheet.jpg"
+}

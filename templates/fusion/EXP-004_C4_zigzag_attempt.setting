@@ -1,0 +1,137 @@
+Composition {
+	CurrentTime = 0,
+	RenderRange = { 0, 149 },
+	GlobalRange = { 0, 149 },
+	CurrentID = 8,
+	HiQ = true,
+	PlaybackUpdateMode = 0,
+	StereoMode = false,
+	Version = "DaVinci Resolve Studio 20.2.2.0010",
+	SavedOutputs = 0,
+	HeldTools = 0,
+	DisabledTools = 0,
+	LockedTools = 0,
+	AudioOffset = 0,
+	Resumable = true,
+	OutputClips = {
+	},
+	CustomData = {
+		TEMPLATE_ID = "Text+"
+	},
+	Tools = {
+		BG_Black_C4 = Background {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, }
+			},
+		},
+		Zigzag_C4 = PolylineMask {
+			DrawMode = "ClickAppend",
+			DrawMode2 = "InsertAndModify",
+			Inputs = {
+				Filter = Input { Value = FuID { "Fast Gaussian" }, },
+				MaskWidth = Input { Value = 1920, },
+				MaskHeight = Input { Value = 1080, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				ClippingMode = Input { Value = FuID { "None" }, },
+				Polyline = Input {
+					SourceOp = "Polygon1Polilínea",
+					Source = "Value",
+				},
+				Polyline2 = Input {
+					Value = Polyline {
+					},
+					Disabled = true,
+				}
+			},
+		},
+		["Polygon1Polilínea"] = BezierSpline {
+			SplineColor = { Red = 237, Green = 129, Blue = 2 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, Flags = { Linear = true, LockedY = true }, Value = Polyline {
+					Points = {
+						{ Linear = true, LockedY = true, X = 0.30, Y = 0.20 },
+						{ Linear = true, LockedY = true, X = 0.40, Y = 0.80 },
+						{ Linear = true, LockedY = true, X = 0.50, Y = 0.20 },
+						{ Linear = true, LockedY = true, X = 0.60, Y = 0.80 },
+						{ Linear = true, LockedY = true, X = 0.70, Y = 0.20 },
+						{ Linear = true, LockedY = true, X = 0.70, Y = 1.10 },
+						{ Linear = true, LockedY = true, X = 0.30, Y = 1.10 },
+					},
+					Loop = true,
+					} }
+			}
+		},
+		BG_White_C4 = Background {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				EffectMask = Input {
+					SourceOp = "Zigzag_C4",
+					Source = "Mask",
+				}
+			},
+		},
+		Mrg_C4 = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "BG_Black_C4",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "BG_White_C4",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		MediaOut1 = Saver {
+			Inputs = {
+				Index = Input { Value = "0", },
+				Input = Input {
+					SourceOp = "Mrg_C4",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 440, 49.5 } },
+		}
+	},
+	Frames = {
+	},
+	Prefs = {
+		Comp = {
+			Interactive = {
+				Proxy = {
+					Scale = 1,
+				},
+			},
+			Views = {
+				View1 = {
+				},
+			},
+			Paths = {
+				Map = {
+					["ResolveCaches:"] = "C:\\Users\\creynoso\\Videos\\CacheClip\\6fa75c56-834c-4d77-95c4-de8fbc74e9ab\\f7b855d2-e1a9-4823-9c71-9066bce9f043\\5f701be5-7769-4261-8a0a-f39d759e682b\\Fusion",
+				},
+			},
+			FrameFormat = {
+				GuideRatio = 1.77777777777778,
+				DepthFull = 3,
+				DepthPreview = 3,
+				DepthInteractive = 3,
+			},
+			Unsorted = {
+				GlobalEnd = 149
+			},
+		}
+	},
+}

@@ -1,0 +1,119 @@
+Composition {
+	CurrentTime = 0,
+	RenderRange = { 0, 149 },
+	GlobalRange = { 0, 149 },
+	CurrentID = 7,
+	HiQ = true,
+	PlaybackUpdateMode = 0,
+	StereoMode = false,
+	Version = "DaVinci Resolve Studio 20.2.2.0010",
+	SavedOutputs = 0,
+	HeldTools = 0,
+	DisabledTools = 0,
+	LockedTools = 0,
+	AudioOffset = 0,
+	Resumable = true,
+	OutputClips = {
+	},
+	CustomData = {
+		TEMPLATE_ID = "Text+"
+	},
+	Tools = {
+		BG_Black = Background {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, }
+			},
+		},
+		BG_White = Background {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				TopLeftRed = Input { Value = 1, },
+				TopLeftGreen = Input { Value = 1, },
+				TopLeftBlue = Input { Value = 1, },
+				TopRightRed = Input { Value = 1, },
+				TopRightGreen = Input { Value = 1, },
+				TopRightBlue = Input { Value = 1, },
+				BottomLeftRed = Input { Value = 1, },
+				BottomLeftGreen = Input { Value = 1, },
+				BottomLeftBlue = Input { Value = 1, },
+				BottomRightRed = Input { Value = 1, },
+				BottomRightGreen = Input { Value = 1, },
+				BottomRightBlue = Input { Value = 1, }
+			},
+		},
+		Mrg_C1 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Mrg_C1Mezclar",
+					Source = "Value",
+					Expression = "(time<0 and 0) or (time>20 and 1) or (time/20)",
+				},
+				Background = Input {
+					SourceOp = "BG_Black",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "BG_White",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Mrg_C1Mezclar = BezierSpline {
+			SplineColor = { Red = 231, Green = 44, Blue = 10 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 6.66666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[20] = { 1, LH = { 13.3333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		MediaOut1 = Saver {
+			Inputs = {
+				Index = Input { Value = "0", },
+				Input = Input {
+					SourceOp = "Mrg_C1",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 440, 49.5 } },
+		}
+	},
+	Frames = {
+	},
+	Prefs = {
+		Comp = {
+			Interactive = {
+				Proxy = {
+					Scale = 1,
+				},
+			},
+			Views = {
+				View1 = {
+				},
+			},
+			Paths = {
+				Map = {
+					["ResolveCaches:"] = "C:\\Users\\creynoso\\Videos\\CacheClip\\6fa75c56-834c-4d77-95c4-de8fbc74e9ab\\2bbc8f66-2b8a-4e3e-ad45-c3b9c34528e0\\c56677f9-de64-4985-b524-df4f74f6a39f\\Fusion",
+				},
+			},
+			FrameFormat = {
+				GuideRatio = 1.77777777777778,
+				DepthFull = 3,
+				DepthPreview = 3,
+				DepthInteractive = 3,
+			},
+			Unsorted = {
+				GlobalEnd = 149
+			},
+		}
+	},
+}

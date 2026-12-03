@@ -1,0 +1,3208 @@
+{
+  "video": "/mnt/c/Users/creynoso/AudiovisualLab/references/60838340.mp4",
+  "fps": 30.0,
+  "frame_count": 90,
+  "per_frame": [
+    {
+      "frame": 0,
+      "time_s": 0.0,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f000.jpg",
+      "diff_vs_prev": {
+        "mse": null,
+        "hist_correlation": null
+      },
+      "bg_color_bgr": [
+        1.7,
+        4.0,
+        4.0
+      ],
+      "edge_density": 0.00504,
+      "white_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 598,
+        "y1": 1556,
+        "width": 3839,
+        "height": 958,
+        "pixel_count": 229020,
+        "area_fraction": 0.0276
+      },
+      "green_mask_bbox": {
+        "x0": 1206,
+        "x1": 3631,
+        "y0": 296,
+        "y1": 1743,
+        "width": 2425,
+        "height": 1447,
+        "pixel_count": 192,
+        "area_fraction": 0.0
+      }
+    },
+    {
+      "frame": 1,
+      "time_s": 0.033,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f001.jpg",
+      "diff_vs_prev": {
+        "mse": 2497.669677734375,
+        "hist_correlation": 0.9999911172934238
+      },
+      "bg_color_bgr": [
+        1.7,
+        4.0,
+        4.0
+      ],
+      "edge_density": 0.0051,
+      "white_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 639,
+        "y1": 1515,
+        "width": 3839,
+        "height": 876,
+        "pixel_count": 211028,
+        "area_fraction": 0.0254
+      },
+      "green_mask_bbox": {
+        "x0": 1128,
+        "x1": 3643,
+        "y0": 296,
+        "y1": 1743,
+        "width": 2515,
+        "height": 1447,
+        "pixel_count": 695,
+        "area_fraction": 0.0001
+      }
+    },
+    {
+      "frame": 2,
+      "time_s": 0.067,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f002.jpg",
+      "diff_vs_prev": {
+        "mse": 2396.221923828125,
+        "hist_correlation": 0.9999947762611193
+      },
+      "bg_color_bgr": [
+        1.7,
+        4.0,
+        4.0
+      ],
+      "edge_density": 0.00498,
+      "white_mask_bbox": {
+        "x0": 110,
+        "x1": 3732,
+        "y0": 701,
+        "y1": 1454,
+        "width": 3622,
+        "height": 753,
+        "pixel_count": 178005,
+        "area_fraction": 0.0215
+      },
+      "green_mask_bbox": {
+        "x0": 1206,
+        "x1": 3643,
+        "y0": 296,
+        "y1": 1743,
+        "width": 2437,
+        "height": 1447,
+        "pixel_count": 365,
+        "area_fraction": 0.0
+      }
+    },
+    {
+      "frame": 3,
+      "time_s": 0.1,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f003.jpg",
+      "diff_vs_prev": {
+        "mse": 1901.4906005859375,
+        "hist_correlation": 0.9999874065944215
+      },
+      "bg_color_bgr": [
+        1.8,
+        4.8,
+        3.6
+      ],
+      "edge_density": 0.00423,
+      "white_mask_bbox": {
+        "x0": 396,
+        "x1": 3446,
+        "y0": 761,
+        "y1": 1406,
+        "width": 3050,
+        "height": 645,
+        "pixel_count": 126151,
+        "area_fraction": 0.0152
+      },
+      "green_mask_bbox": {
+        "x0": 456,
+        "x1": 3731,
+        "y0": 65,
+        "y1": 2075,
+        "width": 3275,
+        "height": 2010,
+        "pixel_count": 3570,
+        "area_fraction": 0.0004
+      }
+    },
+    {
+      "frame": 4,
+      "time_s": 0.133,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f004.jpg",
+      "diff_vs_prev": {
+        "mse": 1350.344970703125,
+        "hist_correlation": 0.999995634741689
+      },
+      "bg_color_bgr": [
+        1.8,
+        4.8,
+        3.5
+      ],
+      "edge_density": 0.00363,
+      "white_mask_bbox": {
+        "x0": 628,
+        "x1": 3213,
+        "y0": 810,
+        "y1": 1347,
+        "width": 2585,
+        "height": 537,
+        "pixel_count": 92906,
+        "area_fraction": 0.0112
+      },
+      "green_mask_bbox": {
+        "x0": 456,
+        "x1": 3731,
+        "y0": 65,
+        "y1": 2075,
+        "width": 3275,
+        "height": 2010,
+        "pixel_count": 368,
+        "area_fraction": 0.0
+      }
+    },
+    {
+      "frame": 5,
+      "time_s": 0.167,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f005.jpg",
+      "diff_vs_prev": {
+        "mse": 995.7335205078125,
+        "hist_correlation": 0.9999977838139218
+      },
+      "bg_color_bgr": [
+        1.8,
+        4.8,
+        3.5
+      ],
+      "edge_density": 0.0033,
+      "white_mask_bbox": {
+        "x0": 811,
+        "x1": 3030,
+        "y0": 848,
+        "y1": 1309,
+        "width": 2219,
+        "height": 461,
+        "pixel_count": 69898,
+        "area_fraction": 0.0084
+      },
+      "green_mask_bbox": {
+        "x0": 456,
+        "x1": 3731,
+        "y0": 65,
+        "y1": 2075,
+        "width": 3275,
+        "height": 2010,
+        "pixel_count": 9316,
+        "area_fraction": 0.0011
+      }
+    },
+    {
+      "frame": 6,
+      "time_s": 0.2,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f006.jpg",
+      "diff_vs_prev": {
+        "mse": 716.0868530273438,
+        "hist_correlation": 0.9999991544667837
+      },
+      "bg_color_bgr": [
+        0.7,
+        1.4,
+        1.4
+      ],
+      "edge_density": 0.00278,
+      "white_mask_bbox": {
+        "x0": 955,
+        "x1": 2885,
+        "y0": 878,
+        "y1": 1279,
+        "width": 1930,
+        "height": 401,
+        "pixel_count": 56558,
+        "area_fraction": 0.0068
+      },
+      "green_mask_bbox": {
+        "x0": 484,
+        "x1": 3381,
+        "y0": 851,
+        "y1": 1781,
+        "width": 2897,
+        "height": 930,
+        "pixel_count": 12489,
+        "area_fraction": 0.0015
+      }
+    },
+    {
+      "frame": 7,
+      "time_s": 0.233,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f007.jpg",
+      "diff_vs_prev": {
+        "mse": 533.413818359375,
+        "hist_correlation": 0.9999995141528705
+      },
+      "bg_color_bgr": [
+        0.7,
+        1.5,
+        1.5
+      ],
+      "edge_density": 0.00249,
+      "white_mask_bbox": {
+        "x0": 1069,
+        "x1": 2772,
+        "y0": 902,
+        "y1": 1255,
+        "width": 1703,
+        "height": 353,
+        "pixel_count": 44147,
+        "area_fraction": 0.0053
+      },
+      "green_mask_bbox": {
+        "x0": 484,
+        "x1": 3381,
+        "y0": 851,
+        "y1": 1781,
+        "width": 2897,
+        "height": 930,
+        "pixel_count": 15389,
+        "area_fraction": 0.0019
+      }
+    },
+    {
+      "frame": 8,
+      "time_s": 0.267,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f008.jpg",
+      "diff_vs_prev": {
+        "mse": 420.2555847167969,
+        "hist_correlation": 0.9999997337160887
+      },
+      "bg_color_bgr": [
+        0.7,
+        1.5,
+        1.5
+      ],
+      "edge_density": 0.00227,
+      "white_mask_bbox": {
+        "x0": 1159,
+        "x1": 2682,
+        "y0": 921,
+        "y1": 1237,
+        "width": 1523,
+        "height": 316,
+        "pixel_count": 37848,
+        "area_fraction": 0.0046
+      },
+      "green_mask_bbox": {
+        "x0": 484,
+        "x1": 3381,
+        "y0": 612,
+        "y1": 1781,
+        "width": 2897,
+        "height": 1169,
+        "pixel_count": 12492,
+        "area_fraction": 0.0015
+      }
+    },
+    {
+      "frame": 9,
+      "time_s": 0.3,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f009.jpg",
+      "diff_vs_prev": {
+        "mse": 346.9856262207031,
+        "hist_correlation": 0.9999998471477614
+      },
+      "bg_color_bgr": [
+        1.0,
+        3.5,
+        3.4
+      ],
+      "edge_density": 0.00238,
+      "white_mask_bbox": {
+        "x0": 1229,
+        "x1": 2611,
+        "y0": 936,
+        "y1": 1222,
+        "width": 1382,
+        "height": 286,
+        "pixel_count": 33026,
+        "area_fraction": 0.004
+      },
+      "green_mask_bbox": {
+        "x0": 84,
+        "x1": 3839,
+        "y0": 97,
+        "y1": 2138,
+        "width": 3755,
+        "height": 2041,
+        "pixel_count": 11401,
+        "area_fraction": 0.0014
+      }
+    },
+    {
+      "frame": 10,
+      "time_s": 0.333,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f010.jpg",
+      "diff_vs_prev": {
+        "mse": 264.3528137207031,
+        "hist_correlation": 0.9999998760142472
+      },
+      "bg_color_bgr": [
+        1.0,
+        3.5,
+        3.4
+      ],
+      "edge_density": 0.00224,
+      "white_mask_bbox": {
+        "x0": 1284,
+        "x1": 2556,
+        "y0": 947,
+        "y1": 1211,
+        "width": 1272,
+        "height": 264,
+        "pixel_count": 29217,
+        "area_fraction": 0.0035
+      },
+      "green_mask_bbox": {
+        "x0": 84,
+        "x1": 3839,
+        "y0": 97,
+        "y1": 2138,
+        "width": 3755,
+        "height": 2041,
+        "pixel_count": 11401,
+        "area_fraction": 0.0014
+      }
+    },
+    {
+      "frame": 11,
+      "time_s": 0.367,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f011.jpg",
+      "diff_vs_prev": {
+        "mse": 227.61814880371094,
+        "hist_correlation": 0.9999999724962679
+      },
+      "bg_color_bgr": [
+        1.0,
+        3.5,
+        3.4
+      ],
+      "edge_density": 0.00217,
+      "white_mask_bbox": {
+        "x0": 1325,
+        "x1": 2786,
+        "y0": 738,
+        "y1": 1202,
+        "width": 1461,
+        "height": 464,
+        "pixel_count": 26764,
+        "area_fraction": 0.0032
+      },
+      "green_mask_bbox": {
+        "x0": 84,
+        "x1": 3839,
+        "y0": 97,
+        "y1": 2138,
+        "width": 3755,
+        "height": 2041,
+        "pixel_count": 11401,
+        "area_fraction": 0.0014
+      }
+    },
+    {
+      "frame": 12,
+      "time_s": 0.4,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f012.jpg",
+      "diff_vs_prev": {
+        "mse": 211.8448944091797,
+        "hist_correlation": 0.9999999738910064
+      },
+      "bg_color_bgr": [
+        1.5,
+        2.8,
+        2.5
+      ],
+      "edge_density": 0.00197,
+      "white_mask_bbox": {
+        "x0": 1355,
+        "x1": 2485,
+        "y0": 962,
+        "y1": 1196,
+        "width": 1130,
+        "height": 234,
+        "pixel_count": 24646,
+        "area_fraction": 0.003
+      },
+      "green_mask_bbox": {
+        "x0": 13,
+        "x1": 3801,
+        "y0": 90,
+        "y1": 2099,
+        "width": 3788,
+        "height": 2009,
+        "pixel_count": 10052,
+        "area_fraction": 0.0012
+      }
+    },
+    {
+      "frame": 13,
+      "time_s": 0.433,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f013.jpg",
+      "diff_vs_prev": {
+        "mse": 182.0561065673828,
+        "hist_correlation": 0.9999999301635616
+      },
+      "bg_color_bgr": [
+        1.5,
+        2.8,
+        2.5
+      ],
+      "edge_density": 0.00197,
+      "white_mask_bbox": {
+        "x0": 1374,
+        "x1": 2817,
+        "y0": 709,
+        "y1": 1192,
+        "width": 1443,
+        "height": 483,
+        "pixel_count": 26610,
+        "area_fraction": 0.0032
+      },
+      "green_mask_bbox": {
+        "x0": 13,
+        "x1": 3801,
+        "y0": 90,
+        "y1": 2099,
+        "width": 3788,
+        "height": 2009,
+        "pixel_count": 10052,
+        "area_fraction": 0.0012
+      }
+    },
+    {
+      "frame": 14,
+      "time_s": 0.467,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f014.jpg",
+      "diff_vs_prev": {
+        "mse": 189.26861572265625,
+        "hist_correlation": 0.9999994457059885
+      },
+      "bg_color_bgr": [
+        1.5,
+        2.8,
+        2.4
+      ],
+      "edge_density": 0.00181,
+      "white_mask_bbox": {
+        "x0": 1386,
+        "x1": 2454,
+        "y0": 968,
+        "y1": 1190,
+        "width": 1068,
+        "height": 222,
+        "pixel_count": 22045,
+        "area_fraction": 0.0027
+      },
+      "green_mask_bbox": {
+        "x0": 13,
+        "x1": 3801,
+        "y0": 90,
+        "y1": 2099,
+        "width": 3788,
+        "height": 2009,
+        "pixel_count": 669,
+        "area_fraction": 0.0001
+      }
+    },
+    {
+      "frame": 15,
+      "time_s": 0.5,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f015.jpg",
+      "diff_vs_prev": {
+        "mse": 172.9845733642578,
+        "hist_correlation": 0.9999990219526254
+      },
+      "bg_color_bgr": [
+        1.3,
+        3.2,
+        2.9
+      ],
+      "edge_density": 0.00219,
+      "white_mask_bbox": {
+        "x0": 1389,
+        "x1": 2848,
+        "y0": 680,
+        "y1": 1189,
+        "width": 1459,
+        "height": 509,
+        "pixel_count": 31626,
+        "area_fraction": 0.0038
+      },
+      "green_mask_bbox": {
+        "x0": 27,
+        "x1": 3779,
+        "y0": 8,
+        "y1": 2063,
+        "width": 3752,
+        "height": 2055,
+        "pixel_count": 10232,
+        "area_fraction": 0.0012
+      }
+    },
+    {
+      "frame": 16,
+      "time_s": 0.533,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f016.jpg",
+      "diff_vs_prev": {
+        "mse": 72.658447265625,
+        "hist_correlation": 0.9999993595545819
+      },
+      "bg_color_bgr": [
+        1.3,
+        3.2,
+        2.9
+      ],
+      "edge_density": 0.00214,
+      "white_mask_bbox": {
+        "x0": 1389,
+        "x1": 2860,
+        "y0": 667,
+        "y1": 1189,
+        "width": 1471,
+        "height": 522,
+        "pixel_count": 35286,
+        "area_fraction": 0.0043
+      },
+      "green_mask_bbox": {
+        "x0": 27,
+        "x1": 3779,
+        "y0": 8,
+        "y1": 2063,
+        "width": 3752,
+        "height": 2055,
+        "pixel_count": 673,
+        "area_fraction": 0.0001
+      }
+    },
+    {
+      "frame": 17,
+      "time_s": 0.567,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f017.jpg",
+      "diff_vs_prev": {
+        "mse": 65.21176147460938,
+        "hist_correlation": 0.9999994166866738
+      },
+      "bg_color_bgr": [
+        1.4,
+        3.2,
+        2.9
+      ],
+      "edge_density": 0.00227,
+      "white_mask_bbox": {
+        "x0": 1389,
+        "x1": 2870,
+        "y0": 657,
+        "y1": 1189,
+        "width": 1481,
+        "height": 532,
+        "pixel_count": 38572,
+        "area_fraction": 0.0047
+      },
+      "green_mask_bbox": {
+        "x0": 27,
+        "x1": 3779,
+        "y0": 8,
+        "y1": 2063,
+        "width": 3752,
+        "height": 2055,
+        "pixel_count": 10230,
+        "area_fraction": 0.0012
+      }
+    },
+    {
+      "frame": 18,
+      "time_s": 0.6,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f018.jpg",
+      "diff_vs_prev": {
+        "mse": 234.0416717529297,
+        "hist_correlation": 0.9999925708920758
+      },
+      "bg_color_bgr": [
+        1.9,
+        3.4,
+        3.1
+      ],
+      "edge_density": 0.00195,
+      "white_mask_bbox": {
+        "x0": 1389,
+        "x1": 2860,
+        "y0": 667,
+        "y1": 1189,
+        "width": 1471,
+        "height": 522,
+        "pixel_count": 68062,
+        "area_fraction": 0.0082
+      },
+      "green_mask_bbox": {
+        "x0": 50,
+        "x1": 3749,
+        "y0": 128,
+        "y1": 2059,
+        "width": 3699,
+        "height": 1931,
+        "pixel_count": 10094,
+        "area_fraction": 0.0012
+      }
+    },
+    {
+      "frame": 19,
+      "time_s": 0.633,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f019.jpg",
+      "diff_vs_prev": {
+        "mse": 39.39130401611328,
+        "hist_correlation": 0.9999996872879673
+      },
+      "bg_color_bgr": [
+        1.9,
+        3.4,
+        3.1
+      ],
+      "edge_density": 0.00197,
+      "white_mask_bbox": {
+        "x0": 1389,
+        "x1": 2850,
+        "y0": 672,
+        "y1": 1189,
+        "width": 1461,
+        "height": 517,
+        "pixel_count": 65759,
+        "area_fraction": 0.0079
+      },
+      "green_mask_bbox": {
+        "x0": 50,
+        "x1": 3749,
+        "y0": 128,
+        "y1": 2059,
+        "width": 3699,
+        "height": 1931,
+        "pixel_count": 16682,
+        "area_fraction": 0.002
+      }
+    },
+    {
+      "frame": 20,
+      "time_s": 0.667,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f020.jpg",
+      "diff_vs_prev": {
+        "mse": 30.06279945373535,
+        "hist_correlation": 0.999999722688858
+      },
+      "bg_color_bgr": [
+        1.9,
+        3.4,
+        3.1
+      ],
+      "edge_density": 0.00195,
+      "white_mask_bbox": {
+        "x0": 1389,
+        "x1": 2850,
+        "y0": 672,
+        "y1": 1189,
+        "width": 1461,
+        "height": 517,
+        "pixel_count": 66234,
+        "area_fraction": 0.008
+      },
+      "green_mask_bbox": {
+        "x0": 50,
+        "x1": 3749,
+        "y0": 128,
+        "y1": 2059,
+        "width": 3699,
+        "height": 1931,
+        "pixel_count": 10099,
+        "area_fraction": 0.0012
+      }
+    },
+    {
+      "frame": 21,
+      "time_s": 0.7,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f021.jpg",
+      "diff_vs_prev": {
+        "mse": 18.427812576293945,
+        "hist_correlation": 0.999999995927897
+      },
+      "bg_color_bgr": [
+        1.7,
+        4.4,
+        3.6
+      ],
+      "edge_density": 0.00196,
+      "white_mask_bbox": {
+        "x0": 1389,
+        "x1": 2850,
+        "y0": 672,
+        "y1": 1189,
+        "width": 1461,
+        "height": 517,
+        "pixel_count": 66738,
+        "area_fraction": 0.008
+      },
+      "green_mask_bbox": {
+        "x0": 108,
+        "x1": 3729,
+        "y0": 84,
+        "y1": 2094,
+        "width": 3621,
+        "height": 2010,
+        "pixel_count": 10069,
+        "area_fraction": 0.0012
+      }
+    },
+    {
+      "frame": 22,
+      "time_s": 0.733,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f022.jpg",
+      "diff_vs_prev": {
+        "mse": 6.596875190734863,
+        "hist_correlation": 0.9999999994003043
+      },
+      "bg_color_bgr": [
+        1.7,
+        4.4,
+        3.6
+      ],
+      "edge_density": 0.00197,
+      "white_mask_bbox": {
+        "x0": 1389,
+        "x1": 2848,
+        "y0": 679,
+        "y1": 1189,
+        "width": 1459,
+        "height": 510,
+        "pixel_count": 66507,
+        "area_fraction": 0.008
+      },
+      "green_mask_bbox": {
+        "x0": 108,
+        "x1": 3729,
+        "y0": 84,
+        "y1": 2094,
+        "width": 3621,
+        "height": 2010,
+        "pixel_count": 10071,
+        "area_fraction": 0.0012
+      }
+    },
+    {
+      "frame": 23,
+      "time_s": 0.767,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f023.jpg",
+      "diff_vs_prev": {
+        "mse": 175.06011962890625,
+        "hist_correlation": 0.9999927755110727
+      },
+      "bg_color_bgr": [
+        1.7,
+        4.4,
+        3.6
+      ],
+      "edge_density": 0.00173,
+      "white_mask_bbox": {
+        "x0": 1389,
+        "x1": 2848,
+        "y0": 679,
+        "y1": 1189,
+        "width": 1459,
+        "height": 510,
+        "pixel_count": 95341,
+        "area_fraction": 0.0115
+      },
+      "green_mask_bbox": {
+        "x0": 108,
+        "x1": 3729,
+        "y0": 84,
+        "y1": 2094,
+        "width": 3621,
+        "height": 2010,
+        "pixel_count": 10071,
+        "area_fraction": 0.0012
+      }
+    },
+    {
+      "frame": 24,
+      "time_s": 0.8,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f024.jpg",
+      "diff_vs_prev": {
+        "mse": 106.9170150756836,
+        "hist_correlation": 0.9999989864905329
+      },
+      "bg_color_bgr": [
+        1.5,
+        2.1,
+        2.1
+      ],
+      "edge_density": 0.00132,
+      "white_mask_bbox": {
+        "x0": 1389,
+        "x1": 2451,
+        "y0": 969,
+        "y1": 1189,
+        "width": 1062,
+        "height": 220,
+        "pixel_count": 86611,
+        "area_fraction": 0.0104
+      },
+      "green_mask_bbox": {
+        "x0": 424,
+        "x1": 3836,
+        "y0": 352,
+        "y1": 1923,
+        "width": 3412,
+        "height": 1571,
+        "pixel_count": 308,
+        "area_fraction": 0.0
+      }
+    },
+    {
+      "frame": 25,
+      "time_s": 0.833,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f025.jpg",
+      "diff_vs_prev": {
+        "mse": 99.10928344726562,
+        "hist_correlation": 0.9999989472863668
+      },
+      "bg_color_bgr": [
+        1.4,
+        2.1,
+        2.1
+      ],
+      "edge_density": 0.0015,
+      "white_mask_bbox": {
+        "x0": 1389,
+        "x1": 2849,
+        "y0": 675,
+        "y1": 1189,
+        "width": 1460,
+        "height": 514,
+        "pixel_count": 95818,
+        "area_fraction": 0.0116
+      },
+      "green_mask_bbox": {
+        "x0": 424,
+        "x1": 3836,
+        "y0": 352,
+        "y1": 1923,
+        "width": 3412,
+        "height": 1571,
+        "pixel_count": 9679,
+        "area_fraction": 0.0012
+      }
+    },
+    {
+      "frame": 26,
+      "time_s": 0.867,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f026.jpg",
+      "diff_vs_prev": {
+        "mse": 60.175716400146484,
+        "hist_correlation": 0.9999994698771456
+      },
+      "bg_color_bgr": [
+        1.4,
+        2.1,
+        2.1
+      ],
+      "edge_density": 0.00143,
+      "white_mask_bbox": {
+        "x0": 1389,
+        "x1": 2451,
+        "y0": 969,
+        "y1": 1189,
+        "width": 1062,
+        "height": 220,
+        "pixel_count": 86845,
+        "area_fraction": 0.0105
+      },
+      "green_mask_bbox": {
+        "x0": 424,
+        "x1": 3836,
+        "y0": 352,
+        "y1": 1923,
+        "width": 3412,
+        "height": 1571,
+        "pixel_count": 9679,
+        "area_fraction": 0.0012
+      }
+    },
+    {
+      "frame": 27,
+      "time_s": 0.9,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f027.jpg",
+      "diff_vs_prev": {
+        "mse": 73.35106658935547,
+        "hist_correlation": 0.9999994664456088
+      },
+      "bg_color_bgr": [
+        1.6,
+        4.1,
+        3.7
+      ],
+      "edge_density": 0.00175,
+      "white_mask_bbox": {
+        "x0": 1095,
+        "x1": 2849,
+        "y0": 675,
+        "y1": 1416,
+        "width": 1754,
+        "height": 741,
+        "pixel_count": 96103,
+        "area_fraction": 0.0116
+      },
+      "green_mask_bbox": {
+        "x0": 22,
+        "x1": 3781,
+        "y0": 3,
+        "y1": 2123,
+        "width": 3759,
+        "height": 2120,
+        "pixel_count": 10292,
+        "area_fraction": 0.0012
+      }
+    },
+    {
+      "frame": 28,
+      "time_s": 0.933,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f028.jpg",
+      "diff_vs_prev": {
+        "mse": 261.1787109375,
+        "hist_correlation": 0.9999859260676356
+      },
+      "bg_color_bgr": [
+        1.6,
+        4.1,
+        3.7
+      ],
+      "edge_density": 0.00135,
+      "white_mask_bbox": {
+        "x0": 1389,
+        "x1": 2845,
+        "y0": 676,
+        "y1": 1189,
+        "width": 1456,
+        "height": 513,
+        "pixel_count": 134924,
+        "area_fraction": 0.0163
+      },
+      "green_mask_bbox": {
+        "x0": 22,
+        "x1": 3781,
+        "y0": 3,
+        "y1": 2123,
+        "width": 3759,
+        "height": 2120,
+        "pixel_count": 4971,
+        "area_fraction": 0.0006
+      }
+    },
+    {
+      "frame": 29,
+      "time_s": 0.967,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f029.jpg",
+      "diff_vs_prev": {
+        "mse": 90.25775146484375,
+        "hist_correlation": 0.9999951986682457
+      },
+      "bg_color_bgr": [
+        1.6,
+        4.1,
+        3.7
+      ],
+      "edge_density": 0.00154,
+      "white_mask_bbox": {
+        "x0": 831,
+        "x1": 2867,
+        "y0": 399,
+        "y1": 1189,
+        "width": 2036,
+        "height": 790,
+        "pixel_count": 141430,
+        "area_fraction": 0.0171
+      },
+      "green_mask_bbox": {
+        "x0": 22,
+        "x1": 3781,
+        "y0": 3,
+        "y1": 2123,
+        "width": 3759,
+        "height": 2120,
+        "pixel_count": 5197,
+        "area_fraction": 0.0006
+      }
+    },
+    {
+      "frame": 30,
+      "time_s": 1.0,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f030.jpg",
+      "diff_vs_prev": {
+        "mse": 195.80577087402344,
+        "hist_correlation": 0.9999869502058352
+      },
+      "bg_color_bgr": [
+        0.9,
+        2.4,
+        2.4
+      ],
+      "edge_density": 0.00139,
+      "white_mask_bbox": {
+        "x0": 1389,
+        "x1": 2845,
+        "y0": 676,
+        "y1": 1187,
+        "width": 1456,
+        "height": 511,
+        "pixel_count": 134579,
+        "area_fraction": 0.0162
+      },
+      "green_mask_bbox": {
+        "x0": 20,
+        "x1": 3757,
+        "y0": 57,
+        "y1": 2081,
+        "width": 3737,
+        "height": 2024,
+        "pixel_count": 36321,
+        "area_fraction": 0.0044
+      }
+    },
+    {
+      "frame": 31,
+      "time_s": 1.033,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f031.jpg",
+      "diff_vs_prev": {
+        "mse": 262.62835693359375,
+        "hist_correlation": 0.9999758941719622
+      },
+      "bg_color_bgr": [
+        0.9,
+        2.4,
+        2.4
+      ],
+      "edge_density": 0.00156,
+      "white_mask_bbox": {
+        "x0": 1389,
+        "x1": 2845,
+        "y0": 674,
+        "y1": 1182,
+        "width": 1456,
+        "height": 508,
+        "pixel_count": 133870,
+        "area_fraction": 0.0161
+      },
+      "green_mask_bbox": {
+        "x0": 20,
+        "x1": 3757,
+        "y0": 57,
+        "y1": 2081,
+        "width": 3737,
+        "height": 2024,
+        "pixel_count": 45213,
+        "area_fraction": 0.0055
+      }
+    },
+    {
+      "frame": 32,
+      "time_s": 1.067,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f032.jpg",
+      "diff_vs_prev": {
+        "mse": 178.52896118164062,
+        "hist_correlation": 0.9999949342630956
+      },
+      "bg_color_bgr": [
+        0.9,
+        2.4,
+        2.4
+      ],
+      "edge_density": 0.00158,
+      "white_mask_bbox": {
+        "x0": 1389,
+        "x1": 2845,
+        "y0": 674,
+        "y1": 1175,
+        "width": 1456,
+        "height": 501,
+        "pixel_count": 134642,
+        "area_fraction": 0.0162
+      },
+      "green_mask_bbox": {
+        "x0": 20,
+        "x1": 3757,
+        "y0": 57,
+        "y1": 2081,
+        "width": 3737,
+        "height": 2024,
+        "pixel_count": 69547,
+        "area_fraction": 0.0084
+      }
+    },
+    {
+      "frame": 33,
+      "time_s": 1.1,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f033.jpg",
+      "diff_vs_prev": {
+        "mse": 436.54486083984375,
+        "hist_correlation": 0.9999855883112448
+      },
+      "bg_color_bgr": [
+        1.5,
+        3.3,
+        2.5
+      ],
+      "edge_density": 0.00154,
+      "white_mask_bbox": {
+        "x0": 1389,
+        "x1": 2845,
+        "y0": 674,
+        "y1": 1166,
+        "width": 1456,
+        "height": 492,
+        "pixel_count": 165924,
+        "area_fraction": 0.02
+      },
+      "green_mask_bbox": {
+        "x0": 184,
+        "x1": 3839,
+        "y0": 26,
+        "y1": 2131,
+        "width": 3655,
+        "height": 2105,
+        "pixel_count": 72238,
+        "area_fraction": 0.0087
+      }
+    },
+    {
+      "frame": 34,
+      "time_s": 1.133,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f034.jpg",
+      "diff_vs_prev": {
+        "mse": 347.4018249511719,
+        "hist_correlation": 0.999983674030314
+      },
+      "bg_color_bgr": [
+        1.5,
+        3.4,
+        2.5
+      ],
+      "edge_density": 0.00174,
+      "white_mask_bbox": {
+        "x0": 1389,
+        "x1": 2452,
+        "y0": 935,
+        "y1": 1162,
+        "width": 1063,
+        "height": 227,
+        "pixel_count": 158020,
+        "area_fraction": 0.0191
+      },
+      "green_mask_bbox": {
+        "x0": 184,
+        "x1": 3839,
+        "y0": 26,
+        "y1": 2131,
+        "width": 3655,
+        "height": 2105,
+        "pixel_count": 69370,
+        "area_fraction": 0.0084
+      }
+    },
+    {
+      "frame": 35,
+      "time_s": 1.167,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f035.jpg",
+      "diff_vs_prev": {
+        "mse": 494.4654846191406,
+        "hist_correlation": 0.9999555336363835
+      },
+      "bg_color_bgr": [
+        1.5,
+        3.4,
+        2.5
+      ],
+      "edge_density": 0.00187,
+      "white_mask_bbox": {
+        "x0": 1389,
+        "x1": 2849,
+        "y0": 679,
+        "y1": 1161,
+        "width": 1460,
+        "height": 482,
+        "pixel_count": 167470,
+        "area_fraction": 0.0202
+      },
+      "green_mask_bbox": {
+        "x0": 184,
+        "x1": 3839,
+        "y0": 26,
+        "y1": 2131,
+        "width": 3655,
+        "height": 2105,
+        "pixel_count": 133764,
+        "area_fraction": 0.0161
+      }
+    },
+    {
+      "frame": 36,
+      "time_s": 1.2,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f036.jpg",
+      "diff_vs_prev": {
+        "mse": 473.7967224121094,
+        "hist_correlation": 0.9999289162241534
+      },
+      "bg_color_bgr": [
+        1.4,
+        4.0,
+        2.9
+      ],
+      "edge_density": 0.00204,
+      "white_mask_bbox": {
+        "x0": 1389,
+        "x1": 2849,
+        "y0": 679,
+        "y1": 1161,
+        "width": 1460,
+        "height": 482,
+        "pixel_count": 167740,
+        "area_fraction": 0.0202
+      },
+      "green_mask_bbox": {
+        "x0": 746,
+        "x1": 3822,
+        "y0": 163,
+        "y1": 2121,
+        "width": 3076,
+        "height": 1958,
+        "pixel_count": 134537,
+        "area_fraction": 0.0162
+      }
+    },
+    {
+      "frame": 37,
+      "time_s": 1.233,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f037.jpg",
+      "diff_vs_prev": {
+        "mse": 389.80010986328125,
+        "hist_correlation": 0.9999687981109213
+      },
+      "bg_color_bgr": [
+        1.4,
+        4.0,
+        2.9
+      ],
+      "edge_density": 0.0021,
+      "white_mask_bbox": {
+        "x0": 1389,
+        "x1": 2848,
+        "y0": 680,
+        "y1": 1160,
+        "width": 1459,
+        "height": 480,
+        "pixel_count": 168878,
+        "area_fraction": 0.0204
+      },
+      "green_mask_bbox": {
+        "x0": 746,
+        "x1": 3822,
+        "y0": 163,
+        "y1": 2121,
+        "width": 3076,
+        "height": 1958,
+        "pixel_count": 183512,
+        "area_fraction": 0.0221
+      }
+    },
+    {
+      "frame": 38,
+      "time_s": 1.267,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f038.jpg",
+      "diff_vs_prev": {
+        "mse": 538.3679809570312,
+        "hist_correlation": 0.9999630114475538
+      },
+      "bg_color_bgr": [
+        1.4,
+        4.0,
+        2.9
+      ],
+      "edge_density": 0.00211,
+      "white_mask_bbox": {
+        "x0": 1390,
+        "x1": 2830,
+        "y0": 704,
+        "y1": 1761,
+        "width": 1440,
+        "height": 1057,
+        "pixel_count": 164374,
+        "area_fraction": 0.0198
+      },
+      "green_mask_bbox": {
+        "x0": 750,
+        "x1": 3822,
+        "y0": 163,
+        "y1": 2121,
+        "width": 3072,
+        "height": 1958,
+        "pixel_count": 183439,
+        "area_fraction": 0.0221
+      }
+    },
+    {
+      "frame": 39,
+      "time_s": 1.3,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f039.jpg",
+      "diff_vs_prev": {
+        "mse": 404.5263671875,
+        "hist_correlation": 0.9999997155142217
+      },
+      "bg_color_bgr": [
+        1.6,
+        4.8,
+        4.1
+      ],
+      "edge_density": 0.00202,
+      "white_mask_bbox": {
+        "x0": 1394,
+        "x1": 2796,
+        "y0": 728,
+        "y1": 1145,
+        "width": 1402,
+        "height": 417,
+        "pixel_count": 159470,
+        "area_fraction": 0.0192
+      },
+      "green_mask_bbox": {
+        "x0": 16,
+        "x1": 3731,
+        "y0": 65,
+        "y1": 2075,
+        "width": 3715,
+        "height": 2010,
+        "pixel_count": 180593,
+        "area_fraction": 0.0218
+      }
+    },
+    {
+      "frame": 40,
+      "time_s": 1.333,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f040.jpg",
+      "diff_vs_prev": {
+        "mse": 410.1904296875,
+        "hist_correlation": 0.9999988487110668
+      },
+      "bg_color_bgr": [
+        1.7,
+        4.9,
+        4.1
+      ],
+      "edge_density": 0.00197,
+      "white_mask_bbox": {
+        "x0": 1399,
+        "x1": 2860,
+        "y0": 864,
+        "y1": 1792,
+        "width": 1461,
+        "height": 928,
+        "pixel_count": 160002,
+        "area_fraction": 0.0193
+      },
+      "green_mask_bbox": {
+        "x0": 16,
+        "x1": 3731,
+        "y0": 65,
+        "y1": 2075,
+        "width": 3715,
+        "height": 2010,
+        "pixel_count": 168251,
+        "area_fraction": 0.0203
+      }
+    },
+    {
+      "frame": 41,
+      "time_s": 1.367,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f041.jpg",
+      "diff_vs_prev": {
+        "mse": 365.6971740722656,
+        "hist_correlation": 0.9999993682150397
+      },
+      "bg_color_bgr": [
+        1.7,
+        4.9,
+        4.1
+      ],
+      "edge_density": 0.00202,
+      "white_mask_bbox": {
+        "x0": 1406,
+        "x1": 2448,
+        "y0": 858,
+        "y1": 1137,
+        "width": 1042,
+        "height": 279,
+        "pixel_count": 152703,
+        "area_fraction": 0.0184
+      },
+      "green_mask_bbox": {
+        "x0": 16,
+        "x1": 3731,
+        "y0": 65,
+        "y1": 2075,
+        "width": 3715,
+        "height": 2010,
+        "pixel_count": 173303,
+        "area_fraction": 0.0209
+      }
+    },
+    {
+      "frame": 42,
+      "time_s": 1.4,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f042.jpg",
+      "diff_vs_prev": {
+        "mse": 357.72149658203125,
+        "hist_correlation": 0.999998432917296
+      },
+      "bg_color_bgr": [
+        1.0,
+        1.6,
+        1.6
+      ],
+      "edge_density": 0.00176,
+      "white_mask_bbox": {
+        "x0": 1414,
+        "x1": 2892,
+        "y0": 854,
+        "y1": 1821,
+        "width": 1478,
+        "height": 967,
+        "pixel_count": 156330,
+        "area_fraction": 0.0188
+      },
+      "green_mask_bbox": {
+        "x0": 484,
+        "x1": 3381,
+        "y0": 610,
+        "y1": 1781,
+        "width": 2897,
+        "height": 1171,
+        "pixel_count": 158023,
+        "area_fraction": 0.0191
+      }
+    },
+    {
+      "frame": 43,
+      "time_s": 1.433,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f043.jpg",
+      "diff_vs_prev": {
+        "mse": 261.5328063964844,
+        "hist_correlation": 0.999999802044808
+      },
+      "bg_color_bgr": [
+        0.8,
+        1.4,
+        1.4
+      ],
+      "edge_density": 0.00184,
+      "white_mask_bbox": {
+        "x0": 1423,
+        "x1": 2904,
+        "y0": 854,
+        "y1": 1831,
+        "width": 1481,
+        "height": 977,
+        "pixel_count": 154280,
+        "area_fraction": 0.0186
+      },
+      "green_mask_bbox": {
+        "x0": 484,
+        "x1": 3381,
+        "y0": 364,
+        "y1": 1781,
+        "width": 2897,
+        "height": 1417,
+        "pixel_count": 161587,
+        "area_fraction": 0.0195
+      }
+    },
+    {
+      "frame": 44,
+      "time_s": 1.467,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f044.jpg",
+      "diff_vs_prev": {
+        "mse": 188.99542236328125,
+        "hist_correlation": 0.9999995803174168
+      },
+      "bg_color_bgr": [
+        0.8,
+        1.4,
+        1.4
+      ],
+      "edge_density": 0.00182,
+      "white_mask_bbox": {
+        "x0": 1433,
+        "x1": 2914,
+        "y0": 857,
+        "y1": 1840,
+        "width": 1481,
+        "height": 983,
+        "pixel_count": 151330,
+        "area_fraction": 0.0182
+      },
+      "green_mask_bbox": {
+        "x0": 484,
+        "x1": 3381,
+        "y0": 367,
+        "y1": 1781,
+        "width": 2897,
+        "height": 1414,
+        "pixel_count": 155936,
+        "area_fraction": 0.0188
+      }
+    },
+    {
+      "frame": 45,
+      "time_s": 1.5,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f045.jpg",
+      "diff_vs_prev": {
+        "mse": 226.58819580078125,
+        "hist_correlation": 0.9999993444091683
+      },
+      "bg_color_bgr": [
+        1.5,
+        3.3,
+        3.1
+      ],
+      "edge_density": 0.00207,
+      "white_mask_bbox": {
+        "x0": 1444,
+        "x1": 2904,
+        "y0": 862,
+        "y1": 1831,
+        "width": 1460,
+        "height": 969,
+        "pixel_count": 142310,
+        "area_fraction": 0.0172
+      },
+      "green_mask_bbox": {
+        "x0": 84,
+        "x1": 3751,
+        "y0": 98,
+        "y1": 2138,
+        "width": 3667,
+        "height": 2040,
+        "pixel_count": 156755,
+        "area_fraction": 0.0189
+      }
+    },
+    {
+      "frame": 46,
+      "time_s": 1.533,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f046.jpg",
+      "diff_vs_prev": {
+        "mse": 218.91015625,
+        "hist_correlation": 0.9999981052492208
+      },
+      "bg_color_bgr": [
+        1.5,
+        3.3,
+        3.0
+      ],
+      "edge_density": 0.002,
+      "white_mask_bbox": {
+        "x0": 1455,
+        "x1": 2893,
+        "y0": 867,
+        "y1": 1821,
+        "width": 1438,
+        "height": 954,
+        "pixel_count": 134419,
+        "area_fraction": 0.0162
+      },
+      "green_mask_bbox": {
+        "x0": 84,
+        "x1": 3751,
+        "y0": 98,
+        "y1": 2138,
+        "width": 3667,
+        "height": 2040,
+        "pixel_count": 144107,
+        "area_fraction": 0.0174
+      }
+    },
+    {
+      "frame": 47,
+      "time_s": 1.567,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f047.jpg",
+      "diff_vs_prev": {
+        "mse": 182.01002502441406,
+        "hist_correlation": 0.9999994506898692
+      },
+      "bg_color_bgr": [
+        1.5,
+        3.3,
+        3.0
+      ],
+      "edge_density": 0.00196,
+      "white_mask_bbox": {
+        "x0": 1467,
+        "x1": 2893,
+        "y0": 872,
+        "y1": 1821,
+        "width": 1426,
+        "height": 949,
+        "pixel_count": 128278,
+        "area_fraction": 0.0155
+      },
+      "green_mask_bbox": {
+        "x0": 84,
+        "x1": 3751,
+        "y0": 98,
+        "y1": 2138,
+        "width": 3667,
+        "height": 2040,
+        "pixel_count": 137998,
+        "area_fraction": 0.0166
+      }
+    },
+    {
+      "frame": 48,
+      "time_s": 1.6,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f048.jpg",
+      "diff_vs_prev": {
+        "mse": 184.65968322753906,
+        "hist_correlation": 0.9999993651698396
+      },
+      "bg_color_bgr": [
+        1.2,
+        2.8,
+        2.5
+      ],
+      "edge_density": 0.00182,
+      "white_mask_bbox": {
+        "x0": 1478,
+        "x1": 2893,
+        "y0": 877,
+        "y1": 1821,
+        "width": 1415,
+        "height": 944,
+        "pixel_count": 122889,
+        "area_fraction": 0.0148
+      },
+      "green_mask_bbox": {
+        "x0": 12,
+        "x1": 3801,
+        "y0": 90,
+        "y1": 2099,
+        "width": 3789,
+        "height": 2009,
+        "pixel_count": 130896,
+        "area_fraction": 0.0158
+      }
+    },
+    {
+      "frame": 49,
+      "time_s": 1.633,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f049.jpg",
+      "diff_vs_prev": {
+        "mse": 165.7705841064453,
+        "hist_correlation": 0.9999994590064555
+      },
+      "bg_color_bgr": [
+        1.2,
+        2.8,
+        2.5
+      ],
+      "edge_density": 0.00178,
+      "white_mask_bbox": {
+        "x0": 1488,
+        "x1": 2892,
+        "y0": 882,
+        "y1": 1820,
+        "width": 1404,
+        "height": 938,
+        "pixel_count": 116668,
+        "area_fraction": 0.0141
+      },
+      "green_mask_bbox": {
+        "x0": 12,
+        "x1": 3801,
+        "y0": 90,
+        "y1": 2099,
+        "width": 3789,
+        "height": 2009,
+        "pixel_count": 125175,
+        "area_fraction": 0.0151
+      }
+    },
+    {
+      "frame": 50,
+      "time_s": 1.667,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f050.jpg",
+      "diff_vs_prev": {
+        "mse": 206.99404907226562,
+        "hist_correlation": 0.9999988979024793
+      },
+      "bg_color_bgr": [
+        1.2,
+        2.8,
+        2.5
+      ],
+      "edge_density": 0.00211,
+      "white_mask_bbox": {
+        "x0": 1499,
+        "x1": 2892,
+        "y0": 887,
+        "y1": 1820,
+        "width": 1393,
+        "height": 933,
+        "pixel_count": 111782,
+        "area_fraction": 0.0135
+      },
+      "green_mask_bbox": {
+        "x0": 12,
+        "x1": 3801,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3789,
+        "height": 2159,
+        "pixel_count": 114901,
+        "area_fraction": 0.0139
+      }
+    },
+    {
+      "frame": 51,
+      "time_s": 1.7,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f051.jpg",
+      "diff_vs_prev": {
+        "mse": 242.54290771484375,
+        "hist_correlation": 0.9999985913667744
+      },
+      "bg_color_bgr": [
+        1.9,
+        3.3,
+        3.1
+      ],
+      "edge_density": 0.00227,
+      "white_mask_bbox": {
+        "x0": 1508,
+        "x1": 2394,
+        "y0": 891,
+        "y1": 1129,
+        "width": 886,
+        "height": 238,
+        "pixel_count": 98244,
+        "area_fraction": 0.0118
+      },
+      "green_mask_bbox": {
+        "x0": 92,
+        "x1": 3634,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3542,
+        "height": 2159,
+        "pixel_count": 118893,
+        "area_fraction": 0.0143
+      }
+    },
+    {
+      "frame": 52,
+      "time_s": 1.733,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f052.jpg",
+      "diff_vs_prev": {
+        "mse": 170.89271545410156,
+        "hist_correlation": 0.9999996278925158
+      },
+      "bg_color_bgr": [
+        1.9,
+        3.3,
+        3.1
+      ],
+      "edge_density": 0.00235,
+      "white_mask_bbox": {
+        "x0": 1516,
+        "x1": 2893,
+        "y0": 895,
+        "y1": 1817,
+        "width": 1377,
+        "height": 922,
+        "pixel_count": 104026,
+        "area_fraction": 0.0125
+      },
+      "green_mask_bbox": {
+        "x0": 92,
+        "x1": 3634,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3542,
+        "height": 2159,
+        "pixel_count": 115041,
+        "area_fraction": 0.0139
+      }
+    },
+    {
+      "frame": 53,
+      "time_s": 1.767,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f053.jpg",
+      "diff_vs_prev": {
+        "mse": 2941.9130859375,
+        "hist_correlation": 0.9958138610494529
+      },
+      "bg_color_bgr": [
+        1.9,
+        3.3,
+        3.1
+      ],
+      "edge_density": 0.00159,
+      "white_mask_bbox": {
+        "x0": 1523,
+        "x1": 2386,
+        "y0": 87,
+        "y1": 1095,
+        "width": 863,
+        "height": 1008,
+        "pixel_count": 48807,
+        "area_fraction": 0.0059
+      },
+      "green_mask_bbox": {
+        "x0": 92,
+        "x1": 3634,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3542,
+        "height": 2159,
+        "pixel_count": 796788,
+        "area_fraction": 0.0961
+      }
+    },
+    {
+      "frame": 54,
+      "time_s": 1.8,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f054.jpg",
+      "diff_vs_prev": {
+        "mse": 140.7455291748047,
+        "hist_correlation": 0.9999990768458515
+      },
+      "bg_color_bgr": [
+        1.6,
+        3.3,
+        3.1
+      ],
+      "edge_density": 0.00151,
+      "white_mask_bbox": {
+        "x0": 1528,
+        "x1": 2893,
+        "y0": 87,
+        "y1": 1817,
+        "width": 1365,
+        "height": 1730,
+        "pixel_count": 56295,
+        "area_fraction": 0.0068
+      },
+      "green_mask_bbox": {
+        "x0": 50,
+        "x1": 3811,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3761,
+        "height": 2159,
+        "pixel_count": 789533,
+        "area_fraction": 0.0952
+      }
+    },
+    {
+      "frame": 55,
+      "time_s": 1.833,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f055.jpg",
+      "diff_vs_prev": {
+        "mse": 44.637969970703125,
+        "hist_correlation": 0.9999998035415272
+      },
+      "bg_color_bgr": [
+        1.6,
+        3.3,
+        3.1
+      ],
+      "edge_density": 0.00147,
+      "white_mask_bbox": {
+        "x0": 1531,
+        "x1": 2889,
+        "y0": 87,
+        "y1": 1822,
+        "width": 1358,
+        "height": 1735,
+        "pixel_count": 55048,
+        "area_fraction": 0.0066
+      },
+      "green_mask_bbox": {
+        "x0": 50,
+        "x1": 3811,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3761,
+        "height": 2159,
+        "pixel_count": 785447,
+        "area_fraction": 0.0947
+      }
+    },
+    {
+      "frame": 56,
+      "time_s": 1.867,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f056.jpg",
+      "diff_vs_prev": {
+        "mse": 8014.705078125,
+        "hist_correlation": 0.9430307676053231
+      },
+      "bg_color_bgr": [
+        1.6,
+        3.3,
+        3.1
+      ],
+      "edge_density": 0.00097,
+      "white_mask_bbox": {
+        "x0": 1295,
+        "x1": 2911,
+        "y0": 1040,
+        "y1": 2040,
+        "width": 1616,
+        "height": 1000,
+        "pixel_count": 15517,
+        "area_fraction": 0.0019
+      },
+      "green_mask_bbox": {
+        "x0": 50,
+        "x1": 3811,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3761,
+        "height": 2159,
+        "pixel_count": 2654402,
+        "area_fraction": 0.32
+      }
+    },
+    {
+      "frame": 57,
+      "time_s": 1.9,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f057.jpg",
+      "diff_vs_prev": {
+        "mse": 45.791297912597656,
+        "hist_correlation": 0.9999993846771839
+      },
+      "bg_color_bgr": [
+        1.7,
+        4.5,
+        3.7
+      ],
+      "edge_density": 0.00093,
+      "white_mask_bbox": {
+        "x0": 1295,
+        "x1": 2889,
+        "y0": 1040,
+        "y1": 2040,
+        "width": 1594,
+        "height": 1000,
+        "pixel_count": 9126,
+        "area_fraction": 0.0011
+      },
+      "green_mask_bbox": {
+        "x0": 109,
+        "x1": 3729,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3620,
+        "height": 2159,
+        "pixel_count": 2654247,
+        "area_fraction": 0.32
+      }
+    },
+    {
+      "frame": 58,
+      "time_s": 1.933,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f058.jpg",
+      "diff_vs_prev": {
+        "mse": 75.05696105957031,
+        "hist_correlation": 0.9999875965671899
+      },
+      "bg_color_bgr": [
+        1.7,
+        4.5,
+        3.7
+      ],
+      "edge_density": 0.00103,
+      "white_mask_bbox": {
+        "x0": 1295,
+        "x1": 2889,
+        "y0": 1031,
+        "y1": 2040,
+        "width": 1594,
+        "height": 1009,
+        "pixel_count": 9271,
+        "area_fraction": 0.0011
+      },
+      "green_mask_bbox": {
+        "x0": 109,
+        "x1": 3729,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3620,
+        "height": 2159,
+        "pixel_count": 2630148,
+        "area_fraction": 0.3171
+      }
+    },
+    {
+      "frame": 59,
+      "time_s": 1.967,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f059.jpg",
+      "diff_vs_prev": {
+        "mse": 10691.005859375,
+        "hist_correlation": 0.8535173993468421
+      },
+      "bg_color_bgr": [
+        1.7,
+        4.5,
+        3.7
+      ],
+      "edge_density": 0.00139,
+      "white_mask_bbox": {
+        "x0": 687,
+        "x1": 3216,
+        "y0": 64,
+        "y1": 2127,
+        "width": 2529,
+        "height": 2063,
+        "pixel_count": 11,
+        "area_fraction": 0.0
+      },
+      "green_mask_bbox": {
+        "x0": 109,
+        "x1": 3729,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3620,
+        "height": 2159,
+        "pixel_count": 4988560,
+        "area_fraction": 0.6014
+      }
+    },
+    {
+      "frame": 60,
+      "time_s": 2.0,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f060.jpg",
+      "diff_vs_prev": {
+        "mse": 394.3946228027344,
+        "hist_correlation": 0.999650788951572
+      },
+      "bg_color_bgr": [
+        1.4,
+        2.3,
+        2.1
+      ],
+      "edge_density": 0.00133,
+      "white_mask_bbox": {
+        "x0": 1840,
+        "x1": 1873,
+        "y0": 1008,
+        "y1": 1071,
+        "width": 33,
+        "height": 63,
+        "pixel_count": 2,
+        "area_fraction": 0.0
+      },
+      "green_mask_bbox": {
+        "x0": 424,
+        "x1": 3836,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3412,
+        "height": 2159,
+        "pixel_count": 4988262,
+        "area_fraction": 0.6014
+      }
+    },
+    {
+      "frame": 61,
+      "time_s": 2.033,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f061.jpg",
+      "diff_vs_prev": {
+        "mse": 393.63623046875,
+        "hist_correlation": 0.999984782799505
+      },
+      "bg_color_bgr": [
+        1.4,
+        2.3,
+        2.1
+      ],
+      "edge_density": 0.00149,
+      "white_mask_bbox": {
+        "x0": 1599,
+        "x1": 1995,
+        "y0": 980,
+        "y1": 1183,
+        "width": 396,
+        "height": 203,
+        "pixel_count": 8,
+        "area_fraction": 0.0
+      },
+      "green_mask_bbox": {
+        "x0": 424,
+        "x1": 3836,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3412,
+        "height": 2159,
+        "pixel_count": 4988041,
+        "area_fraction": 0.6014
+      }
+    },
+    {
+      "frame": 62,
+      "time_s": 2.067,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f062.jpg",
+      "diff_vs_prev": {
+        "mse": 11728.8134765625,
+        "hist_correlation": 0.8679240366747711
+      },
+      "bg_color_bgr": [
+        1.7,
+        2.5,
+        2.4
+      ],
+      "edge_density": 0.00156,
+      "white_mask_bbox": {
+        "x0": 7,
+        "x1": 3816,
+        "y0": 103,
+        "y1": 1872,
+        "width": 3809,
+        "height": 1769,
+        "pixel_count": 13,
+        "area_fraction": 0.0
+      },
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 7552131,
+        "area_fraction": 0.9105
+      }
+    },
+    {
+      "frame": 63,
+      "time_s": 2.1,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f063.jpg",
+      "diff_vs_prev": {
+        "mse": 520.6072998046875,
+        "hist_correlation": 0.9999811682246571
+      },
+      "bg_color_bgr": [
+        1.7,
+        4.0,
+        3.8
+      ],
+      "edge_density": 0.00176,
+      "white_mask_bbox": {
+        "x0": 7,
+        "x1": 3816,
+        "y0": 103,
+        "y1": 1872,
+        "width": 3809,
+        "height": 1769,
+        "pixel_count": 17,
+        "area_fraction": 0.0
+      },
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 7520258,
+        "area_fraction": 0.9067
+      }
+    },
+    {
+      "frame": 64,
+      "time_s": 2.133,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f064.jpg",
+      "diff_vs_prev": {
+        "mse": 647.7182006835938,
+        "hist_correlation": 0.999993913598578
+      },
+      "bg_color_bgr": [
+        1.7,
+        4.0,
+        3.8
+      ],
+      "edge_density": 0.00192,
+      "white_mask_bbox": {
+        "x0": 7,
+        "x1": 3816,
+        "y0": 103,
+        "y1": 1872,
+        "width": 3809,
+        "height": 1769,
+        "pixel_count": 15,
+        "area_fraction": 0.0
+      },
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 7490064,
+        "area_fraction": 0.903
+      }
+    },
+    {
+      "frame": 65,
+      "time_s": 2.167,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f065.jpg",
+      "diff_vs_prev": {
+        "mse": 3480.326416015625,
+        "hist_correlation": 0.9953765932025466
+      },
+      "bg_color_bgr": [
+        98.0,
+        234.2,
+        144.4
+      ],
+      "edge_density": 0.00136,
+      "white_mask_bbox": {
+        "x0": 2200,
+        "x1": 2200,
+        "y0": 1047,
+        "y1": 1047,
+        "width": 0,
+        "height": 0,
+        "pixel_count": 1,
+        "area_fraction": 0.0
+      },
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 8093065,
+        "area_fraction": 0.9757
+      }
+    },
+    {
+      "frame": 66,
+      "time_s": 2.2,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f066.jpg",
+      "diff_vs_prev": {
+        "mse": 856.7080078125,
+        "hist_correlation": 0.9999739528401036
+      },
+      "bg_color_bgr": [
+        98.0,
+        234.2,
+        144.4
+      ],
+      "edge_density": 0.00154,
+      "white_mask_bbox": {
+        "x0": 1221,
+        "x1": 2829,
+        "y0": 1055,
+        "y1": 1760,
+        "width": 1608,
+        "height": 705,
+        "pixel_count": 255,
+        "area_fraction": 0.0
+      },
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 8091261,
+        "area_fraction": 0.9755
+      }
+    },
+    {
+      "frame": 67,
+      "time_s": 2.233,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f067.jpg",
+      "diff_vs_prev": {
+        "mse": 826.7229614257812,
+        "hist_correlation": 0.9999754631843363
+      },
+      "bg_color_bgr": [
+        98.0,
+        234.2,
+        144.4
+      ],
+      "edge_density": 0.00169,
+      "white_mask_bbox": {
+        "x0": 1165,
+        "x1": 2641,
+        "y0": 1024,
+        "y1": 1047,
+        "width": 1476,
+        "height": 23,
+        "pixel_count": 4,
+        "area_fraction": 0.0
+      },
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 8059565,
+        "area_fraction": 0.9717
+      }
+    },
+    {
+      "frame": 68,
+      "time_s": 2.267,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f068.jpg",
+      "diff_vs_prev": {
+        "mse": 692.4953002929688,
+        "hist_correlation": 0.9999702302352204
+      },
+      "bg_color_bgr": [
+        98.0,
+        234.6,
+        144.4
+      ],
+      "edge_density": 0.00162,
+      "white_mask_bbox": {
+        "x0": 2416,
+        "x1": 2861,
+        "y0": 1055,
+        "y1": 1791,
+        "width": 445,
+        "height": 736,
+        "pixel_count": 3026,
+        "area_fraction": 0.0004
+      },
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 8023071,
+        "area_fraction": 0.9673
+      }
+    },
+    {
+      "frame": 69,
+      "time_s": 2.3,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f069.jpg",
+      "diff_vs_prev": {
+        "mse": 457.759765625,
+        "hist_correlation": 0.9999822219706902
+      },
+      "bg_color_bgr": [
+        98.0,
+        234.6,
+        144.4
+      ],
+      "edge_density": 0.00172,
+      "white_mask_bbox": {
+        "x0": 2872,
+        "x1": 3031,
+        "y0": 978,
+        "y1": 1136,
+        "width": 159,
+        "height": 158,
+        "pixel_count": 5,
+        "area_fraction": 0.0
+      },
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 7997521,
+        "area_fraction": 0.9642
+      }
+    },
+    {
+      "frame": 70,
+      "time_s": 2.333,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f070.jpg",
+      "diff_vs_prev": {
+        "mse": 307.5843811035156,
+        "hist_correlation": 0.9999979859058853
+      },
+      "bg_color_bgr": [
+        98.0,
+        234.6,
+        144.4
+      ],
+      "edge_density": 0.00176,
+      "white_mask_bbox": {
+        "x0": 1135,
+        "x1": 3001,
+        "y0": 1002,
+        "y1": 1821,
+        "width": 1866,
+        "height": 819,
+        "pixel_count": 8620,
+        "area_fraction": 0.001
+      },
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 8002712,
+        "area_fraction": 0.9648
+      }
+    },
+    {
+      "frame": 71,
+      "time_s": 2.367,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f071.jpg",
+      "diff_vs_prev": {
+        "mse": 438.6208190917969,
+        "hist_correlation": 0.9993285628472482
+      },
+      "bg_color_bgr": [
+        97.4,
+        232.9,
+        143.7
+      ],
+      "edge_density": 0.00173,
+      "white_mask_bbox": {
+        "x0": 917,
+        "x1": 2963,
+        "y0": 1004,
+        "y1": 1831,
+        "width": 2046,
+        "height": 827,
+        "pixel_count": 11909,
+        "area_fraction": 0.0014
+      },
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 8017810,
+        "area_fraction": 0.9667
+      }
+    },
+    {
+      "frame": 72,
+      "time_s": 2.4,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f072.jpg",
+      "diff_vs_prev": {
+        "mse": 490.7366027832031,
+        "hist_correlation": 0.9999954973989728
+      },
+      "bg_color_bgr": [
+        97.4,
+        232.9,
+        143.7
+      ],
+      "edge_density": 0.00168,
+      "white_mask_bbox": {
+        "x0": 2720,
+        "x1": 2913,
+        "y0": 1654,
+        "y1": 1841,
+        "width": 193,
+        "height": 187,
+        "pixel_count": 14735,
+        "area_fraction": 0.0018
+      },
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 8038281,
+        "area_fraction": 0.9691
+      }
+    },
+    {
+      "frame": 73,
+      "time_s": 2.433,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f073.jpg",
+      "diff_vs_prev": {
+        "mse": 506.1225280761719,
+        "hist_correlation": 0.9999948377660758
+      },
+      "bg_color_bgr": [
+        97.4,
+        232.9,
+        143.7
+      ],
+      "edge_density": 0.00159,
+      "white_mask_bbox": {
+        "x0": 1762,
+        "x1": 2903,
+        "y0": 1117,
+        "y1": 1831,
+        "width": 1141,
+        "height": 714,
+        "pixel_count": 11913,
+        "area_fraction": 0.0014
+      },
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 8065419,
+        "area_fraction": 0.9724
+      }
+    },
+    {
+      "frame": 74,
+      "time_s": 2.467,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f074.jpg",
+      "diff_vs_prev": {
+        "mse": 489.8057556152344,
+        "hist_correlation": 0.9992891965489336
+      },
+      "bg_color_bgr": [
+        98.8,
+        235.8,
+        145.8
+      ],
+      "edge_density": 0.00128,
+      "white_mask_bbox": {
+        "x0": 1771,
+        "x1": 2893,
+        "y0": 1037,
+        "y1": 1821,
+        "width": 1122,
+        "height": 784,
+        "pixel_count": 9673,
+        "area_fraction": 0.0012
+      },
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 8090783,
+        "area_fraction": 0.9755
+      }
+    },
+    {
+      "frame": 75,
+      "time_s": 2.5,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f075.jpg",
+      "diff_vs_prev": {
+        "mse": 438.0406188964844,
+        "hist_correlation": 0.9999961760114287
+      },
+      "bg_color_bgr": [
+        98.8,
+        235.8,
+        145.8
+      ],
+      "edge_density": 0.00121,
+      "white_mask_bbox": {
+        "x0": 2736,
+        "x1": 2893,
+        "y0": 1668,
+        "y1": 1821,
+        "width": 157,
+        "height": 153,
+        "pixel_count": 9671,
+        "area_fraction": 0.0012
+      },
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 8112505,
+        "area_fraction": 0.9781
+      }
+    },
+    {
+      "frame": 76,
+      "time_s": 2.533,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f076.jpg",
+      "diff_vs_prev": {
+        "mse": 374.7814025878906,
+        "hist_correlation": 0.9999972951994982
+      },
+      "bg_color_bgr": [
+        98.8,
+        235.8,
+        145.8
+      ],
+      "edge_density": 0.00115,
+      "white_mask_bbox": {
+        "x0": 2736,
+        "x1": 2893,
+        "y0": 1668,
+        "y1": 1821,
+        "width": 157,
+        "height": 153,
+        "pixel_count": 9671,
+        "area_fraction": 0.0012
+      },
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 8131386,
+        "area_fraction": 0.9803
+      }
+    },
+    {
+      "frame": 77,
+      "time_s": 2.567,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f077.jpg",
+      "diff_vs_prev": {
+        "mse": 304.89141845703125,
+        "hist_correlation": 0.9984444101413269
+      },
+      "bg_color_bgr": [
+        97.3,
+        233.6,
+        144.0
+      ],
+      "edge_density": 0.00133,
+      "white_mask_bbox": {
+        "x0": 2679,
+        "x1": 2892,
+        "y0": 1076,
+        "y1": 1819,
+        "width": 213,
+        "height": 743,
+        "pixel_count": 9074,
+        "area_fraction": 0.0011
+      },
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 8144216,
+        "area_fraction": 0.9819
+      }
+    },
+    {
+      "frame": 78,
+      "time_s": 2.6,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f078.jpg",
+      "diff_vs_prev": {
+        "mse": 197.4368896484375,
+        "hist_correlation": 0.9999992784533038
+      },
+      "bg_color_bgr": [
+        97.3,
+        233.6,
+        144.0
+      ],
+      "edge_density": 0.0013,
+      "white_mask_bbox": {
+        "x0": 2742,
+        "x1": 2892,
+        "y0": 1675,
+        "y1": 1819,
+        "width": 150,
+        "height": 144,
+        "pixel_count": 9073,
+        "area_fraction": 0.0011
+      },
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 8153476,
+        "area_fraction": 0.983
+      }
+    },
+    {
+      "frame": 79,
+      "time_s": 2.633,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f079.jpg",
+      "diff_vs_prev": {
+        "mse": 67.62574768066406,
+        "hist_correlation": 0.9999992806646747
+      },
+      "bg_color_bgr": [
+        97.3,
+        233.6,
+        144.0
+      ],
+      "edge_density": 0.00122,
+      "white_mask_bbox": null,
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 8166115,
+        "area_fraction": 0.9845
+      }
+    },
+    {
+      "frame": 80,
+      "time_s": 2.667,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f080.jpg",
+      "diff_vs_prev": {
+        "mse": 51.520957946777344,
+        "hist_correlation": 0.9996602424371126
+      },
+      "bg_color_bgr": [
+        98.4,
+        235.3,
+        145.4
+      ],
+      "edge_density": 0.00125,
+      "white_mask_bbox": {
+        "x0": 2740,
+        "x1": 2893,
+        "y0": 1671,
+        "y1": 1817,
+        "width": 153,
+        "height": 146,
+        "pixel_count": 9258,
+        "area_fraction": 0.0011
+      },
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 8158643,
+        "area_fraction": 0.9836
+      }
+    },
+    {
+      "frame": 81,
+      "time_s": 2.7,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f081.jpg",
+      "diff_vs_prev": {
+        "mse": 140.59861755371094,
+        "hist_correlation": 0.9999990924745336
+      },
+      "bg_color_bgr": [
+        98.4,
+        235.3,
+        145.4
+      ],
+      "edge_density": 0.00114,
+      "white_mask_bbox": null,
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 8174638,
+        "area_fraction": 0.9856
+      }
+    },
+    {
+      "frame": 82,
+      "time_s": 2.733,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f082.jpg",
+      "diff_vs_prev": {
+        "mse": 249.49984741210938,
+        "hist_correlation": 0.9999982759472187
+      },
+      "bg_color_bgr": [
+        98.4,
+        235.3,
+        145.4
+      ],
+      "edge_density": 0.00119,
+      "white_mask_bbox": {
+        "x0": 1645,
+        "x1": 2893,
+        "y0": 1093,
+        "y1": 1817,
+        "width": 1248,
+        "height": 724,
+        "pixel_count": 9256,
+        "area_fraction": 0.0011
+      },
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 8176713,
+        "area_fraction": 0.9858
+      }
+    },
+    {
+      "frame": 83,
+      "time_s": 2.767,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f083.jpg",
+      "diff_vs_prev": {
+        "mse": 316.65679931640625,
+        "hist_correlation": 0.9988729731832967
+      },
+      "bg_color_bgr": [
+        98.2,
+        234.3,
+        144.4
+      ],
+      "edge_density": 0.00122,
+      "white_mask_bbox": {
+        "x0": 1912,
+        "x1": 2889,
+        "y0": 1032,
+        "y1": 1822,
+        "width": 977,
+        "height": 790,
+        "pixel_count": 9225,
+        "area_fraction": 0.0011
+      },
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 8196196,
+        "area_fraction": 0.9882
+      }
+    },
+    {
+      "frame": 84,
+      "time_s": 2.8,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f084.jpg",
+      "diff_vs_prev": {
+        "mse": 322.6794128417969,
+        "hist_correlation": 0.9999936327768956
+      },
+      "bg_color_bgr": [
+        98.2,
+        234.3,
+        144.4
+      ],
+      "edge_density": 0.00113,
+      "white_mask_bbox": {
+        "x0": 1914,
+        "x1": 2911,
+        "y0": 1040,
+        "y1": 1845,
+        "width": 997,
+        "height": 805,
+        "pixel_count": 15627,
+        "area_fraction": 0.0019
+      },
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 8215867,
+        "area_fraction": 0.9905
+      }
+    },
+    {
+      "frame": 85,
+      "time_s": 2.833,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f085.jpg",
+      "diff_vs_prev": {
+        "mse": 254.88330078125,
+        "hist_correlation": 0.9999838624450199
+      },
+      "bg_color_bgr": [
+        98.2,
+        234.3,
+        144.4
+      ],
+      "edge_density": 0.0008,
+      "white_mask_bbox": {
+        "x0": 1755,
+        "x1": 2889,
+        "y0": 1055,
+        "y1": 1822,
+        "width": 1134,
+        "height": 767,
+        "pixel_count": 9219,
+        "area_fraction": 0.0011
+      },
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 8266418,
+        "area_fraction": 0.9966
+      }
+    },
+    {
+      "frame": 86,
+      "time_s": 2.867,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f086.jpg",
+      "diff_vs_prev": {
+        "mse": 124.93436431884766,
+        "hist_correlation": 0.9999896885769511
+      },
+      "bg_color_bgr": [
+        98.2,
+        233.7,
+        143.8
+      ],
+      "edge_density": 0.00052,
+      "white_mask_bbox": {
+        "x0": 2739,
+        "x1": 2889,
+        "y0": 1670,
+        "y1": 1821,
+        "width": 150,
+        "height": 151,
+        "pixel_count": 9384,
+        "area_fraction": 0.0011
+      },
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 8275544,
+        "area_fraction": 0.9977
+      }
+    },
+    {
+      "frame": 87,
+      "time_s": 2.9,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f087.jpg",
+      "diff_vs_prev": {
+        "mse": 12.842097282409668,
+        "hist_correlation": 0.9999999035227313
+      },
+      "bg_color_bgr": [
+        98.2,
+        233.7,
+        143.8
+      ],
+      "edge_density": 0.00053,
+      "white_mask_bbox": {
+        "x0": 2739,
+        "x1": 2889,
+        "y0": 1670,
+        "y1": 1821,
+        "width": 150,
+        "height": 151,
+        "pixel_count": 9384,
+        "area_fraction": 0.0011
+      },
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 8272165,
+        "area_fraction": 0.9973
+      }
+    },
+    {
+      "frame": 88,
+      "time_s": 2.933,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f088.jpg",
+      "diff_vs_prev": {
+        "mse": 9.242706298828125,
+        "hist_correlation": 0.9999999339159616
+      },
+      "bg_color_bgr": [
+        98.2,
+        233.7,
+        143.8
+      ],
+      "edge_density": 0.00055,
+      "white_mask_bbox": {
+        "x0": 2739,
+        "x1": 2889,
+        "y0": 1670,
+        "y1": 1821,
+        "width": 150,
+        "height": 151,
+        "pixel_count": 9384,
+        "area_fraction": 0.0011
+      },
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 8269261,
+        "area_fraction": 0.997
+      }
+    },
+    {
+      "frame": 89,
+      "time_s": 2.967,
+      "path": "/mnt/c/Users/creynoso/AudiovisualLab/references/frames/first90/f089.jpg",
+      "diff_vs_prev": {
+        "mse": 49.42561340332031,
+        "hist_correlation": 0.9988795815216996
+      },
+      "bg_color_bgr": [
+        97.3,
+        232.7,
+        143.4
+      ],
+      "edge_density": 0.00067,
+      "white_mask_bbox": {
+        "x0": 0,
+        "x1": 593,
+        "y0": 814,
+        "y1": 1343,
+        "width": 593,
+        "height": 529,
+        "pixel_count": 142748,
+        "area_fraction": 0.0172
+      },
+      "green_mask_bbox": {
+        "x0": 0,
+        "x1": 3839,
+        "y0": 0,
+        "y1": 2159,
+        "width": 3839,
+        "height": 2159,
+        "pixel_count": 8139251,
+        "area_fraction": 0.9813
+      }
+    }
+  ],
+  "visual_states_detected": [
+    {
+      "start_frame": 0,
+      "end_frame": 0,
+      "start_s": 0.0,
+      "end_s": 0.0
+    },
+    {
+      "start_frame": 1,
+      "end_frame": 1,
+      "start_s": 0.033,
+      "end_s": 0.033
+    },
+    {
+      "start_frame": 2,
+      "end_frame": 2,
+      "start_s": 0.067,
+      "end_s": 0.067
+    },
+    {
+      "start_frame": 3,
+      "end_frame": 3,
+      "start_s": 0.1,
+      "end_s": 0.1
+    },
+    {
+      "start_frame": 4,
+      "end_frame": 4,
+      "start_s": 0.133,
+      "end_s": 0.133
+    },
+    {
+      "start_frame": 5,
+      "end_frame": 52,
+      "start_s": 0.167,
+      "end_s": 1.733
+    },
+    {
+      "start_frame": 53,
+      "end_frame": 55,
+      "start_s": 1.767,
+      "end_s": 1.833
+    },
+    {
+      "start_frame": 56,
+      "end_frame": 58,
+      "start_s": 1.867,
+      "end_s": 1.933
+    },
+    {
+      "start_frame": 59,
+      "end_frame": 61,
+      "start_s": 1.967,
+      "end_s": 2.033
+    },
+    {
+      "start_frame": 62,
+      "end_frame": 64,
+      "start_s": 2.067,
+      "end_s": 2.133
+    },
+    {
+      "start_frame": 65,
+      "end_frame": 89,
+      "start_s": 2.167,
+      "end_s": 2.967
+    }
+  ],
+  "visual_state_count": 11
+}

@@ -1,0 +1,19 @@
+renders/
+*.mp4
+*.mov
+.artifact_tmp/
+__pycache__/
+
+# secuencias generadas por compile_comp.py (se regeneran al compilar)
+templates/fusion/components/texture_sequence_v7/
+templates/fusion/components/wipe_sequence_v7/
+# frames crudos de auditoria (capturas de Resolve y de la referencia)
+reports/audit_*/ref/
+reports/audit_*/v7/
+reports/audit_*/t2/
+reports/audit_*/variant01/
+reports/audit_*/out/
+reports/audit_*/tmp/
+# configuracion local de Claude Code / MCP (rutas de esta maquina)
+.claude/settings.local.json
+.mcp.json

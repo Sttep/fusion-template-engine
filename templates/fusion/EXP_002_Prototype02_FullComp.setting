@@ -1,0 +1,634 @@
+Composition {
+	CurrentTime = 0,
+	RenderRange = { 0, 149 },
+	GlobalRange = { 0, 149 },
+	CurrentID = 44,
+	HiQ = true,
+	PlaybackUpdateMode = 0,
+	StereoMode = false,
+	Version = "DaVinci Resolve Studio 20.2.2.0010",
+	SavedOutputs = 0,
+	HeldTools = 0,
+	DisabledTools = 0,
+	LockedTools = 0,
+	AudioOffset = 0,
+	Resumable = true,
+	OutputClips = {
+	},
+	CustomData = {
+		TEMPLATE_ID = "MultiText"
+	},
+	Tools = {
+		Background1 = Background {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, }
+			},
+		},
+		TextOutline_GAME = TextPlus {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				Wrap = Input { Value = 1, },
+				Center = Input { Value = { 0.5, 0.55 }, },
+				LayoutRotation = Input { Value = 1, },
+				TransformRotation = Input { Value = 1, },
+				ElementShape1 = Input { Value = 1, },
+				Thickness1 = Input { Value = 0.01, },
+				StyledText = Input { Value = "GAME", },
+				Font = Input { Value = "Open Sans", },
+				Style = Input { Value = "Bold", },
+				Size = Input { Value = 0.16, },
+				VerticalJustificationNew = Input { Value = 3, },
+				HorizontalJustificationNew = Input { Value = 3, }
+			},
+		},
+		Transform_GAME_Outline = Transform {
+			Inputs = {
+				UseSizeAndAspect = Input { Value = 0, },
+				Size = Input {
+					SourceOp = "Transform_GAME_OutlineTamaño",
+					Source = "Value",
+				},
+				XSize = Input {
+					SourceOp = "Transform_GAME_OutlineTamañoX",
+					Source = "Value",
+				},
+				YSize = Input {
+					SourceOp = "Transform_GAME_OutlineTamañoY",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "TextOutline_GAME",
+					Source = "Output",
+				}
+			},
+		},
+		["Transform_GAME_OutlineTamaño"] = BezierSpline {
+			SplineColor = { Red = 243, Green = 154, Blue = 185 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 2, RH = { 0.666666666666667, 1.89533333333333 }, Flags = { Linear = true } },
+				[2] = { 1.686, LH = { 1.33333333333333, 1.79066666666667 }, RH = { 2.66666666666667, 1.52533333333333 }, Flags = { Linear = true } },
+				[4] = { 1.204, LH = { 3.33333333333333, 1.36466666666667 }, RH = { 4.66666666666667, 1.10233333333333 }, Flags = { Linear = true } },
+				[6] = { 0.899, LH = { 5.33333333333333, 1.00066666666667 }, RH = { 6.66666666666667, 0.835666666666667 }, Flags = { Linear = true } },
+				[8] = { 0.709, LH = { 7.33333333333333, 0.772333333333333 }, RH = { 9.33333333333333, 0.648 }, Flags = { Linear = true } },
+				[12] = { 0.526, LH = { 10.6666666666667, 0.587 }, RH = { 14, 0.584 }, Flags = { Linear = true } },
+				[18] = { 0.7, LH = { 16, 0.642 }, RH = { 20, 0.75 }, Flags = { Linear = true } },
+				[24] = { 0.85, LH = { 22, 0.8 }, RH = { 26, 0.883333333333333 }, Flags = { Linear = true } },
+				[30] = { 0.95, LH = { 28, 0.916666666666667 }, RH = { 34, 0.966666666666667 }, Flags = { Linear = true } },
+				[42] = { 1, LH = { 38, 0.983333333333333 }, RH = { 45.3333333333333, 0.983333333333333 }, Flags = { Linear = true } },
+				[52] = { 0.95, LH = { 48.6666666666667, 0.966666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		["Transform_GAME_OutlineTamañoX"] = BezierSpline {
+			SplineColor = { Red = 243, Green = 154, Blue = 107 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 2, RH = { 2.66666666666667, 1.56966666666667 }, Flags = { Linear = true } },
+				[8] = { 0.709, LH = { 5.33333333333333, 1.13933333333333 }, RH = { 9.33333333333333, 0.648 }, Flags = { Linear = true } },
+				[12] = { 0.526, LH = { 10.6666666666667, 0.587 }, Flags = { Linear = true } }
+			}
+		},
+		["Transform_GAME_OutlineTamañoY"] = BezierSpline {
+			SplineColor = { Red = 243, Green = 220, Blue = 107 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 2, RH = { 2.66666666666667, 1.56966666666667 }, Flags = { Linear = true } },
+				[8] = { 0.709, LH = { 5.33333333333333, 1.13933333333333 }, RH = { 9.33333333333333, 0.648 }, Flags = { Linear = true } },
+				[12] = { 0.526, LH = { 10.6666666666667, 0.587 }, Flags = { Linear = true } }
+			}
+		},
+		Merge_Base = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Background1",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Transform_GAME_Outline",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		TextSolid_GAME = TextPlus {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				Wrap = Input { Value = 1, },
+				Center = Input { Value = { 0.5, 0.55 }, },
+				LayoutRotation = Input { Value = 1, },
+				TransformRotation = Input { Value = 1, },
+				Softness1 = Input { Value = 1, },
+				StyledText = Input { Value = "GAME", },
+				Font = Input { Value = "Open Sans", },
+				Style = Input { Value = "Bold", },
+				Size = Input { Value = 0.16, },
+				VerticalJustificationNew = Input { Value = 3, },
+				HorizontalJustificationNew = Input { Value = 3, }
+			},
+		},
+		TextSolid_TIME = TextPlus {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				Wrap = Input { Value = 1, },
+				Center = Input { Value = { 0.5, 0.4 }, },
+				LayoutRotation = Input { Value = 1, },
+				TransformRotation = Input { Value = 1, },
+				Red1 = Input { Value = 0.5725, },
+				Green1 = Input { Value = 0.9216, },
+				Blue1 = Input { Value = 0.3882, },
+				Alpha1 = Input {
+					SourceOp = "TextSolid_TIMEAlfa1",
+					Source = "Value",
+				},
+				Softness1 = Input { Value = 1, },
+				StyledText = Input { Value = "TIME", },
+				Font = Input { Value = "Open Sans", },
+				Style = Input { Value = "Bold", },
+				Size = Input { Value = 0.16, },
+				VerticalJustificationNew = Input { Value = 3, },
+				HorizontalJustificationNew = Input { Value = 3, }
+			},
+		},
+		TextSolid_TIMEAlfa1 = BezierSpline {
+			SplineColor = { Red = 180, Green = 180, Blue = 180 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[18] = { 0, RH = { 22, 0.166666666666667 } },
+				[30] = { 0.5, LH = { 26, 0.333333333333333 }, RH = { 34, 0.666666666666667 }, Flags = { Linear = true } },
+				[42] = { 1, LH = { 38, 0.833333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Transform_TIME = Transform {
+			Inputs = {
+				Input = Input {
+					SourceOp = "TextSolid_TIME",
+					Source = "Output",
+				}
+			},
+		},
+		Background_Green2 = Background {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				TopLeftRed = Input { Value = 0.5725, },
+				TopLeftGreen = Input { Value = 0.9216, },
+				TopLeftBlue = Input { Value = 0.3882, },
+				TopRightRed = Input { Value = 0.5725, },
+				TopRightGreen = Input { Value = 0.9216, },
+				TopRightBlue = Input { Value = 0.3882, },
+				BottomLeftRed = Input { Value = 0.5725, },
+				BottomLeftGreen = Input { Value = 0.9216, },
+				BottomLeftBlue = Input { Value = 0.3882, },
+				BottomRightRed = Input { Value = 0.5725, },
+				BottomRightGreen = Input { Value = 0.9216, },
+				BottomRightBlue = Input { Value = 0.3882, }
+			},
+		},
+		TextSolid_Card2 = TextPlus {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				Wrap = Input { Value = 1, },
+				LayoutRotation = Input { Value = 1, },
+				TransformRotation = Input { Value = 1, },
+				Red1 = Input { Value = 0, },
+				Green1 = Input { Value = 0, },
+				Blue1 = Input { Value = 0, },
+				Alpha1 = Input {
+					SourceOp = "TextSolid_Card2Alfa1",
+					Source = "Value",
+				},
+				Softness1 = Input { Value = 1, },
+				StyledText = Input { Value = "NO LIMITS", },
+				Font = Input { Value = "Open Sans", },
+				Style = Input { Value = "Bold", },
+				Size = Input { Value = 0.15, },
+				VerticalJustificationNew = Input { Value = 3, },
+				HorizontalJustificationNew = Input { Value = 3, }
+			},
+		},
+		TextSolid_Card2Alfa1 = BezierSpline {
+			SplineColor = { Red = 180, Green = 180, Blue = 180 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[82] = { 1, RH = { 83.3333333333333, 0.666666666666667 } },
+				[86] = { 0, LH = { 84.6666666666667, 0.333333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Transform_Card2Text = Transform {
+			Inputs = {
+				Size = Input {
+					SourceOp = "Transform_Card2TextTamaño",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "TextSolid_Card2",
+					Source = "Output",
+				}
+			},
+		},
+		["Transform_Card2TextTamaño"] = BezierSpline {
+			SplineColor = { Red = 243, Green = 154, Blue = 185 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[82] = { 1, RH = { 83.3333333333333, 0.866666666666667 } },
+				[86] = { 0.6, LH = { 84.6666666666667, 0.733333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		RectangleMask_Wipe = RectangleMask {
+			Inputs = {
+				Filter = Input { Value = FuID { "Fast Gaussian" }, },
+				SoftEdge = Input { Value = 0.015, },
+				MaskWidth = Input { Value = 1920, },
+				MaskHeight = Input { Value = 1080, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				ClippingMode = Input { Value = FuID { "None" }, },
+				Width = Input {
+					SourceOp = "RectangleMask_WipeAnchura",
+					Source = "Value",
+				},
+				Height = Input { Value = 1.3, }
+			},
+		},
+		RectangleMask_WipeAnchura = BezierSpline {
+			SplineColor = { Red = 6, Green = 107, Blue = 239 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[52] = { 0.02, RH = { 52.3333333333333, 0.0453333333333333 } },
+				[53] = { 0.096, LH = { 52.6666666666667, 0.0706666666666667 }, RH = { 54.6666666666667, 0.169666666666667 }, Flags = { Linear = true } },
+				[58] = { 0.317, LH = { 56.3333333333333, 0.243333333333333 }, RH = { 59, 0.411666666666667 }, Flags = { Linear = true } },
+				[61] = { 0.601, LH = { 60, 0.506333333333333 }, RH = { 62, 0.701666666666667 }, Flags = { Linear = true } },
+				[64] = { 0.903, LH = { 63, 0.802333333333333 }, RH = { 65, 0.926 }, Flags = { Linear = true } },
+				[67] = { 0.972, LH = { 66, 0.949 }, RH = { 72, 0.969666666666667 }, Flags = { Linear = true } },
+				[82] = { 0.965, LH = { 77, 0.967333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Merge_Card2 = Merge {
+			Inputs = {
+				MultiplyByMask = Input { Value = 1, },
+				Background = Input {
+					SourceOp = "Background_Green2",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Transform_Card2Text",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, },
+				EffectMask = Input {
+					SourceOp = "RectangleMask_Wipe",
+					Source = "Mask",
+				}
+			},
+		},
+		RectangleMask_XA = RectangleMask {
+			Inputs = {
+				Filter = Input { Value = FuID { "Fast Gaussian" }, },
+				MaskWidth = Input { Value = 1920, },
+				MaskHeight = Input { Value = 1080, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				ClippingMode = Input { Value = FuID { "None" }, },
+				Width = Input { Value = 0.22, },
+				Height = Input { Value = 0.03, },
+				Angle = Input { Value = 45, }
+			},
+		},
+		Background_X1 = Background {
+			Inputs = {
+				MultiplyByMask = Input { Value = 1, },
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				TopLeftRed = Input { Value = 1, },
+				TopLeftGreen = Input { Value = 1, },
+				TopLeftBlue = Input { Value = 1, },
+				TopRightRed = Input { Value = 1, },
+				TopRightGreen = Input { Value = 1, },
+				TopRightBlue = Input { Value = 1, },
+				BottomLeftRed = Input { Value = 1, },
+				BottomLeftGreen = Input { Value = 1, },
+				BottomLeftBlue = Input { Value = 1, },
+				BottomRightRed = Input { Value = 1, },
+				BottomRightGreen = Input { Value = 1, },
+				BottomRightBlue = Input { Value = 1, },
+				EffectMask = Input {
+					SourceOp = "RectangleMask_XA",
+					Source = "Mask",
+				}
+			},
+		},
+		RectangleMask_XB = RectangleMask {
+			Inputs = {
+				Filter = Input { Value = FuID { "Fast Gaussian" }, },
+				MaskWidth = Input { Value = 1920, },
+				MaskHeight = Input { Value = 1080, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				ClippingMode = Input { Value = FuID { "None" }, },
+				Width = Input { Value = 0.22, },
+				Height = Input { Value = 0.03, },
+				Angle = Input { Value = -45, }
+			},
+		},
+		Background_X2 = Background {
+			Inputs = {
+				MultiplyByMask = Input { Value = 1, },
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				TopLeftRed = Input { Value = 1, },
+				TopLeftGreen = Input { Value = 1, },
+				TopLeftBlue = Input { Value = 1, },
+				TopRightRed = Input { Value = 1, },
+				TopRightGreen = Input { Value = 1, },
+				TopRightBlue = Input { Value = 1, },
+				BottomLeftRed = Input { Value = 1, },
+				BottomLeftGreen = Input { Value = 1, },
+				BottomLeftBlue = Input { Value = 1, },
+				BottomRightRed = Input { Value = 1, },
+				BottomRightGreen = Input { Value = 1, },
+				BottomRightBlue = Input { Value = 1, },
+				EffectMask = Input {
+					SourceOp = "RectangleMask_XB",
+					Source = "Mask",
+				}
+			},
+		},
+		Merge_X_combine = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Background_X1",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Background_X2",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Transform_X_scale = Transform {
+			Inputs = {
+				Center = Input { Value = { 0.78, 0.2 }, },
+				Size = Input {
+					SourceOp = "Transform_X_scaleTamaño",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Merge_X_combine",
+					Source = "Output",
+				}
+			},
+		},
+		["Transform_X_scaleTamaño"] = BezierSpline {
+			SplineColor = { Red = 243, Green = 154, Blue = 185 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[83] = { 0.15, RH = { 85, 0.233333333333333 } },
+				[89] = { 0.4, LH = { 87, 0.316666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		TextSolid_Word3Tease = TextPlus {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				Wrap = Input { Value = 1, },
+				Center = Input { Value = { 0.85, 0.5 }, },
+				LayoutRotation = Input { Value = 1, },
+				TransformRotation = Input { Value = 1, },
+				Alpha1 = Input {
+					SourceOp = "TextSolid_Word3TeaseAlfa1",
+					Source = "Value",
+				},
+				Softness1 = Input { Value = 1, },
+				StyledText = Input { Value = "RISE", },
+				Font = Input { Value = "Open Sans", },
+				Style = Input { Value = "Bold", },
+				Size = Input { Value = 0.12, },
+				VerticalJustificationNew = Input { Value = 3, },
+				HorizontalJustificationNew = Input { Value = 3, }
+			},
+		},
+		TextSolid_Word3TeaseAlfa1 = BezierSpline {
+			SplineColor = { Red = 180, Green = 180, Blue = 180 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[87] = { 0, RH = { 87.6666666666667, 0.1 } },
+				[89] = { 0.3, LH = { 88.3333333333333, 0.2 }, Flags = { Linear = true } }
+			}
+		},
+		Transform_Word3Tease = Transform {
+			Inputs = {
+				Input = Input {
+					SourceOp = "TextSolid_Word3Tease",
+					Source = "Output",
+				}
+			},
+		},
+		RectangleMask_Reveal = RectangleMask {
+			Inputs = {
+				Filter = Input { Value = FuID { "Fast Gaussian" }, },
+				SoftEdge = Input { Value = 0.08, },
+				MaskWidth = Input { Value = 1920, },
+				MaskHeight = Input { Value = 1080, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				ClippingMode = Input { Value = FuID { "None" }, },
+				Center = Input { Value = { 0, 0.5 }, },
+				Width = Input {
+					SourceOp = "RectangleMask_RevealAnchura",
+					Source = "Value",
+				},
+				Height = Input { Value = 1.3, }
+			},
+		},
+		RectangleMask_RevealAnchura = BezierSpline {
+			SplineColor = { Red = 6, Green = 107, Blue = 239 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[13] = { 0.01, RH = { 18.6666666666667, 0.673333333333333 } },
+				[30] = { 2, LH = { 24.3333333333333, 1.33666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Transform_GAME_Solid = Transform {
+			Inputs = {
+				MultiplyByMask = Input { Value = 1, },
+				Size = Input {
+					SourceOp = "Transform_GAME_SolidTamaño",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "TextSolid_GAME",
+					Source = "Output",
+				},
+				EffectMask = Input {
+					SourceOp = "RectangleMask_Reveal",
+					Source = "Mask",
+				}
+			},
+		},
+		["Transform_GAME_SolidTamaño"] = BezierSpline {
+			SplineColor = { Red = 243, Green = 154, Blue = 185 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 2, RH = { 0.666666666666667, 1.89533333333333 }, Flags = { Linear = true } },
+				[2] = { 1.686, LH = { 1.33333333333333, 1.79066666666667 }, RH = { 2.66666666666667, 1.52533333333333 }, Flags = { Linear = true } },
+				[4] = { 1.204, LH = { 3.33333333333333, 1.36466666666667 }, RH = { 4.66666666666667, 1.10233333333333 }, Flags = { Linear = true } },
+				[6] = { 0.899, LH = { 5.33333333333333, 1.00066666666667 }, RH = { 6.66666666666667, 0.835666666666667 }, Flags = { Linear = true } },
+				[8] = { 0.709, LH = { 7.33333333333333, 0.772333333333333 }, RH = { 9.33333333333333, 0.648 }, Flags = { Linear = true } },
+				[12] = { 0.526, LH = { 10.6666666666667, 0.587 }, RH = { 14, 0.584 }, Flags = { Linear = true } },
+				[18] = { 0.7, LH = { 16, 0.642 }, RH = { 20, 0.75 }, Flags = { Linear = true } },
+				[24] = { 0.85, LH = { 22, 0.8 }, RH = { 26, 0.883333333333333 }, Flags = { Linear = true } },
+				[30] = { 0.95, LH = { 28, 0.916666666666667 }, RH = { 34, 0.966666666666667 }, Flags = { Linear = true } },
+				[42] = { 1, LH = { 38, 0.983333333333333 }, RH = { 45.3333333333333, 0.983333333333333 }, Flags = { Linear = true } },
+				[52] = { 0.95, LH = { 48.6666666666667, 0.966666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Merge_GAME_ContourSolid = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Merge_Base",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Transform_GAME_Solid",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Merge_GAME_TIME = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Merge_GAME_ContourSolid",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Transform_TIME",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Merge_Wipe = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Merge_GAME_TIME",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Merge_Card2",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Merge_Final = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Merge_Wipe",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Transform_X_scale",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Merge_Final2 = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Merge_Final",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Transform_Word3Tease",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		MediaOut1 = Saver {
+			Inputs = {
+				Index = Input { Value = "0", },
+				Input = Input {
+					SourceOp = "Merge_Final2",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 440, 49.5 } },
+		}
+	},
+	Frames = {
+	},
+	Prefs = {
+		Comp = {
+			Interactive = {
+				Proxy = {
+					Scale = 1,
+				},
+			},
+			Views = {
+				View1 = {
+				},
+			},
+			Paths = {
+				Map = {
+					["ResolveCaches:"] = "C:\\Users\\creynoso\\Videos\\CacheClip\\6fa75c56-834c-4d77-95c4-de8fbc74e9ab\\50ed2ec5-c6ff-47fa-a2fa-8e143bc7d643\\00ee17ea-669d-40be-89ce-cc9a30ca7cdf\\Fusion",
+				},
+			},
+			FrameFormat = {
+				GuideRatio = 1.77777777777778,
+				DepthFull = 3,
+				DepthPreview = 3,
+				DepthInteractive = 3,
+			},
+			Unsorted = {
+				GlobalEnd = 149
+			},
+		}
+	},
+}

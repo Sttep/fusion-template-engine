@@ -1,0 +1,10 @@
+{
+  "word1": "SHOW",
+  "word2": "TIME",
+  "phrase": "NO LIMITS",
+  "next_word": "GO!",
+  "palette": {
+    "text_green": "#FF8A3D",
+    "background_green": "#1E3A8A"
+  }
+}
